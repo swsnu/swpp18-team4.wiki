@@ -58,7 +58,7 @@ _Rev. 1.0 2018-09-22 - initial version_
    - When: I rate starts on the enterprise and write review my experience, and click ‘register’ button
    - Then: I see my review on the page and star is updated. 
 
-### 정렬
+### 포스트 정렬
 - Feature: sort posts according to some standards chosen by user.  
 - Scenario: I want to respond to the survey in the order that the expected value of compensation is large. 
 - Acceptance Test:
@@ -66,7 +66,7 @@ _Rev. 1.0 2018-09-22 - initial version_
    - When: I choose one sorting standard. 
    - Then: I get a list of posts sorted by the chosen standard.
 
-### 필터링
+### 포스트 필터링
 - Feature: filter posts by some labels chosen by user. 
 - Scenario: I want to get job which workplace is located only inside campus, not outside. 
 - Acceptance Test:
