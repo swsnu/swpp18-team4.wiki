@@ -18,6 +18,57 @@ _Rev. 1.0 2018-09-22 - initial version_
 - 회원가입(고용주/고용인)
 - 단기 알바 고용주 구하기
 
+### 기업 회원가입
+- Feature: Register membership on TaDa 
+- Scenario: I want to post notice on TaDa and Tada requires me to register membership first for thorough identification.
+- Acceptance Test:
+   - Given: I am on the ‘membership page’
+   - When: I fill the form including business license number and click ‘done’ button
+   - Then: I get the membership of TaDa and have permission to post on bulletin board.
+
+### 선호하는 시간대 등록
+- Feature: register one’s preferred time zone. 
+ Scenario: I have long vacancy on Tuesday & Thursday 11AM -5PM. I want alarm whenever there comes job at that time.
+ Acceptance Test:
+   - Given: I am on the ‘my page.’
+   - When: I select preferred time zone and click the ‘register’ button
+   - Then: I can hear alarm whenever arbeit announcement on that time is posted on bulletin.
+
+### 선호하는 알바/연구 종류 등록
+- Feature: register one’s preferred arbeit type or research/survey topic 
+- Scenario: I want to get alarm on physics tutoring notice. 
+- Acceptance Test:
+   - Given: I am on the ‘my page.’
+   - When: I select preferred arbeit type ‘tutoring’ and click the ‘register’ button.
+   - Then: I can hear alarm whenever tutoring arbeit announcement is posted on bulletin.
+
+### 알바 업체/연구실 리뷰 및 평점 등록
+- Feature: review and rate stars on enterprise or research institute after arbeit.
+- Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
+- Acceptance Test:
+   - Given: I am on the review section on ‘enterprise page’.
+   - When: I rate starts on the enterprise and write review my experience, and click ‘register’ button
+   - Then: I see my review on the page and star is updated. 
+
+### 정렬
+- Feature: sort posts according to some standards chosen by user.  
+- Scenario: I want to respond to the survey in the order that the expected value of compensation is large. 
+- Acceptance Test:
+   - Given: I am on the bulletin board.
+   - When: I choose one sorting standard. 
+   - Then: I get a list of posts sorted by the chosen standard.
+
+### 필터링
+- Feature: filter posts by some labels chosen by user. 
+- Scenario: I want to get job which workplace is located only inside campus, not outside. 
+- Acceptance Test:
+   - Given: I am on the bulletin board.
+   - When: I choose one filtering label. 
+   - Then: I get a list of posts filtered by the chosen label
+
+
+
+
 # User Interface Requirements
 
 
