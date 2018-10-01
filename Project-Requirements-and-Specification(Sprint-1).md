@@ -18,13 +18,21 @@ _Rev. 1.0 2018-09-22 - initial version_
 - 회원가입(고용주/고용인)
 - 단기 알바 고용주 구하기
 
-### 기업 회원가입
-- Feature: Register membership on TaDa 
-- Scenario: I want to post notice on TaDa and Tada requires me to register membership first for thorough identification.
+### 고용주 회원가입
+- Feature: Register membership on TaDa as employer 
+- Scenario: I want to post notice on TaDa and TaDa requires me to register membership first for thorough identification.
 - Acceptance Test:
    - Given: I am on the ‘membership page’
    - When: I fill the form including business license number and click ‘done’ button
    - Then: I get the membership of TaDa and have permission to post on bulletin board.
+
+### 고용인 회원가입
+- Feature: Register membership on TaDa as employee
+- Scenario: I want to register membership on TaDa to fully enjoy its service. 
+- Acceptance Test:
+   - Given: I am on the ‘membership page’
+   - When: I fill the form and click ‘done’ button
+   - Then: I get the membership of TaDa and can access my page.
 
 ### 선호하는 시간대 등록
 - Feature: register one’s preferred time zone. 
