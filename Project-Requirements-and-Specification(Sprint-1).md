@@ -8,30 +8,27 @@ _Rev. 1.0 2018-10-04 - initial version_
 
    A part-time job is one of essentials for college students, but it is getting difficult to grab a chance of arbeit. College students usually have highly variable schedules due to team projects or club activities, but owners tend to prefer long-term part-timers rather than short. There exists plenty of arbeit-matching websites but they are not suitable for short-term seekers, and those are usually matched by acquaintance or through personal SNS. However in those ways, those posts cannot reach to people who are really willing to apply. To solve this problem, we will build an integrated platform that allows people both to find and advertise jobs, such as short-term part-time job, surveys, pinch-hitter, etc. For example, if a cafe owner at Seoul National University station seeks short-term part-time job posts, a job seeker who prefer to get arbeit near school recognizes it. In addition, using our reputation system, it is able to make sure it's a good place to work. Not only short-term arbeit, we also provide other ways to gain money or gift using spare time. There are bulletin boards with information of survey and lecture that hand out gifts to participants.
    For now, we will provide service within and around Seoul National University's campus and its surroundings(Seoul National University station, Nakseongdae, and Nokdu).
-For now, we will provide service within and around Seoul National University's campus and its surroundings(Seoul National University station, Nakseongdae, and Nokdu).
+
 
 # Customer
 
 **In General**, a man/woman who wants to make money by making spare time will use this site. 
 
-**Specifically**, we expect employer/employee who wants to find out pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job to use it.
+**Specifically**, we expect employer/employee who wants to find pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short-term part time job to use it.
 
 # Competitive Landscape
 
 There are several major arbeit websites such as ‘Alba Heaven’ or ‘Albamon’, ‘JobKorea’. Those are integrated arbeit platform which provide various service.
 
-**Alba Heaven** offers various sorting criteria such as location, arbeit type, time. They also manage short-term arbeit-only-bulletin. There are about 70 posts on Gwanak-gu out of 5000 on the bulletin.  A System has been established to post resumes and apply them online. However, it is difficult to compare posts with each other because Alba Heaven do not distinguish pay criteria. In order to sort posts by pay, users should calculate the pay which is stated as hourly, daily or weekly. Also review section is separated from bulletin board, so user cannot navigate them easily.
+**Alba Heaven** offers various sorting criteria such as location, arbeit type, and time. They also manage short-term-arbeit-only-bulletin. There are about 70 posts on Gwanak-gu out of 5000 on the bulletin. A System has been established to post resumes and apply them online. However, it is difficult to compare posts with each other because Alba Heaven do not distinguish pay criteria. In order to sort posts by pay, users should calculate the pay which is stated as hourly, daily or weekly. Also review section is separated from bulletin board, so user cannot navigate them easily.
 
-**Snulife**, SNU community that only SNU members can access provide similar services. There are two bulletins – tutoring and general jobs. Only arbeits of which workplace is near SNU are posted, so people do not need to filter location when they look for jobs. However those bulletins only offer keyword search, so it’s user work to figure out suitable search keyword in order to get jobs. 
+**Snulife**, SNU community that only SNU members can access, provides similar services. There are two bulletins – tutoring and general jobs. Only arbeits of which workplace is near SNU are posted, so people do not need to filter location when they look for jobs. However, those bulletins only offer keyword search, so it’s user's work to figure out suitable search keyword in order to get jobs. 
 
-**Job cracker**, a short-term arbeit website, have neat functionality and UI. But, Job cracker covers too wide region, so users have difficulty in finding a arbeit on specific area. Job cracker also lacks search criteria and do not have sorting criteria. Compared to job cracker, TaDa focuses on limited target area. TaDa offers various and practical search and sorting criteria , of course.
+**Job cracker**, a short-term arbeit website, has neat functionality and UI. But Job cracker covers too wide region, so users have difficulty in finding a arbeit on specific area. Job cracker also lacks search criteria and do not have sorting criteria. Compared to job cracker, TaDa focuses on limited target area. TaDa offers various and practical search and sorting criteria , of course.
 
-TaDa covers not only arbeit but also survey service. **Money survey**, a famous Korean survey website, share motto with TaDa - earn money through responding surveys. Money survey users can gain a point by answering the survey, however, the registering fee is too high(over $100). UI is too messy to post or answer the survey. TaDa users can make and respond surveys for free, and TaDa provides neat UI which can lessen users' repulsion for the website. 
+TaDa covers not only arbeit but also survey service. **Money survey**, a famous Korean survey website, share motto with TaDa - earn money through responding surveys. Money survey users can gain a point by answering the survey. However, the registering fee is too high(over $100). UI is too messy to post or answer the survey. TaDa users can make and respond surveys for free, and TaDa provides neat UI which can lessen users' repulsion for the website. 
 
 # User Stories
-
-- 회원가입(고용주/고용인)
-- 단기 알바 고용주 구하기
 
 ### 원하는 알바 찾기
 - Feature: Search arbeit
