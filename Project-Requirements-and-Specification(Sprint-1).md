@@ -16,6 +16,12 @@ For now, we will provide service within and around Seoul National University's c
 **Specifically**, we expect employer/employee who wants to find out pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job to use it.
 
 # Competitive Landscape
+
+There are several major arbeit websites such as ‘Alba Heaven’ or ‘Albamon’, ‘JobKorea’. Those are integrated arbeit platform which provide various service. Among those, Alba Heaven offers various sorting standards such as location, arbeit type, time. They also manage short-term arbeit-only-bulletin. There are about 70 posts on Gwanak-gu out of 5000 on the bulletin.  A System has been established to post resumes and apply them online. However, it is difficult to compare posts with each other because Alba Heaven do not distinguish pay criteria. In order to sort posts by pay, users should calculate the pay which is stated as hourly, daily or weekly. Also review section is separated from bulletin board, so user cannot navigate them easily.
+
+Snulife, SNU community that only SNU members can access provide similar services. There are two bulletins – tutoring and general jobs. Only arbeits of which workplace is near SNU are posted, so people do not need to filter location when they look for jobs. However those bulletins only offer keyword search, so it’s user work to figure out suitable search keyword in order to get jobs. 
+
+
 **money survey**, a famous Korean survey website, have same motto with TaDa: "Earning Money". Money survey users can get a point by answering the survey, however, the registering fee is too high(over $100) and UI is too messy to post or answer the survey. Compare to money survey, TaDa users can post and answer the survey for free, and TaDa provide neat UI that lessen users' repulsion for the website. 
 
 # User Stories
