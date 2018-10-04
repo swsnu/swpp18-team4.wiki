@@ -18,6 +18,14 @@ _Rev. 1.0 2018-09-22 - initial version_
 - 회원가입(고용주/고용인)
 - 단기 알바 고용주 구하기
 
+### 원하는 알바 찾기
+- Feature: Search arbeit
+- Scenario: I want to find arbeit near SNU.
+- Acceptance test:
+   - Given: I’m on the main page.
+   - When: I click ‘arbeit’ button on main page.
+   - Then: I move to ‘arbeit’ bulletin board and see latest posts.
+
 ### 고용주 회원가입
 - Feature: Register membership on TaDa as employer 
 - Scenario: I want to post notice on TaDa and TaDa requires me to register membership first for thorough identification.
@@ -73,8 +81,6 @@ _Rev. 1.0 2018-09-22 - initial version_
    - Given: I am on the bulletin board.
    - When: I choose one filtering label. 
    - Then: I get a list of posts filtered by the chosen label
-
-
 
 
 # User Interface Requirements
