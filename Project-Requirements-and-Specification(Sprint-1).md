@@ -16,6 +16,7 @@ For now, we will provide service within and around Seoul National University's c
 **Specifically**, we expect employer/employee who wants to find out pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job to use it.
 
 # Competitive Landscape
+**money survey**, a famous Korean survey website, have same motto with TaDa: "Earning Money". Money survey users can get a point by answering the survey, however, the registering fee is too high(over $100) and UI is too messy to post or answer the survey. Compare to money survey, TaDa users can post and answer the survey for free, and TaDa provide neat UI that lessen users' repulsion for the website. 
 
 # User Stories
 
