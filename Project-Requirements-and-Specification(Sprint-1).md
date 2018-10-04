@@ -26,7 +26,7 @@ There are several major arbeit websites such as ‘Alba Heaven’ or ‘Albamon�
 
 **Job cracker**, a short-term arbeit website, have neat functionality and UI. But, Job cracker covers too wide region, so users have difficulty in finding a arbeit on specific area. Job cracker also lacks search criteria and do not have sorting criteria. Compared to job cracker, TaDa focuses on limited target area. TaDa offers various and practical search and sorting criteria , of course.
 
-TaDa covers not only arbeit but also survey service. **money survey**, a famous Korean survey website, have same motto with TaDa: "Earning Money". Money survey users can get a point by answering the survey, however, the registering fee is too high(over $100) and UI is too messy to post or answer the survey. Compare to money survey, TaDa users can post and answer the survey for free, and TaDa provide neat UI that lessen users' repulsion for the website. 
+TaDa covers not only arbeit but also survey service. **Money survey**, a famous Korean survey website, share motto with TaDa - earn money through responding surveys. Money survey users can gain a point by answering the survey, however, the registering fee is too high(over $100). UI is too messy to post or answer the survey. TaDa users can make and respond surveys for free, and TaDa provides neat UI which can lessen users' repulsion for the website. 
 
 # User Stories
 
