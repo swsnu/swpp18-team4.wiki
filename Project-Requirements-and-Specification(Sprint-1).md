@@ -11,9 +11,9 @@ For now, we will provide service within and around Seoul National University's c
 
 # Customer
 
-**In General**, a man/woman who wants to make money by making spare time. 
+**In General**, a man/woman who wants to make money by making spare time will use this site. 
 
-**Specifically**, employer/employee who wants to find out pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job.
+**Specifically**, we expect employer/employee who wants to find out pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job to use it.
 
 # Competitive Landscape
 
