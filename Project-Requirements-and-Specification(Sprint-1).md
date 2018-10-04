@@ -2,14 +2,17 @@ _SoHwakAl(www.tada.com)_
 
 _Requirements and Specification Document_
 
-_Rev. 1.0 2018-09-22 - initial version_
+_Rev. 1.0 2018-10-04 - initial version_
 
 # Project Abstract
+
+Currently, the only way to get short-term part-time work, survey and substitute workers is to contact their acquaintances or post messages on social networking sites. To solve this problem, we will build an integrated platform that allows people to advertise and find jobs, such as short-term part-time work, surveys, pinch-hitter, etc. 
+For now, we will provide service to the Seoul National University's campus and its surroundings(Seoul National University station, Nakseongdae, and Nokdu). 
 
 # Customer
 **In General**, a man/woman who wants to make money by making spare time. 
 
-**Specifically**, employer/employee who wants to find out substitute of employee urgently, researcher looking for participants in the experiment, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job.
+**Specifically**, employer/employee who wants to find out pinch-hitter of employee urgently, researcher looking for participants in the experiment/survey, and Seoul National University student who wants to make money when he/she has time, by participating in research or doing a short part time job.
 
 # Competitive Landscape
 
