@@ -95,8 +95,8 @@ For now, we will provide service within and around Seoul National University's c
    - Then: I get the membership of TaDa and can access my page.
 
 ### 선호하는 시간대 등록
-- Feature: register one’s preferred time zone.
- Scenario: I have long vacancy on Tuesday & Thursday 11AM -5PM. I want alarm whenever there comes job at that time.
+- Feature: register one's preferred time zone.
+ Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. I want alarm whenever there comes job at that time.
  Acceptance Test:
    - Given: I am on the 'my page'.
    - When: I select preferred time zone and click the 'register' button.
