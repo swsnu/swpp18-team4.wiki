@@ -143,6 +143,11 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I choose one filtering label. 
    - Then: I get a list of posts filtered by the chosen label.
 
+### Future Case... Coming soon! 
+- Recommending arbeit by employee's preference
+- Getting alarm for new arbeit
+- Making custom survey form
+
 # User Interface Requirements
 ![first_ui](https://user-images.githubusercontent.com/36505122/46468646-f1b27500-c80b-11e8-9a20-24edde66a5a2.jpg)
 
