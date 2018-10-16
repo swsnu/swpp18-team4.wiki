@@ -177,7 +177,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception: User didn't register preference & time zone for arbeit completely.
 - Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
 
-### Case 16. Getting alarm
+### Case 16. Getting alarm (Sprint 3)
 - Feature: getting alarm for new arbeit, survey, lecture.
 - Scenario: I want to get alarm for new arbeit, survey, lecture. 
 - Acceptance Test:
