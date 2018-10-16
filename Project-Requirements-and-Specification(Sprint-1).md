@@ -4,8 +4,11 @@ _Requirements and Specification Document_
 
 _Rev. 1.0 2018-10-08 - initial version_
 
-_Rev. 1.1 2018-10-16 - second version_
-(Add User Story Exceptions, Add User Stories 15~16, Add User Interface Requirements)
+_Rev. 1.1 2018-10-16 - second version
+* Add User Story Exceptions
+* Add User Stories 15~16
+* Add User Interface Requirements
+* Add Implementation Plan(When we will implement each function applicable to User Story)_
 
 # Project Abstract
 
