@@ -147,6 +147,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the bulletin board.
    - When: I choose one sorting criterion. 
    - Then: I get a list of posts sorted by the chosen criterion.
+- Exception: User does not choose sorting criterion.
 
 ### Case 14. Filtering posts
 - Feature: filter posts by some labels chosen by user. 
@@ -155,6 +156,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the bulletin board.
    - When: I choose one filtering label. 
    - Then: I get a list of posts filtered by the chosen label.
+- Exception: User does not choose label.
 
 ### Future Case... Coming soon! 
 - Recommending arbeit by employee's preference
