@@ -31,21 +31,27 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 # User Stories
 
-### Case 1. Finding the arbeit that you want
+### Case 1. Finding arbeit that you want
 - Feature: Search arbeit
 - Scenario: I want to find arbeit near SNU.
 - Acceptance test:
    - Given: I'm on the main page.
    - When: I click 'arbeit' button on main page.
    - Then: I move to 'arbeit' bulletin board and see latest posts.
+- Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. This sign-in or come-back policy is applied to all pages below. 
 
 ### Case 2. Posting on 'arbeit' bulletin board
 - Feature: Post on 'arbeit' bulletin board
 - Scenario: I have to find out pinch-hitter for my arbeit because of my family trip.
 - Acceptance test: 
    - Given: I'm on the 'arbeit' bulletin board
-   - When: I click the 'writing' button.
+   - When: I click the 'write' button.
    - Then: I write post on the bulletin board.
+- Acceptance test: 
+   - Given: On 'write post' page, I filled out all forms that TaDa requires such as time, place and arbeit type.
+   - When: I click the 'create post' button.
+   - Then: New post is created on the bulletin board.
+- Exception: User does not fill all essential blanks to create post.
 
 ### Case 3. Searching lab arbeit that you want
 - Feature: Search SNU lab arbeit.
