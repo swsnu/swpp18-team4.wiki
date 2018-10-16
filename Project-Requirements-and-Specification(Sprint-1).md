@@ -34,7 +34,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 # User Stories
 
-### Case 1. Finding arbeit that you want
+### Case 1. Finding arbeit that you want (Sprint 2)
 - Feature: Search arbeit
 - Scenario: I want to find arbeit near SNU.
 - Acceptance test:
@@ -43,7 +43,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I move to 'arbeit' bulletin board and see latest posts.
 - Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. This sign-in or come-back policy is applied to all pages below. 
 
-### Case 2. Posting on 'arbeit' bulletin board
+### Case 2. Posting on 'arbeit' bulletin board (Sprint 3)
 - Feature: Post on 'arbeit' bulletin board
 - Scenario: I have to find out pinch-hitter for my arbeit because of my family trip.
 - Acceptance test: 
@@ -56,7 +56,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 3. Searching lab arbeit that you want
+### Case 3. Searching lab arbeit that you want (Sprint 2)
 - Feature: Search SNU lab arbeit.
 - Scenario: I want to participate one of SNU research as a subject.
 - Acceptance test: 
@@ -65,7 +65,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I move to 'research' bulletin board and see latest posts.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 4. Participating in survey
+### Case 4. Participating in survey (Sprint 2)
 - Feature: Search survey.
 - Scenario: I want to participate in survey in order to gain rewards.
 - Acceptance test: 
@@ -76,7 +76,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks to create post.
    - The real hourly pay that user proposes does not reach legal minimum hourly wage.
 
-### Case 5. Posting on survey bulletin board
+### Case 5. Posting on survey bulletin board (Sprint 3)
 - Feature: Make survey form and post it on 'survey' bulletin board
 - Scenario: I have to convey a survey as a 'Writing basic' class assignment.
 - Acceptance test:
@@ -87,7 +87,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks to create post.
    - The expected value of survey rewards calculated based on TaDa's algorithm.
 
-### Case 6. Checking result of survey
+### Case 6. Checking result of survey (Sprint 4)
 - Feature: Check result of my survey.
 - Scenario: I want to check my survey result.
 - Acceptance test: 
@@ -95,7 +95,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I click my article and click 'check'.
    - Then: A window that shows result pops.
 
-### Case 7. Participating lectures
+### Case 7. Participating lectures (Sprint 2)
 - Feature: Search lectures.
 - Scenario: I want to participate lecture and get some gifts.
 - Acceptance test: 
@@ -103,7 +103,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I click the 'lecture' button.
    - Then: I move to 'research' bulletin board and see latest lectures.
 
-### Case 8. Registering on TaDa as employer
+### Case 8. Registering on TaDa as employer (Sprint 3)
 - Feature: Register membership on TaDa as employer 
 - Scenario: I want to post notice on TaDa and TaDa requires me to register membership first for thorough identification.
 - Acceptance Test:
@@ -112,7 +112,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I get the membership of TaDa and have permission to post on bulletin board.
 - Exception: User does not fill all essential blanks and finish button. 
 
-### Case 9. Registering on TaDa as employee
+### Case 9. Registering on TaDa as employee (Sprint 3)
 - Feature: Register membership on TaDa as employee
 - Scenario: I want to register membership on TaDa to fully enjoy its service. 
 - Acceptance Test:
@@ -123,7 +123,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks and click finish button. 
    - User enters email address other than snu-mail and nickname which is equal to other users.
 
-### Case 10. Registering your preferred time zone
+### Case 10. Registering your preferred time zone (Sprint 4)
 - Feature: register one's preferred time zone.
 - Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. I want alarm whenever there comes job at that time.
 - Acceptance Test:
