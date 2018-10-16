@@ -110,14 +110,18 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the 'membership page'.
    - When: I fill the form including business license number and click 'done' button.
    - Then: I get the membership of TaDa and have permission to post on bulletin board.
+- Exception: User does not fill all essential blanks and finish button. 
 
 ### Case 9. Registering on TaDa as employee
 - Feature: Register membership on TaDa as employee
 - Scenario: I want to register membership on TaDa to fully enjoy its service. 
 - Acceptance Test:
    - Given: I am on the 'membership page'.
-   - When: I fill the form and click 'done' button.
-   - Then: I get the membership of TaDa and can access my page.
+   - When: I fill the form and click 'done' button, then TaDa sends email authentication through snu-mail that I entered.
+   - Then: If I click 'Sign-in' button on snu-mail, I finally get the membership of TaDa and can access my page.
+- Exceptions:
+   - User does not fill all essential blanks and click finish button. 
+   - User enters email address other than snu-mail and nickname which is equal to other users.
 
 ### Case 10. Registering your preferred time zone
 - Feature: register one's preferred time zone.
@@ -143,6 +147,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the review section on 'enterprise page'.
    - When: I rate starts on the enterprise and write review my experience, and click 'register' button.
    - Then: I see my review on the page and star is updated. 
+- Exception: User rates stars on review page without any single word of comment.
 
 ### Case 13. Sorting posts
 - Feature: sort posts according to some criteria chosen by user.  
