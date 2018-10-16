@@ -5,6 +5,7 @@ _Requirements and Specification Document_
 _Rev. 1.0 2018-10-08 - initial version_
 
 _Rev. 1.1 2018-10-16 - second version_
+(Add User Story Exception, Add User Stories 15~17, Add User Interface Requirements)
 
 # Project Abstract
 
