@@ -125,6 +125,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the 'my page'.
    - When: I select preferred time zone and click the 'register' button.
    - Then: I can hear alarm whenever arbeit announcement on that time is posted on bulletin.
+- Exception:
 
 ### Case 11. Registering your preference for arbeit, research, and survey 
 - Feature: register one's preferred arbeit type or research/survey topic 
