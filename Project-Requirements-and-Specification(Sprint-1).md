@@ -168,12 +168,12 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception: User does not choose label.
 
 ### Case 15. Recommending arbeit (Sprint 4)
-- Feature: recommend arbeit automatically by employee's preference. 
-- Scenario: I want to get recommendation based on my preference, by site's automatic algorithm.
+- Feature: recommend arbeit automatically by employee's preference & time zone. 
+- Scenario: I want to get recommendation based on my preference & time zone, by site's automatic algorithm.
 - Acceptance Test:
    - Given: I am on TaDa main site, and registered my preference & time zone.
    - When: I logged in TaDa. 
-   - Then: I get a list of preferred arbeit.
+   - Then: I get a list of recommended arbeit.
 - Exception: User didn't register preference & time zone for arbeit completely.
 - Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
 
