@@ -3,6 +3,7 @@ _SoHwakAl(www.snutada.com)_
 _Requirements and Specification Document_
 
 _Rev. 1.0 2018-10-08 - initial version_
+_Rev. 1.1 2018-10-16 - second version_
 
 # Project Abstract
 
