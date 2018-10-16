@@ -55,11 +55,12 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 ### Case 3. Searching lab arbeit that you want
 - Feature: Search SNU lab arbeit.
-- Scenario: I want participate one of SNU research as a subject.
+- Scenario: I want to participate one of SNU research as a subject.
 - Acceptance test: 
    - Given: I'm on the main page.
    - When: I click the 'research' button on main page.
    - Then: I move to 'research' bulletin board and see latest posts.
+- Exception: User does not fill all essential blanks to create post.
 
 ### Case 4. Participating in survey
 - Feature: Search survey.
@@ -68,14 +69,20 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I'm on the 'main page'
    - When: I click the 'survey' button on main page.
    - Then: I move to 'survey' bulletin board and see latest posts.
+- Exception:
+   - User does not fill all essential blanks to create post.
+   - The real hourly pay that user proposes does not reach legal minimum hourly wage.
 
 ### Case 5. Posting on survey bulletin board
 - Feature: Make survey form and post it on 'survey' bulletin board
-- Scenario: I have to do a survey as a 'writing basic' class assignment.
+- Scenario: I have to convey a survey as a 'Writing basic' class assignment.
 - Acceptance test:
    - Given: I'm on the 'survey' bulletin board.
-   - When: I click the 'writing' button.
+   - When: I click the 'write' button.
    - Then: I make my survey form and post it on the 'survey' bulletin board.
+- Exception:
+   - User does not fill all essential blanks to create post.
+   - The expected value of survey rewards calculated based on TaDa's algorithm.
 
 ### Case 6. Checking result of survey
 - Feature: Check result of my survey.
