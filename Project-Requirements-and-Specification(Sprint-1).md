@@ -123,7 +123,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks and click finish button. 
    - User enters email address other than snu-mail and nickname which is equal to other users.
 
-### Case 10. Registering your preferred time zone (Sprint 4)
+### Case 10. Registering your preferred time zone (Sprint 3)
 - Feature: register one's preferred time zone.
 - Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. I want alarm whenever there comes job at that time.
 - Acceptance Test:
@@ -132,7 +132,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I can hear alarm whenever arbeit announcement on that time is posted on bulletin.
 - Exception: User chooses invalid preferred time zone, such as end time precedes start time.
 
-### Case 11. Registering your preference for arbeit, research, and survey 
+### Case 11. Registering your preference for arbeit, research, and survey (Sprint 3)
 - Feature: register one's preferred arbeit type or research/survey topic 
 - Scenario: I want to get alarm on physics tutoring notice. 
 - Acceptance Test:
@@ -140,7 +140,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I select preferred arbeit type 'tutoring' and click the 'register' button.
    - Then: I can hear alarm whenever tutoring arbeit announcement is posted on bulletin.
 
-### Case 12. Posting enterprise/laboratory review and rating 
+### Case 12. Posting enterprise/laboratory review and rating (Sprint 4)
 - Feature: review and rate stars on enterprise or research institute after arbeit.
 - Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
 - Acceptance Test:
@@ -149,8 +149,8 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I see my review on the page and star is updated. 
 - Exception: User rates stars on review page without any single word of comment.
 
-### Case 13. Sorting posts
-- Feature: sort posts according to some criteria chosen by user.  
+### Case 13. Sorting posts (Sprint 3)
+- Feature: sort posts according to some criteria chosen by user.
 - Scenario: I want to respond to the survey in the order that the expected value of compensation is large. 
 - Acceptance Test:
    - Given: I am on the bulletin board.
@@ -158,8 +158,8 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I get a list of posts sorted by the chosen criterion.
 - Exception: User does not choose sorting criterion.
 
-### Case 14. Filtering posts
-- Feature: filter posts by some labels chosen by user. 
+### Case 14. Filtering posts (Sprint 3)
+- Feature: filter posts by some labels chosen by user.
 - Scenario: I want to get job which workplace is located only inside campus, not outside. 
 - Acceptance Test:
    - Given: I am on the bulletin board.
@@ -167,7 +167,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I get a list of posts filtered by the chosen label.
 - Exception: User does not choose label.
 
-### Case 15. Recommending arbeit 
+### Case 15. Recommending arbeit (Sprint 4)
 - Feature: recommend arbeit automatically by employee's preference. 
 - Scenario: I want to get recommendation based on my preference, by site's automatic algorithm.
 - Acceptance Test:
