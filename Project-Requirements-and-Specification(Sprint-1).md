@@ -5,7 +5,7 @@ _Requirements and Specification Document_
 _Rev. 1.0 2018-10-08 - initial version_
 
 _Rev. 1.1 2018-10-16 - second version_
-(Add User Story Exception, Add User Stories 15~17, Add User Interface Requirements)
+(Add User Story Exceptions, Add User Stories 15~16, Add User Interface Requirements)
 
 # Project Abstract
 
@@ -167,10 +167,27 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I get a list of posts filtered by the chosen label.
 - Exception: User does not choose label.
 
+### Case 15. Recommending arbeit 
+- Feature: recommend arbeit automatically by employee's preference. 
+- Scenario: I want to get recommendation based on my preference, by site's automatic algorithm.
+- Acceptance Test:
+   - Given: I am on TaDa main site, and registered my preference & time zone.
+   - When: I logged in TaDa. 
+   - Then: I get a list of preferred arbeit.
+- Exception: User didn't register preference & time zone for arbeit completely.
+- Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
+
+### Case 16. Getting alarm
+- Feature: getting alarm for new arbeit, survey, lecture.
+- Scenario: I want to get alarm for new arbeit, survey, lecture. 
+- Acceptance Test:
+   - Given: I am on TaDa site.
+   - When: I logged in TaDa, and new arbeit, survey, or lecture is registered.
+   - Then: I get alarms for new arbiet, survey, lecture.
+- Exception: User didn't log in TaDa.
+- Exception: None of the arbeit, survey, or lecture is registered on TaDa recently.
+
 ### Future Case... Coming soon! 
-- Recommending arbeit by employee's preference
-- Getting alarm for new arbeit
-- Making custom survey form
 
 # User Interface Requirements
 ![first_ui](https://user-images.githubusercontent.com/36505122/46468646-f1b27500-c80b-11e8-9a20-24edde66a5a2.jpg)
