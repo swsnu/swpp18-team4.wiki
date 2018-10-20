@@ -31,8 +31,8 @@ We are still arguing about the data type of timezone in 'Employee_preference', '
 
 #### Components
 
-mainComponent (/)
--  onClickArbeitBulletin(): go to arbeit bulletin
+1. mainComponent (/)
+-  `onClickArbeitBulletin()`: go to arbeit bulletin
 -  onClickResearchBulletin(): go to research bulletin
 -  onClickSurveyBulletin(): go to survey bulletin
 -  onClickLectureBulletin(): go to lecture bulletin
