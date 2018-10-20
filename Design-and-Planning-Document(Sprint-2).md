@@ -98,19 +98,23 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 
 Research and Lecture components are similar with Arbeit. 
 
-14. `surveyDetailComponent` (/survey/:id)
+14. `surveyBulletinComponent`
+- `createSurveyPost()`: go to create survey post page
+- `displaySurveyPostArray()`: get array of survey posts that will be exposed to user.
+
+15. `surveyDetailComponent` (/survey/:id)
 - `getSurveyById()`: get a single survey by survey id
 - `getQuestions()`: get questions from survey_question table
 - `confirm()`: store html components in Response class, and post them it on survey_response table. 
 
-15. `surveyCreateComponent` (/survey/create)
+16. `surveyCreateComponent` (/survey/create)
 - `onClickQuestionAdd()`: append a single entry in question array
 - `onClickQuestionDelete()`: delete an entry in question array
 - `onClickChoiceAdd()`: append a single entry in choice array. Choice array is only created when user puts objective type question. 
 - `onClickChoiceDelete()`: delete an entry in choice array.
 - `confirm()`: processes all lines of questions on html and put it in to Question class. Post it on post_survey table and survey_question table. 
 
-16. `surveyResultComponent` (/survey/:id/result)
+17. `surveyResultComponent` (/survey/:id/result)
 - `getSurveyById()`: get a single survey by survey id
 - `getQuestions()`: get questions from survey_question table
 - `getResponses()`: get responses from survey_reponse table. 
