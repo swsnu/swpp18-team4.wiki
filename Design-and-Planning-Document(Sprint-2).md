@@ -105,116 +105,117 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 #### Components
 
 1. `mainComponent` (/)
--  `onClickArbeitBulletin()`: go to arbeit bulletin
--  `onClickResearchBulletin()`: go to research bulletin
--  `onClickSurveyBulletin()`: go to survey bulletin
--  `onClickLectureBulletin()`: go to lecture bulletin
+-  `onClickArbeitBulletin()`: go to arbeit bulletin.
+-  `onClickResearchBulletin()`: go to research bulletin.
+-  `onClickSurveyBulletin()`: go to survey bulletin.
+-  `onClickLectureBulletin()`: go to lecture bulletin.
 
 2. `titleComponent` (/ all below)
 - `ngOnInit()`: check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button, Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
-- `onClickSignIn()`: go to sign in page
-- `onClickSignUp()`: go to sign up page
-- `onClickSignOut()`: user logs out 
-- `onClickMyPage()`: go to my page
-- `onClickTitleImage()`: go to main page if user clicks title image
+- `onClickSignIn()`: go to sign in page.
+- `onClickSignUp()`: go to sign up page.
+- `onClickSignOut()`: user logs out .
+- `onClickMyPage()`: go to my page.
+- `onClickTitleImage()`: go to main page if user clicks title image.
 
 3. `signInComponent` (/sign_in)
 - `onclickSignIn()`: decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window. 
 
 4. `signUpMainComponent` (/sign_up)
-- `onClickEmployerSignUp()`: go to /sign_up/employer page 
-- `onClickEmployeeSignUp()`: go to /sign_up/employee page 
+- `onClickEmployerSignUp()`: go to /sign_up/employer page.
+- `onClickEmployeeSignUp()`: go to /sign_up/employee page.
 
 5. `signUpEmployeeComponent` (/sign_up/employee)
 - `authenticate()`: when user clicks 'authenticate' button after entering email, checks if input email is duplicated and then sends authenticate code toward the email address. 
 - `confirm()`: check if all signup form is filled and valid. When the entry is successfully inserted user goes to my page. If it fails, pops alert window. 
 
 6. `signUpEmployerComponent` (/sign_up/employer)
-- `confirm()`: check if all signup form is filled and valid. When the entry is successfully inserted without email duplicate, user goes to my page. If it fails, pops alert window. Unlike signUpEmployeeComponent, employer's email may not be snumail, so TaDa does not send authentication code
+- `confirm()`: check if all signup form is filled and valid. When the entry is successfully inserted without email duplicate, user goes to my page. If it fails, pops alert window. Unlike signUpEmployeeComponent, employer's email may not be snumail, so TaDa does not send authentication code.
 
 7. `myPageEmployeeComponent` (/employee_mypage)
-- `ngOnInit()`: get user information by log-in user id
+- `ngOnInit()`: get user information by log-in user id.
 - `confirm()`: store all updated information on my page.
 
 8. `myPageEmployerComponent` (/employer_mypage)
-- `ngOnInit()`: get user information by log-in user id
+- `ngOnInit()`: get user information by log-in user id.
 - `confirm()`: store all updated information on my page.
 
 9. `employerPageComponent` (/employer/:id)
-- `ngOnInit()`: get user information by log-in user id
-- `getComments()`: get comments and stars by employer id
+- `ngOnInit()`: get user information by log-in user id.
+- `getComments()`: get comments and stars by employer id.
 
 10. `arbeitBulletinComponent` (/arbeit)
-- `createArbeitPost()`: go to create arbeit post page
-- `sortArbietPost()`: sort arbeitPostList by argument criterion. 
+- `createArbeitPost()`: go to create arbeit post page.
+- `sortArbietPost()`: sort arbeitPostList by argument criterion.
 - `displayArbeitPostArray()`: get array of arbeit posts that will be exposed to user by filtering some input arguments and then sort. 
 
 11. `arbeitPostDetailComponent` (/arbeit/:id)
 - `onClickEmployerMyPage()`: go to employer page to examine the reputation of the employer.  
-- `onClickArbeitBulletin()`: go to arbeit bulletin 
-- `editArbeitPost()`: update arbeit post
-- `deleteArbeitPost()`: delete arbeit post
+- `onClickArbeitBulletin()`: go to arbeit bulletin.
+- `editArbeitPost()`: update arbeit post.
+- `deleteArbeitPost()`: delete arbeit post.
 
 12. `arbeitPostEditComponent` (/arbeit/:edit)
-- `confirm()`: update edited version of arbeit post
-- `goBack()`: go back to arbeit detail page
+- `confirm()`: update edited version of arbeit post.
+- `goBack()`: go back to arbeit detail page.
 
 13. `arbeitPostCreateComponent` (/arbeit/create)
-- `confirm()`: create arbeit post
-- `goBack()`: go back to arbeit bulletin
+- `confirm()`: create arbeit post.
+- `goBack()`: go back to arbeit bulletin.
 
 Research and Lecture components are similar with Arbeit. 
 
 14. `surveyBulletinComponent`
-- `createSurveyPost()`: go to create survey post page
+- `createSurveyPost()`: go to create survey post page.
 - `displaySurveyPostArray()`: get array of survey posts that will be exposed to user.
 
 15. `surveyDetailComponent` (/survey/:id)
-- `getSurveyById()`: get a single survey by survey id
-- `getQuestions()`: get questions from survey_question table
-- `confirm()`: store html components in Response class, and post them it on survey_response table. 
+- `getSurveyById()`: get a single survey by survey id.
+- `getQuestions()`: get questions from survey_question table.
+- `confirm()`: store html components in Response class, and post them it on survey_response table.
+- 'onClickSurveyResult()': Go to result page.
 
 16. `surveyCreateComponent` (/survey/create)
-- `onClickQuestionAdd()`: append a single entry in question array
-- `onClickQuestionDelete()`: delete an entry in question array
+- `onClickQuestionAdd()`: append a single entry in question array.
+- `onClickQuestionDelete()`: delete an entry in question array.
 - `onClickChoiceAdd()`: append a single entry in choice array. Choice array is only created when user puts objective type question. 
 - `onClickChoiceDelete()`: delete an entry in choice array.
 - `confirm()`: processes all lines of questions on html and put it in to Question class. Post it on post_survey table and survey_question table. 
 
 17. `surveyResultComponent` (/survey/:id/result)
-- `getSurveyById()`: get a single survey by survey id
-- `getQuestions()`: get questions from survey_question table
+- `getSurveyById()`: get a single survey by survey id.
+- `getQuestions()`: get questions from survey_question table.
 - `getResponses()`: get responses from survey_reponse table. 
-- `showGraph()`: interprete survey responses and show them to various graph types
+- `showGraph()`: interprete survey responses and show them to various graph types.
 
 #### Services
 
 1. `LogInUserService`
 - `LogInUser`: store user instance of log-in user.
-- `isValidUser()`: return boolean that if input email and password is valid user account
+- `isValidUser()`: return boolean that if input email and password is valid user account.
 
 2. `UserService`
-- `duplicateEmail()`: this function is used when user signs up. Before sending authenticate mail through input email, checks DB to find out if there is duplicate email
-- `createEmployee()`: create Employee account
-- `createEmployer()`: create Employer account
-- `updateEmployee()`: update Employee account
-- `updateEmployer()`: update Employer account
-- `getUserById()`: get User account by id. User can be either Employer or Employee
+- `duplicateEmail()`: this function is used when user signs up. Before sending authenticate mail through input email, checks DB to find out if there is duplicate email.
+- `createEmployee()`: create Employee account.
+- `createEmployer()`: create Employer account.
+- `updateEmployee()`: update Employee account.
+- `updateEmployer()`: update Employer account.
+- `getUserById()`: get User account by id. User can be either Employer or Employee.
 
 3. `commentService`
-- `getCommentsbyUserId()`: get list of comments by employer id
+- `getCommentsbyUserId()`: get list of comments by employer id.
 - `computeAverageStar()`: compute average star by looking up comments list and return it as double. 
-- `createComment()`: create comment
-- `updateComment()`: update comment
-- `deleteComment()`: delete comment
+- `createComment()`: create comment.
+- `updateComment()`: update comment.
+- `deleteComment()`: delete comment.
 
 4. `ArbeitService`
-- `getArbeitPosts()`: get all arbeit posts from DB
-- `getArbeitPostById()`: get a single arbeit post by id
+- `getArbeitPosts()`: get all arbeit posts from DB.
+- `getArbeitPostById()`: get a single arbeit post by id.
 - `filterArbeitPost()`: After calling getArbeitPosts(), filter the posts by arguments such as region, arbeit type and time zone. 
-- `createArbeitPost()`: create arbeit post
-- `updateArbeitPost()`: update arbeit post
-- `deleteArbeitPost()`: delete arbeit post
+- `createArbeitPost()`: create arbeit post.
+- `updateArbeitPost()`: update arbeit post.
+- `deleteArbeitPost()`: delete arbeit post.
 
 ResearchService and LectureService have similar structure with ArbeitService
 
