@@ -32,6 +32,73 @@ There are some specific attributes and tables which need additional explanation.
 ## Views
 ### UI
 https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
+
+0. `titleComponent`
+- subcomponent to all pages
+- show `Sign Up button`, `Sign In button` when 로그인 안했을 때
+- show `Sign Out button`, `My Page button` when 로그인 했을 때
+
+1. `main` (/)
+- Main page of our web-service
+- `Arbeit`, `Research Arbeit`, `Survey`, `Lecture` buttons to go to each bulletin
+
+2. `signUpMain` (/sign_up)
+- go to `(/sign_up/employee)` or `(/sign_up/employer)`
+
+3. `signUpEmployee (/sign_up/employee)
+- sign up as a employee
+- get `name`, `email`, `authentication code`, `password`, `password confirm` as user input
+
+4. `signUpEmployer (/sign_up/employer)
+- sign up as a employer
+- get `name`, `email`, `password`, `password confirm`, `company name`, `company address`, `representative name`, `representative phone number` as user input
+
+5. `signIn` (/sign_in)
+- get `email`, `password` as user input
+- if `email`, `password` are valid, go to `main`
+
+6. `myPageEmployee` (/employee_mypage)
+- enter by clicking `My Page Button` as employee
+- can edit `password`, `new password confirm`, `new password confirm`, `prefer region`, `prefer timeZone`, `prefer arbeitType`
+
+7. `myPageEmployer` (/employer_mypage)
+- enter by clicking `My Page Button` as employer
+- can edit `password`, `new password confirm`, `new password confirm`
+
+8. `arbeitBulletin` (/arbeit)
+- can filter or sort arbeit posts list
+
+9. `arbeitPostCreate` (/arbeit/create)
+- get `title`, `region`, `arbeitType`, `pay`, `content`, `managerName`, `managerPhoneNumber`, `timeZone` as user input
+
+10. `arbeitPostDetail` (/arbeit/:id)
+- show details about arbeit
+- by clicking `goToEmployerPage button`, can go to `employerPage`
+
+11. `arbeitPostEdit` (/arbeit/:id/edit)
+- similar to `arbeitPostCreate Page`
+
+12. `employerPage` (/employer/:id)
+- show employer's information
+- can leave a comment to the employer
+- show comments that the employer has received.
+- show average star points
+
+13. `surveyBulletin` (/survey)
+- show `surveyList`
+
+14. `surveyCreate` (/survey/create)
+- get `question title`, `question choice` as user input
+- `questionType` is objective question or subjective question
+- click `+` to add question or choice option, click `-` to delete
+
+15. `surveyDetail` (/survey/:id)
+- show details about survey
+- author can `delete` the survey or `viewResult` of the survey
+
+16. `surveyResult` (/survey/:id/result)
+- click `listTab` to view results as lists
+- click `graphTab` to view results as graphs
 ### Frontend Components
 (상수 그림)
 
