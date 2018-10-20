@@ -74,7 +74,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 10. `arbeitBulletinComponent` (/arbeit)
 - `createArbeitPost()`: go to create arbeit post page
 - `sortArbietPost()`: sort arbeitPostList by argument criterion. 
-- `displayArbeitPostAray()`: get array of arbeit posts that will be exposed to user by filtering some input arguments and then sort. 
+- `displayArbeitPostArray()`: get array of arbeit posts that will be exposed to user by filtering some input arguments and then sort. 
 
 11. `arbeitPostDetailComponent` (/arbeit/:id)
 - `onClickEmployerMyPage()`: go to employer page to examine the reputation of the employer.  
