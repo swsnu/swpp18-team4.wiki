@@ -155,7 +155,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 - `editArbeitPost()`: Update arbeit post.
 - `deleteArbeitPost()`: Delete arbeit post.
 
-12. `arbeitPostEditComponent` (/arbeit/:edit)
+12. `arbeitPostEditComponent` (/arbeit/:id/edit)
 - `confirm()`: Update edited version of arbeit post.
 - `goBack()`: Go back to arbeit detail page.
 
