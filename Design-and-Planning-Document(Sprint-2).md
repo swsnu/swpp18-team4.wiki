@@ -20,7 +20,7 @@ Underlined attributes are the primary key for each schema. For instance, `id` at
 
 Arrow means foreign key constraints. For example, `id` attribute in 'Survey_question' schema references `survey_id` attribute in `Post_survey` schema.
 
-There are some specific attributes and tables which needs additional explanation.
+There are some specific attributes and tables which need additional explanation.
 * `employer_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employer. Likewise, `employee_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employee. `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type consists of employer and employee. 
 * There are `register_date` and `last_modify_date` attribute in several tables. These are timestamp type, expressed like `YYYY-MM-DD HH:MM:SS`. This applies in `response-date` attribute of `Survey_response` schema commonly. `start_time` attribute in `Post_lecture` schema is date type, similar as timestamp type except for input method(user should input specific time).
 * `question_type` attribute of `Survey_question` is enum type, consists of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number), subjective-string(expected answer is string). We can determine expected answer type by this attribute. 
