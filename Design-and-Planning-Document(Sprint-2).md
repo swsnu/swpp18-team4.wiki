@@ -163,6 +163,9 @@ ResearchService and LectureService have similar structure with ArbeitService
 - `createResponse()`: create survey response
 - `deleteSurvey()`: delete Survey. when this function is called, it should all delete following survey questions and responses. 
 
+## api
+![api](https://user-images.githubusercontent.com/29042678/47261265-2742a800-d506-11e8-9904-2ee44ce83986.PNG)
+
 # Implementation Plan
 
 # Testing Plan
