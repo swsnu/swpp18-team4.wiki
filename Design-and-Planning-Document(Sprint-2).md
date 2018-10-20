@@ -8,7 +8,7 @@ _Rev. 1.0 2018-10-11 - initial version_
 
 # Design Details
 
-https://user-images.githubusercontent.com/29042678/47260292-c27e5200-d4f3-11e8-97cd-a07fbba68e35.JPG
+![models](https://user-images.githubusercontent.com/29042678/47260292-c27e5200-d4f3-11e8-97cd-a07fbba68e35.JPG)
 
 # Implementation Plan
 
