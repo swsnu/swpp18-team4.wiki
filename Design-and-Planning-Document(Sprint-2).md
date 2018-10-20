@@ -5,6 +5,7 @@ _Design and Planning Document_
 _Rev. 1.0 2018-10-11 - initial version_
 
 # System Architecture
+![image](https://user-images.githubusercontent.com/42975440/47261223-645a6a80-d505-11e8-9b1c-e47faa9f9967.png)
 
 # Design Details
 
