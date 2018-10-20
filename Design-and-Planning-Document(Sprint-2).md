@@ -173,7 +173,7 @@ Research and Lecture components are similar with Arbeit.
 - `getSurveyById()`: get a single survey by survey id.
 - `getQuestions()`: get questions from survey_question table.
 - `confirm()`: store html components in Response class, and post them it on survey_response table.
-- 'onClickSurveyResult()': Go to result page.
+- `onClickSurveyResult()`: Go to result page.
 
 16. `surveyCreateComponent` (/survey/create)
 - `onClickQuestionAdd()`: append a single entry in question array.
