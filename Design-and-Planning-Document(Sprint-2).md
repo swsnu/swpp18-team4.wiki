@@ -23,6 +23,136 @@ There are sufficient discussion of dividing 'User' schema into 'User', 'Employee
 
 We are still arguing about the data type of timezone in 'Employee_preference', 'Post_arbeit', 'Post_research' and response in 'survey-response', and this parts can be changed in subsequent sprints.  
 
+## Views
+### UI
+(용주 그림)
+### Frontend Components
+(상수 그림)
+
+#### Components
+
+mainComponent (/)
+-  onClickArbeitBulletin(): go to arbeit bulletin
+-  onClickResearchBulletin(): go to research bulletin
+-  onClickSurveyBulletin(): go to survey bulletin
+-  onClickLectureBulletin(): go to lecture bulletin
+
+titleComponent (/ all below)
+- ngOnInit(): check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button, Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
+- onClickSignIn(): go to sign in page
+- onClickSignUp(): go to sign up page
+- onClickSignOut(): user logs out 
+- onClickMyPage(): go to my page
+- onClickTitleImage(): go to main page if user clicks title image
+
+signInComponent (/sign_in)
+- onclickSignIn(): decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window. 
+
+signUpMainComponent (/sign_up)
+- onClickEmployerSignUp(): go to /sign_up/employer page 
+- onClickEmployeeSignUp(): go to /sign_up/employee page 
+
+signUpEmployeeComponent (/sign_up/employee)
+- authenticate(): when user clicks 'authenticate' button after entering email, checks if input email is duplicated and then sends authenticate code toward the email address. 
+- confirm(): check if all signup form is filled and valid. When the entry is successfully inserted user goes to my page. If it fails, pops alert window. 
+
+signUpEmployerComponent (/sign_up/employer)
+- confirm(): check if all signup form is filled and valid. When the entry is successfully inserted without email duplicate, user goes to my page. If it fails, pops alert window. Unlike signUpEmployeeComponent, employer's email may not be snumail, so TaDa does not send authentication code
+
+myPageEmployeeComponent (/employee_mypage)
+- ngOnInit(): get user information by log-in user id
+- confirm(): store all updated information on my page.
+
+myPageEmployerComponent (/employer_mypage)
+- ngOnInit(): get user information by log-in user id
+- confirm(): store all updated information on my page.
+
+employerPageComponent (/employer/:id)
+- ngOnInit(): get user information by log-in user id
+- getComments(): get comments and stars by employer id
+
+arbeitBulletinComponent (/arbeit)
+- createArbeitPost(): go to create arbeit post page
+- sortArbietPost(): sort arbeitPostList by argument criterion. 
+- displayArbeitPostAray(): get array of arbeit posts that will be exposed to user by filtering some input arguments and then sort. 
+
+arbeitPostDetailComponent (/arbeit/:id)
+- onClickEmployerMyPage: go to employer page to examine the reputation of the employer.  
+- onClickArbeitBulletin: go to arbeit bulletin 
+- editArbeitPost(): update arbeit post
+- deleteArbeitPost(): delete arbeit post
+
+arbeitPostEditComponent (/arbeit/:edit)
+- confirm(): update edited version of arbeit post
+- goBack(): go back to arbeit detail page
+
+arbeitPostCreateComponent (/arbeit/create)
+- confirm(): create arbeit post
+- goBack(): go back to arbeit bulletin
+
+Research and Lecture components are similar with Arbeit. 
+
+surveyDetailComponent (/survey/:id)
+- getSurveyById(): get a single survey by survey id
+- getQuestions(): get questions from survey_question table
+- confirm(): store html components in Response class, and post them it on survey_response table. 
+
+surveyCreateComponent (/survey/create)
+- onClickQuestionAdd(): append a single entry in question array
+- onClickQuestionAdd(): delete an entry in question array
+- onClickChoiceAdd(): append a single entry in choice array. Choice array is only created when user puts objective type question. 
+- onClickChoiceDelete(): delete an entry in choice array.
+- confirm(): processes all lines of questions on html and put it in to Question class. Post it on post_survey table and survey_question table. 
+
+surveyResultComponent (/survey/:id/result)
+- getSurveyById(): get a single survey by survey id
+- getQuestions(): get questions from survey_question table
+- getResponses(): get responses from survey_reponse table. 
+- showGraph(): interprete survey responses and show them to various graph types
+
+#### Services
+
+LogInUserService
+- LogInUser: store user instance of log-in user.
+- isValidUser(): return boolean that if input email and password is valid user account
+
+UserService
+- duplicateEmail(): this function is used when user signs up. Before sending authenticate mail through input email, checks DB to find out if there is duplicate email
+- createEmployee(): create Employee account
+- createEmployer(): create Employer account
+- updateEmployee(): update Employee account
+- updateEmployer(): update Employer account
+- getUserById(): get User account by id. User can be either Employer or Employee
+
+commentService
+- getCommentsbyUserId(): get list of comments by employer id
+- computeAverageStar(): compute average star by looking up comments list and return it as double. 
+- createComment(): create comment
+- updateComment(): update comment
+- deleteComment(): delete comment
+
+ArbeitService
+- getArbeitPosts(): get all arbeit posts from DB
+- getArbeitPostById(): get a single arbeit post by id
+- filterArbeitPost(): After calling getArbeitPosts(), filter the posts by arguments such as region, arbeit type and time zone. 
+- createArbeitPost(): create arbeit post
+- updateArbeitPost(): update arbeit post
+- deleteArbeitPost(): delete arbeit post
+
+ResearchService and LectureService have similar structure with ArbeitService
+
+SurveyService
+- ifAlreadyResponded(): figure out whether specific user already responded to a selected survey by looking up survey_response table
+- getSurveys(): get all surveys when entering to Survey Bulletin
+- getSurveyById(): get a single survey by survey Id
+- getQuestionsBySurveyId(): get a list of questions that corresponds to input survey Id
+- getResponsesBySurveyId(): get a list of reponses that corresponds to input suvey id
+- getRespondedSurveysByUserId(): get a list of survey lists that certain user reponded. When the user enters to survey bulletin, user can easily notice which survey is already done or not. 
+- createSurvey(): create survey
+- createQuestions(): create survey questions 
+- createResponse(): create survey response
+- deleteSurvey(): delete Survey. when this function is called, it should all delete following survey questions and responses. 
+
 # Implementation Plan
 
 # Testing Plan
