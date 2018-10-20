@@ -190,11 +190,11 @@ Research and Lecture components are similar with Arbeit.
 
 #### Services
 
-1. `LogInUserService`
+1. `logInUserService`
 - `LogInUser`: Store user instance of log-in user.
 - `isValidUser()`: Return boolean that if input email and password is valid user account.
 
-2. `UserService`
+2. `userService`
 - `duplicateEmail()`: This function is used when user signs up. Before sending authenticate mail through input email, checks DB to find out if there is duplicate email.
 - `createEmployee()`: Create Employee account.
 - `createEmployer()`: Create Employer account.
@@ -209,7 +209,7 @@ Research and Lecture components are similar with Arbeit.
 - `updateComment()`: Update comment.
 - `deleteComment()`: Delete comment.
 
-4. `ArbeitService`
+4. `arbeitService`
 - `getArbeitPosts()`: Get all arbeit posts from DB.
 - `getArbeitPostById()`: Get a single arbeit post by id.
 - `filterArbeitPost()`: After calling getArbeitPosts(), filter the posts by arguments such as region, arbeit type and time zone. 
@@ -217,9 +217,9 @@ Research and Lecture components are similar with Arbeit.
 - `updateArbeitPost()`: Update arbeit post.
 - `deleteArbeitPost()`: Delete arbeit post.
 
-ResearchService and LectureService have similar structure with ArbeitService
+`researchService` and `lectureService` have similar structure with `arbeitService`.
 
-5. `SurveyService`
+5. `surveyService`
 - `ifAlreadyResponded()`: Figure out whether specific user already responded to a selected survey by looking up survey_response table
 - `getSurveys()`: Get all surveys when entering to Survey Bulletin.
 - `getSurveyById()`: Get a single survey by survey Id.
