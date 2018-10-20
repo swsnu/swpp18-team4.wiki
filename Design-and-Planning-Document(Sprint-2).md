@@ -31,24 +31,24 @@ We are still arguing about the data type of timezone in 'Employee_preference', '
 
 #### Components
 
-1. mainComponent (/)
+1. `mainComponent` (/)
 -  `onClickArbeitBulletin()`: go to arbeit bulletin
--  onClickResearchBulletin(): go to research bulletin
--  onClickSurveyBulletin(): go to survey bulletin
--  onClickLectureBulletin(): go to lecture bulletin
+-  `onClickResearchBulletin()`: go to research bulletin
+-  `onClickSurveyBulletin()`: go to survey bulletin
+-  `onClickLectureBulletin()`: go to lecture bulletin
 
-titleComponent (/ all below)
-- ngOnInit(): check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button, Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
-- onClickSignIn(): go to sign in page
-- onClickSignUp(): go to sign up page
-- onClickSignOut(): user logs out 
-- onClickMyPage(): go to my page
-- onClickTitleImage(): go to main page if user clicks title image
+2. `titleComponent` (/ all below)
+- `ngOnInit()`: check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button, Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
+- `onClickSignIn()`: go to sign in page
+- `onClickSignUp()`: go to sign up page
+- `onClickSignOut()`: user logs out 
+- `onClickMyPage()`: go to my page
+- `onClickTitleImage()`: go to main page if user clicks title image
 
-signInComponent (/sign_in)
-- onclickSignIn(): decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window. 
+3. `signInComponent` (/sign_in)
+- `onclickSignIn()`: decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window. 
 
-signUpMainComponent (/sign_up)
+4. `signUpMainComponent` (/sign_up)
 - onClickEmployerSignUp(): go to /sign_up/employer page 
 - onClickEmployeeSignUp(): go to /sign_up/employee page 
 
