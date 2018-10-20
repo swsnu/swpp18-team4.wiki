@@ -14,7 +14,7 @@ This is our relational schema diagram. We will apply this for back-end django mo
 
 ![models](https://user-images.githubusercontent.com/29042678/47260292-c27e5200-d4f3-11e8-97cd-a07fbba68e35.JPG)
 
-Each rectangle is schema, composed of attributes and methods for the model.
+Each rectangle is schema, consists of attributes and methods for the model.
 
 Underlined attributes are the primary key for each schema. For instance, `id` attribute in `User` schema is primary key, and `id` & `user_id` attribute make up primary key for `Survey_response` schema.
 
