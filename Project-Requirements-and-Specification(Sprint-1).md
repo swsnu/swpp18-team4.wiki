@@ -40,7 +40,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 # User Stories
 
-### Case 1. Finding arbeit that you want (Sprint 2)
+### Case 1. Finding arbeit that you want (Sprint 3)
 - Feature: Search arbeit
 - Scenario: I want to find arbeit near SNU.
 - Acceptance test:
@@ -62,7 +62,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 3. Searching lab arbeit that you want (Sprint 2)
+### Case 3. Searching lab arbeit that you want (Sprint 3)
 - Feature: Search SNU lab arbeit.
 - Scenario: I want to participate one of SNU research as a subject.
 - Acceptance test: 
@@ -71,7 +71,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I move to 'research' bulletin board and see latest posts.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 4. Participating in survey (Sprint 2)
+### Case 4. Participating in survey (Sprint 4)
 - Feature: Search survey.
 - Scenario: I want to participate in survey in order to gain rewards.
 - Acceptance test: 
@@ -82,7 +82,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks to create post.
    - The real hourly pay that user proposes does not reach legal minimum hourly wage.
 
-### Case 5. Posting on survey bulletin board (Sprint 3)
+### Case 5. Posting on survey bulletin board (Sprint 4)
 - Feature: Make survey form and post it on 'survey' bulletin board
 - Scenario: I have to convey a survey as a 'Writing basic' class assignment.
 - Acceptance test:
@@ -93,7 +93,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks to create post.
    - The expected value of survey rewards calculated based on TaDa's algorithm.
 
-### Case 6. Checking result of survey (Sprint 4)
+### Case 6. Checking result of survey (Sprint 5)
 - Feature: Check result of my survey.
 - Scenario: I want to check my survey result.
 - Acceptance test: 
@@ -101,7 +101,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I click my article and click 'check'.
    - Then: A window that shows result pops.
 
-### Case 7. Participating lectures (Sprint 2)
+### Case 7. Participating lectures (Sprint 3)
 - Feature: Search lectures.
 - Scenario: I want to participate lecture and get some gifts.
 - Acceptance test: 
@@ -155,7 +155,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I see my review on the page and star is updated. 
 - Exception: User rates stars on review page without any single word of comment.
 
-### Case 13. Sorting posts (Sprint 3)
+### Case 13. Sorting posts (Sprint 4)
 - Feature: sort posts according to some criteria chosen by user.
 - Scenario: I want to respond to the survey in the order that the expected value of compensation is large. 
 - Acceptance Test:
@@ -164,7 +164,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I get a list of posts sorted by the chosen criterion.
 - Exception: User does not choose sorting criterion.
 
-### Case 14. Filtering posts (Sprint 3)
+### Case 14. Filtering posts (Sprint 4)
 - Feature: filter posts by some labels chosen by user.
 - Scenario: I want to get job which workplace is located only inside campus, not outside. 
 - Acceptance Test:
@@ -173,7 +173,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I get a list of posts filtered by the chosen label.
 - Exception: User does not choose label.
 
-### Case 15. Recommending arbeit (Sprint 4)
+### Case 15. Recommending arbeit (Sprint 5)
 - Feature: recommend arbeit automatically by employee's preference & time zone. 
 - Scenario: I want to get recommendation based on my preference & time zone, by site's automatic algorithm.
 - Acceptance Test:
@@ -183,7 +183,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception: User didn't register preference & time zone for arbeit completely.
 - Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
 
-### Case 16. Getting alarm (Sprint 3)
+### Case 16. Getting alarm (Sprint 5)
 - Feature: getting alarm for new arbeit, survey, lecture.
 - Scenario: I want to get alarm for new arbeit, survey, lecture. 
 - Acceptance Test:
