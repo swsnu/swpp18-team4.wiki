@@ -16,7 +16,7 @@ This is our relational schema diagram. We will apply this for back-end django mo
 
 Each rectangle is schema, composed of attributes and methods for the model.
 
-Underlined attribute is the primary key for each schema. For instance, `id` attribute in `User` schema is primary key, and `id` & `user_id` attribute make up primary key for `Survey_response` schema.
+Underlined attributes are the primary key for each schema. For instance, `id` attribute in `User` schema is primary key, and `id` & `user_id` attribute make up primary key for `Survey_response` schema.
 
 Arrow means foreign key constraints. For example, `id` attribute in 'Survey_question' schema references `survey_id` attribute in `Post_survey` schema.
 
