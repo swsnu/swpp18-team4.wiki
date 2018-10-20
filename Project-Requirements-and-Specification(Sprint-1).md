@@ -12,6 +12,7 @@ _Rev. 1.1 2018-10-16 - second version_
 
 _Rev. 1.2 2018-10-21 - third version_
 * _Update Implementation Plan_
+* _Add User Stories 0_
 
 # Project Abstract
 
@@ -39,6 +40,15 @@ There are several major arbeit websites such as ‘Alba Heaven’ or ‘Albamon�
 TaDa covers not only arbeit but also survey service. **Money survey**, a famous Korean survey website, share motto with TaDa - earn money through responding surveys. Money survey users can gain a point by answering the survey. However, the registering fee is too high(over $100). UI is too messy to post or answer the survey. TaDa users can make and respond surveys for free, and TaDa provides neat UI which can lessen users' repulsion for the website. 
 
 # User Stories
+
+### Case 0. Access TaDa main page (Sprint 2)
+- Feature: Access TaDa site
+- Scenario: I want to access TaDa main page and appreciate TaDa's sophisticated UI!
+- Acceptance test:
+   - Given: I opened my web browser after my PC is connected on Internet.
+   - When: I typed 'www.snutada.com' before pressing Enter key.
+   - Then: I move to TaDa main page.
+- Exception: Our TaDa server was down due to some error.
 
 ### Case 1. Finding arbeit that you want (Sprint 3)
 - Feature: Search arbeit
