@@ -25,7 +25,7 @@ We are still arguing about the data type of timezone in 'Employee_preference', '
 
 ## Views
 ### UI
-(용주 그림)
+https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 ### Frontend Components
 (상수 그림)
 
