@@ -251,18 +251,20 @@ Research and Lecture components are similar with Arbeit.
 
 # Testing Plan
 
-Testing Plan
-Unit Testing
--every components(including routing components), services, modules should be tested. we will test Angular6 using Jasmine & Karma,
-and will test Django using Python unit test. we set a goal of 90 percent code coverage.
+### Unit Testing
 
-Funtional Testing
--every APIs should be tested. same as unit testing, we will test Angular6 using Jasmine & Karma(via httpClient, Spy, etc.),
-and will test Django using Python unit test. we should test all servies and especially be careful about security against invaild access(by unauthorized user).
+every components(including routing components), services, modules should be tested. we will test Angular6 using Jasmine & Karma, and will test Django using Python unit test. we set a goal of 90 percent code coverage.
+
+### Funtional Testing
+
+every APIs should be tested. same as unit testing, we will test Angular6 using Jasmine & Karma(via httpClient, Spy, etc.),
+and will test Django using Python unit test. 
+we should test all servies and especially be careful about security against invaild access(by unauthorized user).
+
 In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, about Reaserch & Lecture, and in sprint 5, about Survey, Survey Question, Survey Response
 
-Acceptance & integration testing
+### Acceptance & integration testing
 
-- Acceptance testing: Mocha excellently supports for executing asynchronous test scenarios, and it is used for acceptance testing. Therefore We will exploit Mocha for testing user stories written in sprint 1. 
+Acceptance testing: Mocha excellently supports for executing asynchronous test scenarios, and it is used for acceptance testing. Therefore We will exploit Mocha for testing user stories written in sprint 1. 
 
-- Integration testing: As we already learned in practical class, we will use travis CI for integration test
+Integration testing: As we already learned in practical class, we will use travis CI for integration test
