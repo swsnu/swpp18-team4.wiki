@@ -248,3 +248,22 @@ Research and Lecture components are similar with Arbeit.
 # Implementation Plan
 
 # Testing Plan
+
+Testing Plan
+Unit Testing
+-every components(including routing components), services, modules should be tested. we will test Angular6 using Jasmine & Karma,
+and will test Django using Python unit test. we set a goal of 90 percent code coverage.
+
+Funtional Testing
+-every APIs should be tested. same as unit testing, we will test Angular6 using Jasmine & Karma(via httpClient, Spy, etc.),
+and will test Django using Python unit test. we should test all servies and especially be careful about security against invaild access(by unauthorized user).
+In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, about Reaserch & Lecture, and in sprint 5, about Survey, Survey Question, Survey Response
+
+Acceptance & integration testing (영작 바랍니다....ㅠㅠ)
+
+- Acceptance testing: Mocha 
+-> excellent support for executing asynchronous test scenarios, and can be used for acceptance testing
+ 그래서 sprint 1에서 적은 user story에 대해 mocha를 써서 testing 할 것이다!
+
+- Integration testing: travis CI 
+-> as we learned in practical class, we will use travid CI for integration test
