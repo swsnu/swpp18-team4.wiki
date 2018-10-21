@@ -5,12 +5,14 @@ _Design and Planning Document_
 _Rev. 1.0 2018-10-11 - initial version_
 
 # System Architecture
+
 ![image](https://user-images.githubusercontent.com/42975440/47261223-645a6a80-d505-11e8-9b1c-e47faa9f9967.png)
+
 
 # Design Details
 
 ## Models
-This is our relational schema diagram. We will apply this for back-end django models.
+This is our relational schema diagram. We will apply this for django models.
 
 ![models](https://user-images.githubusercontent.com/29042678/47260292-c27e5200-d4f3-11e8-97cd-a07fbba68e35.JPG)
 
@@ -21,16 +23,18 @@ Underlined attributes are the primary key for each schema. For instance, `id` at
 Arrow means foreign key constraints. For example, `id` attribute in 'Survey_question' schema references `survey_id` attribute in `Post_survey` schema.
 
 There are some specific attributes and tables which need additional explanation.
-* `employer_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employer. Likewise, `employee_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employee. `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type consists of employer and employee. 
+* `employer_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employer. Likewise, `employee_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employee. `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee. 
 * There are `register_date` and `last_modify_date` attribute in several tables. These are timestamp type, expressed like `YYYY-MM-DD HH:MM:SS`. This applies in `response-date` attribute of `Survey_response` schema commonly. `start_time` attribute in `Post_lecture` schema is date type, similar as timestamp type except for input method(user should input specific time).
-* `question_type` attribute of `Survey_question` is enum type, consists of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number), subjective-string(expected answer is string). We can determine expected answer type by this attribute. 
+* `question_type` attribute of `Survey_question` is enum type, one of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number), subjective-string(expected answer is string). We can determine expected answer type by this attribute. 
 * `is_essential` attribute of `Survey_question` is bool type, must answer(not null) when it's true.
 * `last_modify_date` isn't an attribute of `Post_survey` schema, cause we will not support edit for survey posts - however, this can be changed in subsequent sprint.  
 * There are sufficient discussion of dividing `User` schema into `User`, `Employee_preference`, `Employer_introduction` and separating `Star&Comments` from posts(subordinate to `Employer`, not each posts).
 * Since we are still arguing about the data type of `timezone` attribute of `Employee_preference`, `Post_arbeit`, `Post_research`, `choice` attribute of `Survey_question`, and `response` attribute of `Survey-response`, this parts can be changed in subsequent sprints.  
 
 ## Views
+
 ### UI
+
 https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 ![image](https://user-images.githubusercontent.com/36505122/47266316-a28c7400-d56f-11e8-91e9-6fb601a9d4a6.png)
 
@@ -102,6 +106,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 - Click `graphTab` to view results as graphs
 
 17. List, create, detail, edit page for `researchArbeit`, `lecture` are skipped because they are similar to `arbeit`
+
 ### Frontend Components
 
 Here are relations between components.
@@ -125,7 +130,7 @@ Note that, in our model, every http interaction must be in service components. H
 -  `onClickLectureBulletin()`: Go to lecture bulletin.
 
 2. `titleComponent` (/ all below)
-- `ngOnInit()`: Check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button, Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
+- `ngOnInit()`: Check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button and Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
 - `onClickSignIn()`: Go to sign in page.
 - `onClickSignUp()`: Go to sign up page.
 - `onClickSignOut()`: User logs out.
@@ -133,18 +138,18 @@ Note that, in our model, every http interaction must be in service components. H
 - `onClickTitleImage()`: Go to main page if user clicks title image.
 
 3. `signInComponent` (/sign_in)
-- `onclickSignIn()`: Decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window. 
+- `onclickSignIn()`: Decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window with error message when fails. 
 
 4. `signUpMainComponent` (/sign_up)
 - `onClickEmployerSignUp()`: Go to /sign_up/employer page.
 - `onClickEmployeeSignUp()`: Go to /sign_up/employee page.
 
 5. `signUpEmployeeComponent` (/sign_up/employee)
-- `authenticate()`: When user clicks 'authenticate' button after entering email, checks if input email is duplicated and then sends authenticate code toward the email address. 
-- `confirm()`: Check if all signup form is filled and valid. When the entry is successfully inserted user goes to my page. If it fails, pops alert window. 
+- `authenticate()`: When user clicks 'authenticate' button after fills in 'email', checks if input email is duplicated and then sends authenticate code toward the email address. 
+- `confirm()`: Check if all signup form is filled and valid. When the entry is successful, signed user goes to my page. If it fails, pops alert window with error message. 
 
 6. `signUpEmployerComponent` (/sign_up/employer)
-- `confirm()`: Check if all signup form is filled and valid. When the entry is successfully inserted without email duplicate, user goes to my page. If it fails, pops alert window. Unlike signUpEmployeeComponent, employer's email may not be snumail, so TaDa does not send authentication code.
+- `confirm()`: Check if all signup form is filled and valid. When the entry is successful without email duplicate, signed user goes to my page. If it fails, pops alert window with error message. Unlike signUpEmployeeComponent, employer's email may not be SNUmail, so TaDa does not send authentication code.
 
 7. `myPageEmployeeComponent` (/employee_mypage)
 - `ngOnInit()`: Get user information by log-in user id.
@@ -161,7 +166,7 @@ Note that, in our model, every http interaction must be in service components. H
 10. `arbeitBulletinComponent` (/arbeit)
 - `createArbeitPost()`: Go to create arbeit post page.
 - `sortArbietPost()`: Sort arbeitPostList by argument criterion.
-- `displayArbeitPostArray()`: Get array of arbeit posts that will be exposed to user by filtering some input arguments and then sort. 
+- `displayArbeitPostArray()`: Get array of arbeit posts that will be exposed to user filtered by some input arguments and then sorted. 
 
 11. `arbeitPostDetailComponent` (/arbeit/:id)
 - `onClickEmployerMyPage()`: Go to employer page to examine the reputation of the employer.  
@@ -177,7 +182,7 @@ Note that, in our model, every http interaction must be in service components. H
 - `confirm()`: Create arbeit post.
 - `goBack()`: Go back to arbeit bulletin.
 
-Research and Lecture components are similar with Arbeit. 
+Research and Lecture components are similar to Arbeit components 10 ~ 13.
 
 14. `surveyBulletinComponent`
 - `createSurveyPost()`: Go to create survey post page.
@@ -199,14 +204,14 @@ Research and Lecture components are similar with Arbeit.
 17. `surveyResultComponent` (/survey/:id/result)
 - `getSurveyById()`: Get a single survey by survey id.
 - `getQuestions()`: Get questions from survey_question table.
-- `getResponses()`: Get responses from survey_reponse table. 
-- `showGraph()`: Interprete survey responses and show them to various graph types.
+- `getResponses()`: Get responses from survey_response table. 
+- `showGraph()`: Analyze survey responses and show them to various graph types.
 
 #### Services
 
 1. `logInUserService`
 - `LogInUser`: Store user instance of log-in user.
-- `isValidUser()`: Return boolean that if input email and password is valid user account.
+- `isValidUser()`: Return boolean value that if input email and password is valid user account.
 
 2. `userService`
 - `duplicateEmail()`: This function is used when user signs up. Before sending authenticate mail through input email, checks DB to find out if there is duplicate email.
@@ -217,7 +222,7 @@ Research and Lecture components are similar with Arbeit.
 - `getUserById()`: Get User account by id. User can be either Employer or Employee.
 
 3. `commentService`
-- `getCommentsbyUserId()`: Get list of comments by employer id.
+- `getCommentsbyUserId()`: Get list of comments relevant to employer id.
 - `computeAverageStar()`: Compute average star by looking up comments list and return it as double. 
 - `createComment()`: Create comment.
 - `updateComment()`: Update comment.
@@ -231,22 +236,26 @@ Research and Lecture components are similar with Arbeit.
 - `updateArbeitPost()`: Update arbeit post.
 - `deleteArbeitPost()`: Delete arbeit post.
 
-`researchService` and `lectureService` have similar structure with `arbeitService`.
+`researchService` and `lectureService` have similar structure to `arbeitService`.
 
 5. `surveyService`
 - `ifAlreadyResponded()`: Figure out whether specific user already responded to a selected survey by looking up survey_response table
-- `getSurveys()`: Get all surveys when entering to Survey Bulletin.
-- `getSurveyById()`: Get a single survey by survey Id.
-- `getQuestionsBySurveyId()`: Get a list of questions that corresponds to input survey Id.
-- `getResponsesBySurveyId()`: Get a list of reponses that corresponds to input suvey id.
-- `getRespondedSurveysByUserId()`: Get a list of survey lists that certain user reponded. When the user enters to survey bulletin, user can easily notice which survey is already done or not. 
+- `getSurveys()`: Get all surveys when user entered to Survey Bulletin.
+- `getSurveyById()`: Get a single survey by survey id.
+- `getQuestionsBySurveyId()`: Get a list of questions that corresponds to survey id.
+- `getResponsesBySurveyId()`: Get a list of responses that corresponds to survey id.
+- `getRespondedSurveysByUserId()`: Get a list of survey that certain user responded. When the user enters to survey bulletin, user can easily notice which survey is already done or not. 
 - `createSurvey()`: Create survey.
 - `createQuestions()`: Create survey questions.
 - `createResponse()`: Create survey response.
-- `deleteSurvey()`: Delete Survey. when this function is called, it should all delete following survey questions and responses. 
+- `deleteSurvey()`: Delete Survey. When this function is called, it should delete all following survey questions and responses. 
 
 ## API
-![api](https://user-images.githubusercontent.com/29042678/47261265-2742a800-d506-11e8-9904-2ee44ce83986.PNG)
+Our REST API structure is like this:
+
+![api](https://user-images.githubusercontent.com/29042678/47267407-601e6380-d57e-11e8-861b-2c40bce08628.PNG)
+
+Note that `Posts` in MVC is divided into `Arbeit Post`, `Research Post`, `Lecture Post`, and `Survey Post`.
 
 # Implementation Plan
 
