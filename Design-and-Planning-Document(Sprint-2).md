@@ -254,15 +254,15 @@ Research and Lecture components are similar with Arbeit.
 
 ### Unit Testing
 
-every components(including routing components), services, modules should be tested. we will test Angular6 using Jasmine & Karma, and will test Django using Python unit test. we set a goal of 90 percent code coverage.
+Every components(including routing components), services, modules should be tested. We will test Angular6 using Jasmine & Karma, and will test Django using Python unit test. We set a goal of 90 percent code coverage.
 
 ### Funtional Testing
 
-every APIs should be tested. same as unit testing, we will test Angular6 using Jasmine & Karma(via httpClient, Spy, etc.),
+Every APIs should be tested. Same as unit testing, we will test Angular6 using Jasmine & Karma(via httpClient, Spy, etc.),
 and will test Django using Python unit test. 
-we should test all servies and especially be careful about security against invaild access(by unauthorized user).
+We should test all servies and especially be careful about security against invaild access(by unauthorized user).
 
-In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, about Reaserch & Lecture, and in sprint 5, about Survey, Survey Question, Survey Response.
+In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, we will test APIs about Reaserch & Lecture, and about Survey, Survey Question, Survey Response in sprint 5,.
 
 ### Acceptance & integration testing
 
