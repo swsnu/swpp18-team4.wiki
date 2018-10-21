@@ -41,7 +41,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 # User Stories
 
-### Case 0. Access TaDa main page (Sprint 2)
+### Case 0. Access TaDa main page (Sprint 3)
 - Feature: Access TaDa site
 - Scenario: I want to access TaDa main page for appreciating TaDa's sophisticated UI!
 - Acceptance test:
