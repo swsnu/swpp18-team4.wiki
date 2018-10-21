@@ -105,6 +105,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 ![pic1-2](https://user-images.githubusercontent.com/19528429/47261989-6bd63f80-d516-11e8-80a1-4907bc57835d.png)
 ![pic1-3](https://user-images.githubusercontent.com/19528429/47261990-6e389980-d516-11e8-9a84-9d5a966a129c.png)
 
+Note that, in our model, every http interaction must be in service components. Here are relations between service and component.
 
 ![pic2-1](https://user-images.githubusercontent.com/19528429/47261991-70025d00-d516-11e8-81f5-e2efe13a9cc2.png)
 ![pic2-2](https://user-images.githubusercontent.com/19528429/47261992-71cc2080-d516-11e8-97a7-213ff4006737.png)
