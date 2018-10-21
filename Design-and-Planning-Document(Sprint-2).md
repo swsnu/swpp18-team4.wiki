@@ -100,6 +100,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 - Click `listTab` to view results as lists
 - Click `graphTab` to view results as graphs
 ### Frontend Components
+![pic1](https://user-images.githubusercontent.com/19528429/47261988-68db4f00-d516-11e8-917c-d31e3cdedacc.png)
 (상수 그림)
 
 #### Components
