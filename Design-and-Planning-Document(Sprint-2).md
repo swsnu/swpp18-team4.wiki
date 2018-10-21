@@ -45,11 +45,11 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 2. `signUpMain` (/sign_up)
 - Go to `(/sign_up/employee)` or `(/sign_up/employer)`
 
-3. `signUpEmployee (/sign_up/employee)
+3. `signUpEmployee` (/sign_up/employee)
 - Sign up as a employee
 - Get `name`, `email`, `authentication code`, `password`, `password confirm` as user input
 
-4. `signUpEmployer (/sign_up/employer)
+4. `signUpEmployer` (/sign_up/employer)
 - Sign up as a employer
 - Get `name`, `email`, `password`, `password confirm`, `company name`, `company address`, `representative name`, `representative phone number` as user input
 
@@ -259,11 +259,8 @@ Funtional Testing
 and will test Django using Python unit test. we should test all servies and especially be careful about security against invaild access(by unauthorized user).
 In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, about Reaserch & Lecture, and in sprint 5, about Survey, Survey Question, Survey Response
 
-Acceptance & integration testing (영작 바랍니다....ㅠㅠ)
+Acceptance & integration testing
 
-- Acceptance testing: Mocha 
--> excellent support for executing asynchronous test scenarios, and can be used for acceptance testing
- 그래서 sprint 1에서 적은 user story에 대해 mocha를 써서 testing 할 것이다!
+- Acceptance testing: Mocha excellently supports for executing asynchronous test scenarios, and it is used for acceptance testing. Therefore We will exploit Mocha for testing user stories written in sprint 1. 
 
-- Integration testing: travis CI 
--> as we learned in practical class, we will use travid CI for integration test
+- Integration testing: As we already learned in practical class, we will use travis CI for integration test
