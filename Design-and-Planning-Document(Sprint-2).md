@@ -261,10 +261,10 @@ every APIs should be tested. same as unit testing, we will test Angular6 using J
 and will test Django using Python unit test. 
 we should test all servies and especially be careful about security against invaild access(by unauthorized user).
 
-In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, about Reaserch & Lecture, and in sprint 5, about Survey, Survey Question, Survey Response
+In sprint 3, we will test APIs about User, Comment, Arbeit. In sprint 4, about Reaserch & Lecture, and in sprint 5, about Survey, Survey Question, Survey Response.
 
 ### Acceptance & integration testing
 
 Acceptance testing: Mocha excellently supports for executing asynchronous test scenarios, and it is used for acceptance testing. Therefore We will exploit Mocha for testing user stories written in sprint 1. 
 
-Integration testing: As we already learned in practical class, we will use travis CI for integration test
+Integration testing: As we already learned in practical class, we will use travis CI for integration test.
