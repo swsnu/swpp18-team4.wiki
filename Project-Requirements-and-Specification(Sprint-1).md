@@ -72,7 +72,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 3. Searching lab arbeit that you want (Sprint 3)
+### Case 3. Searching lab arbeit that you want (Sprint 4)
 - Feature: Search SNU lab arbeit.
 - Scenario: I want to participate one of SNU research as a subject.
 - Acceptance test: 
@@ -111,7 +111,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I click my article and click 'check'.
    - Then: A window that shows result pops.
 
-### Case 7. Participating lectures (Sprint 3)
+### Case 7. Participating lectures (Sprint 4)
 - Feature: Search lectures.
 - Scenario: I want to participate lecture and get some gifts.
 - Acceptance test: 
