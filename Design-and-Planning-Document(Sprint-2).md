@@ -99,6 +99,8 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 16. `surveyResult` (/survey/:id/result)
 - Click `listTab` to view results as lists
 - Click `graphTab` to view results as graphs
+
+17. List, create, detail, edit page for `researchArbeit`, `lecture` is skipped because they are similar to `arbeit`
 ### Frontend Components
 
 Here are relations between components.
