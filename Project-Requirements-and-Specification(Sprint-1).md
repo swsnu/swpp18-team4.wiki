@@ -10,7 +10,7 @@ _Rev. 1.1 2018-10-16 - second version_
 * _Add User Interface Requirements_
 * _Add Implementation Plan(When we will implement each function applicable to User Story)_
 
-_Rev. 1.2 2018-10-21 - third version_
+_Rev. 1.2 2018-10-22 - third version_
 * _Update Implementation Plan_
 * _Add User Stories 0_
 
@@ -81,7 +81,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I move to 'research' bulletin board and see latest posts.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 4. Participating in survey (Sprint 4)
+### Case 4. Participating in survey (Sprint 5)
 - Feature: Search survey.
 - Scenario: I want to participate in survey in order to gain rewards.
 - Acceptance test: 
@@ -92,7 +92,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - User does not fill all essential blanks to create post.
    - The real hourly pay that user proposes does not reach legal minimum hourly wage.
 
-### Case 5. Posting on survey bulletin board (Sprint 4)
+### Case 5. Posting on survey bulletin board (Sprint 5)
 - Feature: Make survey form and post it on 'survey' bulletin board
 - Scenario: I have to convey a survey as a 'Writing basic' class assignment.
 - Acceptance test:
