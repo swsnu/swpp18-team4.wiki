@@ -2,7 +2,7 @@ _SoHwakAl(www.snutada.com)_
 
 _Design and Planning Document_
 
-_Rev. 1.0 2018-10-11 - initial version_
+_Rev. 1.0 2018-10-21 - initial version_
 
 # System Architecture
 
@@ -40,12 +40,12 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 
 0. `titleComponent`
 - Subcomponent to all pages
-- Show `Sign Up button`, `Sign In button` when user has not logged in yet.
-- Show `Sign Out button`, `My Page button` when user has already logged in.
+- Show `Sign Up button`, `Sign In button` when user has not logged in yet
+- Show `Sign Out button`, `My Page button` when user has already logged in
 
 1. `main` (/)
 - Main page of our web-service
-- `Arbeit`, `Research Arbeit`, `Survey`, `Lecture` buttons to go to each bulletin
+- `Arbeit`, `Research Arbeit`, `Survey`, `Lecture` buttons navigate to each bulletin
 
 2. `signUpMain` (/sign_up)
 - Go to `(/sign_up/employee)` or `(/sign_up/employer)`
@@ -60,7 +60,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 
 5. `signIn` (/sign_in)
 - Get `email`, `password` as user input
-- If `email`, `password` are valid, go to `main`
+- If `email` and `password` are valid, go to `main`
 
 6. `myPageEmployee` (/employee_mypage)
 - Enter by clicking `My Page Button` as employee
@@ -78,7 +78,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 
 10. `arbeitPostDetail` (/arbeit/:id)
 - Show details about arbeit
-- By clicking `goToEmployerPage button`, can go to `employerPage`
+- Can go to `employerPage` by clicking `goToEmployerPage` button
 
 11. `arbeitPostEdit` (/arbeit/:id/edit)
 - Similar to `arbeitPostCreate Page`
@@ -86,7 +86,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 12. `employerPage` (/employer/:id)
 - Show employer's information
 - Can leave a comment to the employer
-- Show comments that the employer has received.
+- Show comments that the employer has received
 - Show average star points
 
 13. `surveyBulletin` (/survey)
@@ -94,7 +94,7 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 
 14. `surveyCreate` (/survey/create)
 - Get `question title`, `question choice` as user input
-- `questionType` is objective question or subjective question
+- `questionType` is one of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number), subjective-string(expected answer is string).
 - Click `+` to add question or choice option, click `-` to delete
 
 15. `surveyDetail` (/survey/:id)
@@ -105,9 +105,9 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 - Click `listTab` to view results as lists
 - Click `graphTab` to view results as graphs
 
-17. List, create, detail, edit page for `researchArbeit`, `lecture` are skipped because they are similar to `arbeit`
+**List, create, detail, edit page for `research`, `lecture` are skipped because they are similar to `arbeit`.**
 
-### Frontend Components
+### Front-end Components
 
 Here are relations between components.
 
@@ -130,7 +130,7 @@ Note that, in our model, every http interaction must be in service components. H
 -  `onClickLectureBulletin()`: Go to lecture bulletin.
 
 2. `titleComponent` (/ all below)
-- `ngOnInit()`: Check the log-in state of user and decide what buttons should be exposed. If user is not log-in, user must see Signin button and Sign-up button. If user is log-in, user must see SignOut button and MyPage button. 
+- `ngOnInit()`: Check the log-in state of user and decide what buttons should be exposed. If user is not logged-in, user must see Signin button and Sign-up button. If user is logged-in, user must see SignOut button and MyPage button. 
 - `onClickSignIn()`: Go to sign in page.
 - `onClickSignUp()`: Go to sign up page.
 - `onClickSignOut()`: User logs out.
@@ -182,7 +182,7 @@ Note that, in our model, every http interaction must be in service components. H
 - `confirm()`: Create arbeit post.
 - `goBack()`: Go back to arbeit bulletin.
 
-Research and Lecture components are similar to Arbeit components 10 ~ 13.
+**Research and Lecture components are similar to Arbeit components 10 ~ 13.**
 
 14. `surveyBulletinComponent`
 - `createSurveyPost()`: Go to create survey post page.
@@ -239,7 +239,7 @@ Research and Lecture components are similar to Arbeit components 10 ~ 13.
 `researchService` and `lectureService` have similar structure to `arbeitService`.
 
 5. `surveyService`
-- `ifAlreadyResponded()`: Figure out whether specific user already responded to a selected survey by looking up survey_response table
+- `ifAlreadyResponded()`: Figure out whether specific user already responded to a selected survey by looking up survey_response table.
 - `getSurveys()`: Get all surveys when user entered to Survey Bulletin.
 - `getSurveyById()`: Get a single survey by survey id.
 - `getQuestionsBySurveyId()`: Get a list of questions that corresponds to survey id.
