@@ -20,16 +20,17 @@ Each rectangle is schema, consists of attributes and methods for the model.
 
 Underlined attributes are the primary key for each schema. For instance, `id` attribute in `User` schema is primary key, and `id` & `user_id` attribute make up primary key for `Survey_response` schema.
 
-Arrow means foreign key constraints. For example, `id` attribute in 'Survey_question' schema references `survey_id` attribute in `Post_survey` schema.
+Arrow means foreign key constraints. For example, `id` attribute in `Survey_question` schema references `survey_id` attribute in `Post_survey` schema.
 
 There are some specific attributes and tables which need additional explanation.
+
 * `employer_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employer. Likewise, `employee_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employee. `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee. 
 * There are `register_date` and `last_modify_date` attribute in several tables. These are timestamp type, expressed like `YYYY-MM-DD HH:MM:SS`. This applies in `response-date` attribute of `Survey_response` schema commonly. `start_time` attribute in `Post_lecture` schema is date type, similar as timestamp type except for input method(user should input specific time).
-* `question_type` attribute of `Survey_question` is enum type, one of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number), subjective-string(expected answer is string). We can determine expected answer type by this attribute. 
-* `is_essential` attribute of `Survey_question` is bool type, must answer(not null) when it's true.
-* `last_modify_date` isn't an attribute of `Post_survey` schema, cause we will not support edit for survey posts - however, this can be changed in subsequent sprint.  
-* There are sufficient discussion of dividing `User` schema into `User`, `Employee_preference`, `Employer_introduction` and separating `Star&Comments` from posts(subordinate to `Employer`, not each posts).
-* Since we are still arguing about the data type of `timezone` attribute of `Employee_preference`, `Post_arbeit`, `Post_research`, `choice` attribute of `Survey_question`, and `response` attribute of `Survey-response`, this parts can be changed in subsequent sprints.  
+* `question_type` attribute of `Survey_question` is enum type, one of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number type), subjective-string(expected answer is string type). We can determine expected answer type by this attribute. 
+* `is_essential` attribute of `Survey_question` is bool type. The question must be answered(not null) when it's true.
+* `last_modify_date` isn't an attribute of `Post_survey` schema, cause we will not support edit for survey posts - however, this can be changed in subsequent sprints.  
+* There are sufficient discussion of dividing `User` schema into `User`, `Employee_preference`, `Employer_introduction` and separating `Star&Comments` from posts(subordinate to `Employer`, not each post).
+* Since we are still arguing about the data type of `timezone` attribute of `Employee_preference`, `Post_arbeit`, `Post_research`, `choice` attribute of `Survey_question`, and `response` attribute of `Survey-response`, these parts can be changed in subsequent sprints at a high rate.  
 
 ## Views
 
