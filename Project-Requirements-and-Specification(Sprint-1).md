@@ -45,8 +45,8 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Feature: Access TaDa site
 - Scenario: I want to access TaDa main page for appreciating TaDa's sophisticated UI!
 - Acceptance test:
-   - Given: I opened my web browser after my PC is connected on Internet.
-   - When: I typed 'www.snutada.com' before pressing Enter key.
+   - Given: I opened my web browser with my PC connected on Internet.
+   - When: I type 'www.snutada.com' and press Enter key.
    - Then: I move to TaDa main page and see 4 eggs.
 - Exception: Our TaDa server was down due to some error.
 
