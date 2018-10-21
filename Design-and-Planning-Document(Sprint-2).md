@@ -101,6 +101,8 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 - Click `graphTab` to view results as graphs
 ### Frontend Components
 
+Here are relations between components.
+
 ![pic1-1](https://user-images.githubusercontent.com/19528429/47261988-68db4f00-d516-11e8-917c-d31e3cdedacc.png)
 ![pic1-2](https://user-images.githubusercontent.com/19528429/47261989-6bd63f80-d516-11e8-80a1-4907bc57835d.png)
 ![pic1-3](https://user-images.githubusercontent.com/19528429/47261990-6e389980-d516-11e8-9a84-9d5a966a129c.png)
