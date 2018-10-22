@@ -37,6 +37,7 @@ There are some specific attributes and tables which need additional explanation.
 ### UI
 
 https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
+![image](https://user-images.githubusercontent.com/36505122/47277850-0b6efd00-d5ff-11e8-9387-c93783d50563.png)
 
 0. `titleComponent`
 - Subcomponent to all pages
