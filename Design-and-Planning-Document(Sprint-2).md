@@ -260,6 +260,26 @@ Note that `Posts` in MVC is divided into `Arbeit Post`, `Research Post`, `Lectur
 
 # Implementation Plan
 
+We classified tasks for this project by component or function. The corresponding service and back-end deployment were also included.
+In 'Difficulty', one white star means half of black star. The more stars there are, the more difficult they are to implement.
+'Dependency' specifies components that must be created after this component is created.
+
+This is our implementation plan in sprint 3:
+
+
+First of all, our team will discuss the CSS(Bootstrap) we will use in this project with the main page.
+We must complete 'Title' and 'SignIn' before other components.
+
+
+This is our implementation plan in sprint 4:
+
+'Research' and 'Lecture' are expected to take less time since it has similar structure as 'Arbeit'.
+In the case of 'Sorting & Filtering posts', it is expected to be challenge.
+
+In sprint 5, we plan to implement 'SurveyBulletin', 'SurveyCreate', 'SurveyDetail', 'SurveyResult' components, also 'Recommending System(Optional)' and 'Alarm System(Optional)'. A specific implementation plan will be made after the sprint has progressed to some extent.
+
+All implementation plans can be changed after actual implementation.
+
 # Testing Plan
 
 ### Unit Testing
