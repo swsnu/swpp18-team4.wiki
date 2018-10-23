@@ -297,7 +297,7 @@ Every APIs should be tested. Same as unit testing, we will test Angular6 using J
 and will test Django using Python unit test. 
 We should test all services and especially be careful about security against invaild access(by unauthorized user).
 
-In sprint 3, we will test APIs about User and Arbeit. In sprint 4, we will test APIs about Research & Lecture, and about Comment, Survey, Survey Question, Survey Response in sprint 5.
+In sprint 3, we will test APIs about User and Arbeit. In sprint 4, we will test APIs about Research & Lecture, and about Comment, Survey, Survey Question, Survey Response in sprint 5. (based on implementation plan)
 
 ### Acceptance & integration testing
 
