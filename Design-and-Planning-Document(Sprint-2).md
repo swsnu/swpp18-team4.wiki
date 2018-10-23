@@ -6,7 +6,7 @@ _Rev. 1.0 2018-10-21 - initial version_
 
 # System Architecture
 
-![image](https://user-images.githubusercontent.com/42975440/47261223-645a6a80-d505-11e8-9b1c-e47faa9f9967.png)
+![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
 
 
 # Design Details
@@ -107,6 +107,9 @@ https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
 - Click `graphTab` to view results as graphs
 
 **List, create, detail, edit page for `research`, `lecture` are skipped because they are similar to `arbeit`.**
+
+## Controller
+![image](https://user-images.githubusercontent.com/42975440/47340453-3fb6ec00-d6d9-11e8-8d48-6d44a8b409d9.png)
 
 ### Front-end Components
 
