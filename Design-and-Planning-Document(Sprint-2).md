@@ -267,21 +267,21 @@ We classified tasks for this project by component or function. The corresponding
 In 'Difficulty', one white star means half of black star. The more stars there are, the more difficult they are to implement.
 'Dependency' specifies components that must be created after this component is created.
 
-This is our implementation plan in sprint 3:
+**This is our implementation plan in sprint 3:**
 
-![sprint3](https://user-images.githubusercontent.com/29042678/47339822-5d835180-d6d7-11e8-890b-ef6b14b4b8fc.PNG)
+![sprint3](https://user-images.githubusercontent.com/29042678/47340692-029f2980-d6da-11e8-9e28-04c8fb61776a.PNG)
 
 First of all, our team will discuss the CSS(Bootstrap) we will use in this project with the main page.
 We must complete 'Title' and 'SignIn' before other components.
 
-This is our implementation plan in sprint 4:
+**This is our implementation plan in sprint 4:**
 
-![sprint4](https://user-images.githubusercontent.com/29042678/47339826-5f4d1500-d6d7-11e8-9ab5-bd32b10f6cc1.PNG)
+![sprint4](https://user-images.githubusercontent.com/29042678/47340700-06cb4700-d6da-11e8-8d27-192cc52d9578.PNG)
 
 'Research' and 'Lecture' are expected to take less time since it has similar structure as 'Arbeit'.
 In the case of 'Sorting & Filtering posts', it is expected to be challenge.
 
-In sprint 5, we plan to implement 'SurveyBulletin', 'SurveyCreate', 'SurveyDetail', 'SurveyResult' components, also 'Recommending System(Optional)' and 'Alarm System(Optional)'. A specific implementation plan will be made after the sprint has progressed to some extent.
+**In sprint 5,** we plan to implement 'SurveyBulletin', 'SurveyCreate', 'SurveyDetail', 'SurveyResult' components, also 'Recommending System(Optional)' and 'Alarm System(Optional)'. A specific implementation plan will be made after the sprint has progressed to some extent.
 
 All implementation plans can be changed after actual implementation.
 
