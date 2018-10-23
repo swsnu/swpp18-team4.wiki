@@ -263,7 +263,7 @@ Note that `Posts` in MVC is divided into `Arbeit Post`, `Research Post`, `Lectur
 
 # Implementation Plan
 
-We classified tasks for this project by component or function. The corresponding service and back-end deployment were also included.
+Since User Stories are deeply connected with front-end components, we classified tasks for this project by component or function. The corresponding service and back-end deployment were also included.
 In 'Difficulty', one white star means half of black star. The more stars there are, the more difficult they are to implement.
 'Dependency' specifies components that must be created after this component is created.
 
