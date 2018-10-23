@@ -266,12 +266,14 @@ In 'Difficulty', one white star means half of black star. The more stars there a
 
 This is our implementation plan in sprint 3:
 
+![sprint3](https://user-images.githubusercontent.com/29042678/47339822-5d835180-d6d7-11e8-890b-ef6b14b4b8fc.PNG)
 
 First of all, our team will discuss the CSS(Bootstrap) we will use in this project with the main page.
 We must complete 'Title' and 'SignIn' before other components.
 
-
 This is our implementation plan in sprint 4:
+
+![sprint4](https://user-images.githubusercontent.com/29042678/47339826-5f4d1500-d6d7-11e8-9ab5-bd32b10f6cc1.PNG)
 
 'Research' and 'Lecture' are expected to take less time since it has similar structure as 'Arbeit'.
 In the case of 'Sorting & Filtering posts', it is expected to be challenge.
