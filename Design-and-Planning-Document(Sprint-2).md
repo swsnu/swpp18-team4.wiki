@@ -188,7 +188,7 @@ Note that, in our model, every http interaction must be in service components. H
 
 **Research and Lecture components are similar to Arbeit components 10 ~ 13.**
 
-14. `surveyBulletinComponent`
+14. `surveyBulletinComponent` (/survey)
 - `createSurveyPost()`: Go to create survey post page.
 - `displaySurveyPostArray()`: Get array of survey posts that will be exposed to user.
 
