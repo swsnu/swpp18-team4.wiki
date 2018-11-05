@@ -3,6 +3,7 @@ _SoHwakAl(www.snutada.com)_
 _Design and Planning Document_
 
 _Rev. 1.0 2018-10-23 - initial version_
+_Rev. 1.1 2018-11-05 - implementation plan revised_
 
 # System Architecture
 
@@ -274,14 +275,16 @@ In 'Difficulty', one white star means half of black star. The more stars there a
 First of all, our team will discuss the CSS(Bootstrap) we will use in this project with the main page.
 We must complete 'Title' and 'SignIn' before other components.
 
+**Our plan is modified since we haven't done all tasks assigned at sprint 3.**
+
 **This is our implementation plan in sprint 4:**
 
-![sprint4](https://user-images.githubusercontent.com/29042678/47340700-06cb4700-d6da-11e8-8d27-192cc52d9578.PNG)
+![sprint4](https://user-images.githubusercontent.com/29042678/47987123-1313c300-e122-11e8-9074-0119b3147319.PNG)
 
 'Research' and 'Lecture' are expected to take less time since it has similar structure as 'Arbeit'.
-In the case of 'Sorting & Filtering posts', it is expected to be challenge.
 
-**In sprint 5,** we plan to implement 'SurveyBulletin', 'SurveyCreate', 'SurveyDetail', 'SurveyResult' components, also 'Recommending System(Optional)' and 'Alarm System(Optional)'. A specific implementation plan will be made after the sprint has progressed to some extent.
+**In sprint 5 & 6,** we plan to implement 'EmployerPage', 'Sorting & Filtering Posts', 'SurveyBulletin', 'SurveyCreate', 'SurveyDetail', 'SurveyResult' components, also 'Recommending System(Optional)' and 'Alarm System(Optional)'. In the case of 'Sorting & Filtering posts', it is expected to be challenge.
+A specific implementation plan will be made after the sprint has progressed to some extent.
 
 All implementation plans can be changed after actual implementation.
 
