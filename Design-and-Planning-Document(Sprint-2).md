@@ -2,7 +2,10 @@ _SoHwakAl(www.snutada.com)_
 
 _Design and Planning Document_
 
+# Change History
+
 _Rev. 1.0 2018-10-23 - initial version_
+
 _Rev. 1.1 2018-11-05 - implementation plan revised_
 
 # System Architecture
