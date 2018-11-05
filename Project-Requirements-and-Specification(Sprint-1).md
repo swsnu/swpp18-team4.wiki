@@ -1,8 +1,8 @@
-# Change History
-
 _SoHwakAl(www.snutada.com)_
 
 _Requirements and Specification Document_
+
+# Change History
 
 _Rev. 1.0 2018-10-08 - initial version_
 
