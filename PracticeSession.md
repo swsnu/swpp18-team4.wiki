@@ -15,4 +15,4 @@ Also design modification is required, such as Model, API, etc.
 
 # Mid-presentation demo plan
 
-Since we will implement and test front-end & back-end which were planned to implement at sprint from now 3 to Mid-presentation, we will demo 'Main', 'Title', 'Sign-in', 'Sign-up', 'MyPage', 'Arbeit bulletin', 'Arbeit Create', 'Arbeit Detail', 'Arbeit Edit' functions.
+Since we will implement and test front-end & back-end which were planned to implement at sprint from now 3 to Mid-presentation, we will demo 'Main', 'Title', 'Sign-in', 'Sign-up', 'MyPage', 'Arbeit bulletin', 'Arbeit Create', 'Arbeit Detail', 'Arbeit Edit' functions. 
