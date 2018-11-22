@@ -18,23 +18,42 @@ _Rev. 2.0 2018-11-22 - Django Model, API overall restructure_
 # Design Details
 
 ## Models
+
 This is our relational schema diagram. We will apply this for django models.
 
 ![tada_models_new](https://user-images.githubusercontent.com/29042678/48902090-d9211b80-ee9a-11e8-94e9-16caa9480fd5.PNG)
 
 Each rectangle is schema, consists of attributes and methods for the model.
 
-Underlined attributes are the primary key for each schema. For instance, `id` attribute in `User` schema is primary key, and `id` & `user_id` attribute make up primary key for `Survey_response` schema.
+Underlined attributes are the primary key for each schema. For instance, `id` attribute in `User` schema is primary key.
 
-Arrow means foreign key constraints. For example, `id` attribute in `Survey_question` schema references `survey_id` attribute in `Post_survey` schema.
+Arrow means foreign key constraints. For example, `author_id` attribute in `Post` and `Comment` schema references `id` attribute in `User` schema.
 
-There are some specific attributes and tables which need additional explanation.
+There are some specific attributes and functions which need additional explanation.
 
-* `employer_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employer. Likewise, `employee_id` attribute of `Star&Comments` schema references `id` of `User` schema, who is registered for employee. `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee. 
-* There are `register_date` and `last_modify_date` attribute in several tables. These are timestamp type, expressed like `YYYY-MM-DD HH:MM:SS`. This applies in `response-date` attribute of `Survey_response` schema commonly. `start_time` attribute in `Post_lecture` schema is date type, similar as timestamp type except for input method(user should input specific time).
-* `question_type` attribute of `Survey_question` is enum type, one of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number type), subjective-string(expected answer is string type). We can determine expected answer type by this attribute. 
-* `is_essential` attribute of `Survey_question` is bool type. The question must be answered(not null) when it's true.
-* `last_modify_date` isn't an attribute of `Post_survey` schema, cause we will not support edit for survey posts - however, this can be changed in subsequent sprints.  
+### User
+
+* `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee.  
+
+* `employee_region`, `employee_timezone`, and `employee_preference` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `company_address`, and `company_address` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
+
+* `employee_timezone` will save array consists of time. For example, [2018-11-22 16:30:00, 2018-11-22 17:00:00, 2018-11-22 18:00:00, 2018-11-22 19:00:00] means this employee wants to work at 11/22 16:30 ~ 17:00 and 18:00 ~ 19:00.
+
+* `authenticate_email` function will be called when validating an email on the sign up page. This function will check for duplicate emails, followed by sending verification email. 
+
+### Post
+
+* We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Only adult', 'Typing', etc. 
+However, `tag` attribute is still controversial in our team...
+
+* `timezone` attribute will save array consists of time, similar as `employee_timezone`.
+
+* `star` attribute is the overall average of the stars this post received.
+
+* There are `register_date` and `last_modify_date` attribute in `Post` schema. These are Datetime type, expressed like `YYYY-MM-DD HH:MM:SS`.
+
+* `deadline` attribute means the last time of recruiting. After `deadline`, this post will not be shown on the bulletin, but not deleted. This is why `isOverDeadline()` function exists.
+
 * There are sufficient discussion of dividing `User` schema into `User`, `Employee_preference`, `Employer_introduction` and separating `Star&Comments` from posts(subordinate to `Employer`, not each post).
 * Since we are still arguing about the data type of `timezone` attribute of `Employee_preference`, `Post_arbeit`, `Post_research`, `choice` attribute of `Survey_question`, and `response` attribute of `Survey-response`, these parts can be changed in subsequent sprints at a high rate.  
 
