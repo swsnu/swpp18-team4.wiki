@@ -263,9 +263,9 @@ Note that, in our model, every http interaction must be in service components. H
 ## API
 Our REST API structure is like this:
 
-![api](https://user-images.githubusercontent.com/29042678/47267407-601e6380-d57e-11e8-861b-2c40bce08628.PNG)
+![tada_api_new](https://user-images.githubusercontent.com/29042678/48902094-daeadf00-ee9a-11e8-854d-9fc0fa00cfd0.PNG)
 
-Note that `Posts` in MVC is divided into `Arbeit Post`, `Research Post`, `Lecture Post`, and `Survey Post`.
+This API structure could be changed during actual implementation.
 
 # Implementation Plan
 
