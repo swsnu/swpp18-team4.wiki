@@ -63,7 +63,7 @@ However, `tag` attribute is still controversial in our team...
 * There are `register_date` and `last_modify_date` attribute, similar as `Post` schema.
 
 
-Additionally, we will use MySQL instead of SQLite since we got numerous error when saving 'Datetime' type in DB.
+Additionally, we will use MySQL instead of SQLite since there have been numerous error when saving 'Datetime' type in DB.
 
 ## Views
 
