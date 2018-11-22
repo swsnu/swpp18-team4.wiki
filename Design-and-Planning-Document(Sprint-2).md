@@ -54,8 +54,16 @@ However, `tag` attribute is still controversial in our team...
 
 * `deadline` attribute means the last time of recruiting. After `deadline`, this post will not be shown on the bulletin, but not deleted. This is why `isOverDeadline()` function exists.
 
-* There are sufficient discussion of dividing `User` schema into `User`, `Employee_preference`, `Employer_introduction` and separating `Star&Comments` from posts(subordinate to `Employer`, not each post).
-* Since we are still arguing about the data type of `timezone` attribute of `Employee_preference`, `Post_arbeit`, `Post_research`, `choice` attribute of `Survey_question`, and `response` attribute of `Survey-response`, these parts can be changed in subsequent sprints at a high rate.  
+### Comment 
+
+* `star` attribute is an evaluation of the post, five-point scale(1-5).
+
+* `refer_comment_id` refers `comment_id`, which is primary key of this comment. This is because of the existence of 'comment of comment'.(a.k.a 대댓글)
+
+* There are `register_date` and `last_modify_date` attribute, similar as `Post` schema.
+
+
+Additionally, we will use MySQL instead of SQLite since we got numerous error when saving 'Datetime' type in DB.
 
 ## Views
 
