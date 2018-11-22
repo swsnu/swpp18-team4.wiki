@@ -8,6 +8,8 @@ _Rev. 1.0 2018-10-23 - initial version_
 
 _Rev. 1.1 2018-11-05 - implementation plan revised_
 
+_Rev. 2.0 2018-11-22 - Django Model, API overall restructure_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
@@ -18,7 +20,7 @@ _Rev. 1.1 2018-11-05 - implementation plan revised_
 ## Models
 This is our relational schema diagram. We will apply this for django models.
 
-![models](https://user-images.githubusercontent.com/29042678/47260292-c27e5200-d4f3-11e8-97cd-a07fbba68e35.JPG)
+![tada_models_new](https://user-images.githubusercontent.com/29042678/48902090-d9211b80-ee9a-11e8-94e9-16caa9480fd5.PNG)
 
 Each rectangle is schema, consists of attributes and methods for the model.
 
