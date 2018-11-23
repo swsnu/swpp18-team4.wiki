@@ -10,6 +10,8 @@ _Rev. 1.1 2018-11-05 - implementation plan revised_
 
 _Rev. 2.0 2018-11-22 - Django Model, API overall restructure_
 
+_Rev. 2.1 2018-11-24 - Django Model, API revised_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
