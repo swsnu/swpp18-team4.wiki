@@ -296,7 +296,7 @@ Note that, in our model, every http interaction must be in service components. H
 ## API
 Our REST API structure is like this:
 
-![tada_api_new](https://user-images.githubusercontent.com/29042678/48902094-daeadf00-ee9a-11e8-854d-9fc0fa00cfd0.PNG)
+![tada_api_new](https://user-images.githubusercontent.com/29042678/48950038-31c8e500-ef7d-11e8-8d2d-4d2f1a6c435f.PNG)
 
 This API structure could be changed during actual implementation.
 
