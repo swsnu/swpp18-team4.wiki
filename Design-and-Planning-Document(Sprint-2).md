@@ -43,7 +43,15 @@ There are some specific attributes and functions which need additional explanati
 
 ### Post
 
-* We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Only adult', 'Typing', etc. 
+* We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Only adult', 'OutSourcing', etc. We are considering tagging through a total of seven criteria.
+
+  1. Period
+  2. Type
+  3. Location
+  4. Pay or Prize
+  5. Qualification
+  6. Impending deadline
+  7. User-Custom tag
 
 * `timezone` attribute will save array consists of time, similar as `employee_timezone`.
 
