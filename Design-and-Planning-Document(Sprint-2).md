@@ -21,7 +21,7 @@ _Rev. 2.0 2018-11-22 - Django Model, API overall restructure_
 
 This is our relational schema diagram. We will apply this for django models.
 
-![tada_models_new](https://user-images.githubusercontent.com/29042678/48902090-d9211b80-ee9a-11e8-94e9-16caa9480fd5.PNG)
+![tada_models_new](https://user-images.githubusercontent.com/29042678/48949210-9898cf00-ef7a-11e8-8732-097cce2693f4.PNG)
 
 Each rectangle is schema, consists of attributes and methods for the model.
 
@@ -33,9 +33,9 @@ There are some specific attributes and functions which need additional explanati
 
 ### User
 
-* `type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee.  
+* `type` attribute of `User` schema helps discriminating between employer and employee - which is varchar type choosing between employer and employee.  
 
-* `employee_region`, `employee_timezone`, and `employee_preference` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `company_address`, and `company_address` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
+* `employee_timezone` and `employee_tag` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `company_address`, and `company_address` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
 
 * `employee_timezone` will save array consists of time. For example, [2018-11-22 16:30:00, 2018-11-22 17:00:00, 2018-11-22 18:00:00, 2018-11-22 19:00:00] means this employee wants to work at 11/22 16:30 ~ 17:00 and 18:00 ~ 19:00.
 
@@ -44,7 +44,6 @@ There are some specific attributes and functions which need additional explanati
 ### Post
 
 * We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Only adult', 'Typing', etc. 
-However, `tag` attribute is still controversial in our team...
 
 * `timezone` attribute will save array consists of time, similar as `employee_timezone`.
 
@@ -52,7 +51,7 @@ However, `tag` attribute is still controversial in our team...
 
 * There are `register_date` and `last_modify_date` attribute in `Post` schema. These are Datetime type, expressed like `YYYY-MM-DD HH:MM:SS`.
 
-* `deadline` attribute means the last time of recruiting. After `deadline`, this post will not be shown on the bulletin, but not deleted. This is why `isOverDeadline()` function exists.
+* `deadline` attribute means the last time of recruiting. After `deadline` or user clicks 'Close', this post will not be shown on the bulletin, but not deleted. Information on whether if this post passed deadline or user clicked 'Close' will be saved in 'is_magam_user' and 'is_magam_timeout'. This is why `isOverDeadline()` function exists, verifies whether 'is_magam_user' or 'is_magam_timeout' is true.
 
 ### Comment 
 
@@ -61,7 +60,6 @@ However, `tag` attribute is still controversial in our team...
 * `refer_comment_id` refers `comment_id`, which is primary key of this comment. This is because of the existence of 'comment of comment'.(a.k.a 대댓글)
 
 * There are `register_date` and `last_modify_date` attribute, similar as `Post` schema.
-
 
 Additionally, we will use MySQL instead of SQLite since there have been numerous error when saving 'Datetime' type in DB.
 
