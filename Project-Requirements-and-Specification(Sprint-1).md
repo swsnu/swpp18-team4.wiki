@@ -16,6 +16,9 @@ _Rev. 1.2 2018-10-22 - third version_
 * _Update Implementation Plan_
 * _Add User Stories 0_
 
+_Rev. 2.0 2018-11-25 - Restructure version_ 
+* _Restructure User Interface Requirements_
+
 # Project Abstract
 
  A part-time job is one of essentials for college students, but it is getting difficult to grab a chance of arbeit. College students usually have highly variable schedules due to team projects or club activities, but owners tend to prefer long-term part-timers rather than short. There exists plenty of arbeit-matching websites but they are not suitable for short-term seekers, and those are usually matched by acquaintance or through personal SNS. However in those ways, those posts cannot reach to people who are really willing to apply. To solve this problem, we will build an integrated platform that allows people both to find and advertise jobs, such as short-term part-time job, surveys, pinch-hitter, etc. For example, if a cafe owner at Seoul National University station seeks short-term part-time job posts, a job seeker who prefer to get arbeit near school recognizes it. In addition, using our reputation system, it is able to make sure it's a good place to work. Not only short-term arbeit, we also provide other ways to gain money or gift using spare time. There are bulletin boards with information of survey and lecture that hand out gifts to participants.
