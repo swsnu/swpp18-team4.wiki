@@ -16,7 +16,7 @@ _Rev. 1.2 2018-10-22 - third version_
 * _Update Implementation Plan_
 * _Add User Stories 0_
 
-_Rev. 2.0 2018-11-25 - Restructure version_ 
+_Rev. 2.0 2018-11-26 - Restructure version_ 
 * _Restructure User Interface Requirements_
 
 # Project Abstract
