@@ -6,11 +6,17 @@ _Design and Planning Document_
 
 _Rev. 1.0 2018-10-23 - initial version_
 
-_Rev. 1.1 2018-11-05 - implementation plan revised_
+_Rev. 1.1 2018-11-05_
 
-_Rev. 2.0 2018-11-22 - Django Model, API overall restructure_
+* _implementation plan revised_
 
-_Rev. 2.1 2018-11-24 - Django Model, API revised_
+_Rev. 2.0 2018-11-22_
+
+* _Django Model, API overall restructure_
+
+_Rev. 2.1 2018-11-24_ 
+
+* _Django Model, API revised_
 
 # System Architecture
 
