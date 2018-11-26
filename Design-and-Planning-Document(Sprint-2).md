@@ -33,7 +33,7 @@ _Rev. 2.2 2018-11-26_
 
 This is our relational schema diagram. We will apply this for django models.
 
-![tada_models_new](https://user-images.githubusercontent.com/29042678/48949210-9898cf00-ef7a-11e8-8732-097cce2693f4.PNG)
+![tada_models_new](https://user-images.githubusercontent.com/29042678/48998712-b8f1a500-f197-11e8-89f8-9b5abf86f8f6.PNG)
 
 Each rectangle is schema, consists of attributes and methods for the model.
 
@@ -43,35 +43,43 @@ Arrow means foreign key constraints. For example, `author_id` attribute in `Post
 
 There are some specific attributes and functions which need additional explanation.
 
+### Tag
+
+ We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Outsourcing', etc. We are considering tagging through a total of five criteria.
+
+  1. Period
+  2. Type
+  3. Location
+  4. Pay or Goods
+  5. Impending deadline
+
 ### User
 
 * `type` attribute of `User` schema helps discriminating between employer and employee - which is varchar type choosing between employer and employee.  
 
 * `employee_timezone` and `employee_tag` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `company_address`, and `company_address` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
 
+* `employer_license_number`(a.k.a 사업자 등록 번호) will be used to filter out false business operators. 'Employer' account must authenticate either SNUmail or business license number. 
+
 * `employee_timezone` will save array consists of time. For example, [2018-11-22 16:30:00, 2018-11-22 17:00:00, 2018-11-22 18:00:00, 2018-11-22 19:00:00] means this employee wants to work at 11/22 16:30 ~ 17:00 and 18:00 ~ 19:00.
 
 * `authenticate_email` function will be called when validating an email on the sign up page. This function will check for duplicate emails, followed by sending verification email. 
 
+* `profile_image` is nullable attribute, which saves employee's personal image or employer's company image.
+
 ### Post
-
-* We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Only adult', 'OutSourcing', etc. We are considering tagging through a total of seven criteria.
-
-  1. Period
-  2. Type
-  3. Location
-  4. Pay or Prize
-  5. Qualification
-  6. Impending deadline
-  7. User-Custom tag
 
 * `timezone` attribute will save array consists of time, similar as `employee_timezone`.
 
-* `star` attribute is the overall average of the stars this post received.
-
 * There are `register_date` and `last_modify_date` attribute in `Post` schema. These are Datetime type, expressed like `YYYY-MM-DD HH:MM:SS`.
 
+* `how_to_pay` will indicates that this arbeit will pay an hourly rate or give a commodity. `pay_per_hour` and `goods` attribute each show how much the work is hourly and what products can be obtained from it. Therefore, the former is expected to be null in lectures and surveys, the latter to be null for cafe or restaurant arbeit.
+
 * `deadline` attribute means the last time of recruiting. After `deadline` or user clicks 'Close', this post will not be shown on the bulletin, but not deleted. Information on whether if this post passed deadline or user clicked 'Close' will be saved in 'is_magam_user' and 'is_magam_timeout'. This is why `isOverDeadline()` function exists, verifies whether 'is_magam_user' or 'is_magam_timeout' is true.
+
+* `home_expect_time` attribute will give a rough estimate of how long this work will take. If this job is not at-home job, this attribute will be null.
+
+* `is_same_person` attribute indicates whether the person who did this already should do it. 
 
 ### Comment 
 
