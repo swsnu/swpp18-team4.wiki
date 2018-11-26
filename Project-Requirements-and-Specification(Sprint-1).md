@@ -215,3 +215,28 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 ![ui](https://user-images.githubusercontent.com/36505122/47013600-b6f0fb00-d182-11e8-8218-0fdee1768452.jpg)
 Both Lecture and SNU Lab arbeit share common 'writing form' & 'detail form' with arbeit.
+
+--------------------------------------------------------------------------------------------------------------------------
+New User Interface Requirements
+
+Main page
+![tada main](https://user-images.githubusercontent.com/29042678/48998368-a4f97380-f196-11e8-9303-fca4f2e4c991.jpg)
+
+My page
+![tada mypage](https://user-images.githubusercontent.com/29042678/48998384-aa56be00-f196-11e8-884f-dc8ef6a717ec.jpg)
+
+Message page
+![tada message](https://user-images.githubusercontent.com/29042678/48998373-a6c33700-f196-11e8-9f19-5781dc75eee2.jpg)
+
+Bulletin page
+![tada bulletin](https://user-images.githubusercontent.com/29042678/48998355-9a3ede80-f196-11e8-8a63-7c6329d6bfd6.jpg)
+
+Create & Edit page
+![tada create edit](https://user-images.githubusercontent.com/29042678/48998357-9c08a200-f196-11e8-954b-534c672ce03e.jpg)
+
+Custom page
+![tada custom](https://user-images.githubusercontent.com/29042678/48998361-9e6afc00-f196-11e8-81e8-248220f0b150.jpg)
+
+Detail page
+![tada detail](https://user-images.githubusercontent.com/29042678/48998365-a034bf80-f196-11e8-8d29-07fe891c671c.jpg)
+
