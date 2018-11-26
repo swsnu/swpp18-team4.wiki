@@ -18,6 +18,10 @@ _Rev. 2.1 2018-11-24_
 
 * _Django Model, API revised_
 
+_Rev. 2.2 2018-11-26_ 
+
+* _Django Model revised_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
