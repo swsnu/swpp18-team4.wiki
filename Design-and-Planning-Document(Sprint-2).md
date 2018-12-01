@@ -95,7 +95,7 @@ Additionally, we will use MySQL instead of SQLite since there have been numerous
 
 ### UI
 
-![image](https://user-images.githubusercontent.com/36505122/49326766-99dd8380-f59a-11e8-88e4-ecb028772e85.png)
+![image](https://user-images.githubusercontent.com/36505122/49326822-3b64d500-f59b-11e8-9e71-ea0fb991388a.png)
 
 0. `titleComponent`
 - Subcomponent to all pages
