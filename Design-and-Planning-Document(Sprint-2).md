@@ -94,7 +94,7 @@ Additionally, we will use MySQL instead of SQLite since there have been numerous
 ## Views
 
 ### UI
-
+https://github.com/swsnu/swpp18-team4/issues/30
 ![image](https://user-images.githubusercontent.com/36505122/49326822-3b64d500-f59b-11e8-9e71-ea0fb991388a.png)
 
 0. `titleComponent`
