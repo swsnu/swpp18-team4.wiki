@@ -37,7 +37,7 @@ _Rev. 2.0.3 2018-12-01_
 
 This is our relational schema diagram. We will apply this for django models.
 
-![tada_models_new](https://user-images.githubusercontent.com/29042678/48998712-b8f1a500-f197-11e8-89f8-9b5abf86f8f6.PNG)
+![tada_models_new](https://user-images.githubusercontent.com/29042678/49328696-38c4a880-f5b8-11e8-9d31-41ba4eed15bf.PNG)
 
 Each rectangle is schema, consists of attributes and methods for the model.
 
