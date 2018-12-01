@@ -10,17 +10,21 @@ _Rev. 1.1 2018-11-05_
 
 * _implementation plan revised_
 
-_Rev. 2.0 2018-11-22_
+_Rev. 2.0.0 2018-11-22_
 
 * _Django Model, API overall restructure_
 
-_Rev. 2.1 2018-11-24_ 
+_Rev. 2.0.1 2018-11-24_ 
 
 * _Django Model, API revised_
 
-_Rev. 2.2 2018-11-26_ 
+_Rev. 2.0.2 2018-11-26_ 
 
 * _Django Model revised_
+
+_Rev. 2.0.3 2018-12-01_ 
+
+*  _UI revised_
 
 # System Architecture
 
