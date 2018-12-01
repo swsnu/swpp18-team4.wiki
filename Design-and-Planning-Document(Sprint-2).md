@@ -157,7 +157,7 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Can write comment about the post
 - Can edit, delete, close the post if the user is author of that post
 
-11. `Edit` (/post/view/:id/edit)
+11. `Edit` (/post/edit/:id/)
 - Similar to `Create` page
 - Can edit post contents, but cannot edit all about comment contents
 
