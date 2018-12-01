@@ -143,43 +143,27 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Enter by clicking `프로필편집` as user
 - Can edit `user info`
 
-8. `arbeitBulletin` (/arbeit)
-- Can filter or sort arbeit posts list
+8. `Bulletin` (/post/list)
+- Can filter posts list by `tag names`
+- Can search posts by `title`, `contents`
+- Can sort posts by `date`, `pay`, `deadline`
 
-9. `arbeitPostCreate` (/arbeit/create)
-- Get `title`, `region`, `arbeitType`, `pay`, `content`, `managerName`, `managerPhoneNumber`, `timeZone` as user input
+9. `Create` (/post/create)
+- Get `title`, `region`, `Type`, `pay`, `content`, `deadline`, `timezones` as user input
 
-10. `arbeitPostDetail` (/arbeit/:id)
-- Show details about arbeit
-- Can go to `employerPage` by clicking `goToEmployerPage` button
-- Can go
-11. `arbeitPostEdit` (/arbeit/:id/edit)
-- 
-- 
+10. `Detail` (/post/view/:id)
+- Show details about post
+- Can go to `UserDetail Page` by clicking `회사정보` button
+- Can write comment about the post
+- Can edit, delete, close the post if the user is author of that post
 
-12. `employerPage` (/employer/:id)
-- Show employer's information
-- Can leave a comment to the employer
-- Show comments that the employer has received
-- Show average star points
+11. `Edit` (/post/view/:id/edit)
+- Similar to `Create` page
+- Can edit post contents, but cannot edit all about comment contents
 
-13. `surveyBulletin` (/survey)
-- Show `surveyList`
-
-14. `surveyCreate` (/survey/create)
-- Get `question title`, `question choice` as user input
-- `questionType` is one of objective-one(only choose one choice), objective-multiple(choose more than two choices), subjective-number(expected answer is number), subjective-string(expected answer is string).
-- Click `+` to add question or choice option, click `-` to delete
-
-15. `surveyDetail` (/survey/:id)
-- Show details about survey
-- Author can `delete` the survey or `viewResult` of the survey
-
-16. `surveyResult` (/survey/:id/result)
-- Click `listTab` to view results as lists
-- Click `graphTab` to view results as graphs
-
-**List, create, detail, edit page for `research`, `lecture` are skipped because they are similar to `arbeit`.**
+12. `Message` (/messages)
+- The chatting application
+- Can send message to each other
 
 ## Controller
 ![image](https://user-images.githubusercontent.com/42975440/47340453-3fb6ec00-d6d9-11e8-8d48-6d44a8b409d9.png)
