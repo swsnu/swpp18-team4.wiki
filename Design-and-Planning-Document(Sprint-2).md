@@ -95,8 +95,7 @@ Additionally, we will use MySQL instead of SQLite since there have been numerous
 
 ### UI
 
-https://github.com/swsnu/swpp18-team4/blob/master/View.pdf
-![image](https://user-images.githubusercontent.com/36505122/47277850-0b6efd00-d5ff-11e8-9387-c93783d50563.png)
+![image](https://user-images.githubusercontent.com/36505122/49326766-99dd8380-f59a-11e8-88e4-ecb028772e85.png)
 
 0. `titleComponent`
 - Subcomponent to all pages
