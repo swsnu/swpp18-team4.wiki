@@ -101,37 +101,47 @@ Additionally, we will use MySQL instead of SQLite since there have been numerous
 https://github.com/swsnu/swpp18-team4/issues/30
 ![image](https://user-images.githubusercontent.com/36505122/49326822-3b64d500-f59b-11e8-9e71-ea0fb991388a.png)
 
-0. `titleComponent`
-- Subcomponent to all pages
-- Show `Sign Up button`, `Sign In button` when user has not logged in yet
-- Show `Sign Out button`, `My Page button` when user has already logged in
-
 1. `main` (/)
 - Main page of our web-service
-- `Arbeit`, `Research Arbeit`, `Survey`, `Lecture` buttons navigate to each bulletin
+- `Bulletin`, `Custom` buttons to navigate
 
-2. `signUpMain` (/sign_up)
-- Go to `(/sign_up/employee)` or `(/sign_up/employer)`
+2. `Nav`
+- This component belongs to every component
+- The 'header' component
+- `Main` button
+- `Sign in` & `Sign up` button when user is not logged in yet
+- `Alarm` & `Chatting` & `Sign out` & `My page` button when user is logged in
 
-3. `signUpEmployee` (/sign_up/employee)
+3. `Footer`
+- This component belongs to every component.
+- The 'footer' component
+
+4. `SignUpMain` (/signup)
+- Sign up Main Page
+- Can go to either SignUpEmployee page or SignUpEmployer page.
+
+5. `signUpEmployee` (/signup/employee)
 - Sign up as a employee
-- Get `name`, `email`, `authentication code`, `password`, `password confirm` as user input
+- Get `nickname`, `email`, `authentication code`, `password`, `password confirm` as user input
+- After create new account, go to `userEdit`
 
-4. `signUpEmployer` (/sign_up/employer)
+6. `signUpEmployer` (/signup/employer)
 - Sign up as a employer
-- Get `name`, `email`, `password`, `password confirm`, `company name`, `company address`, `representative name`, `representative phone number` as user input
+- Get `nickname`, `email`, `authentication code`, `license number`, `password`, `password confirm` as user input
+- After create new account, go to `userEdit`
 
 5. `signIn` (/sign_in)
 - Get `email`, `password` as user input
 - If `email` and `password` are valid, go to `main`
 
-6. `myPageEmployee` (/employee_mypage)
-- Enter by clicking `My Page Button` as employee
-- Can edit `password`, `new password confirm`, `new password confirm`, `prefer region`, `prefer timeZone`, `prefer arbeitType`
+6. `UserDetail` (/user/:id)
+- Enter by clicking `My Page Button`
+- Can enter whether by any other users.
+- Show `user info`, `posts which user wrote`, `comments which user wrote`
 
-7. `myPageEmployer` (/employer_mypage)
-- Enter by clicking `My Page Button` as employer
-- Can edit `password`, `new password confirm`, `new password confirm`
+7. `UserEdit` (/employer_mypage)
+- Enter by clicking `프로필편집` as user
+- Can edit `user info`
 
 8. `arbeitBulletin` (/arbeit)
 - Can filter or sort arbeit posts list
@@ -142,9 +152,10 @@ https://github.com/swsnu/swpp18-team4/issues/30
 10. `arbeitPostDetail` (/arbeit/:id)
 - Show details about arbeit
 - Can go to `employerPage` by clicking `goToEmployerPage` button
-
+- Can go
 11. `arbeitPostEdit` (/arbeit/:id/edit)
-- Similar to `arbeitPostCreate Page`
+- 
+- 
 
 12. `employerPage` (/employer/:id)
 - Show employer's information
