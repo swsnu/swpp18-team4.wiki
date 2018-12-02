@@ -37,25 +37,26 @@ _Rev. 2.0.3 2018-12-01_
 
 This is our relational schema diagram. We will apply this for django models.
 
-![tada_models_new](https://user-images.githubusercontent.com/29042678/49328696-38c4a880-f5b8-11e8-9d31-41ba4eed15bf.PNG)
+![tada_models_new](https://user-images.githubusercontent.com/29042678/49341176-1486cb80-f68d-11e8-9334-af547844d521.PNG)
 
 Each rectangle is schema, consists of attributes and methods for the model.
 
 Underlined attributes are the primary key for each schema. For instance, `id` attribute in `User` schema is primary key.
 
-Arrow means foreign key constraints. For example, `author_id` attribute in `Post` and `Comment` schema references `id` attribute in `User` schema.
+Arrow means foreign key constraints. For example, `author_id` attribute in `Post` and `Comment` schema references `id` attribute in `User` schema. <!--Except for `refer_comment_id`, referred-comment and referring-comment form one-to-many relation. (There can be many referring-comment for one referred-comment)-->
 
 There are some specific attributes and functions which need additional explanation.
 
-### Tag
+### Classify Characteristics
 
- We try to tag out the overall characteristics and write down the details in `region` and `type`. `tag` attribute expresses overall characteristic such as 'Seoul National University station', 'Afternoon', 'Outsourcing', etc. We are considering tagging through a total of five criteria.
+ We try to save the overall characteristics of the arbeit, unlike `title` and `content`. `Region`, `Type`, `How to pay` attributes express overall characteristic such as 'Seoul National University station', 'Mentoring', 'Pay_hourly', etc. We are considering tagging through a total of four criteria. 
 
-  1. Period
-  2. Type
-  3. Location
-  4. Pay or Goods
-  5. Impending deadline
+  1. Region ('설입', '낙대', '학내', ...)
+  2. Type ('근장', '과외', '서비스직', ...)
+  3. How to pay ('시급', '상품', '추첨', ...)
+  4. Impending deadline ('마감 임박')
+
+These attributes will be used for Suggestion(in custom page) and Filtering(in bulletin page).
 
 ### User
 
