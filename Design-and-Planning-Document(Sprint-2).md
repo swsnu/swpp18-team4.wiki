@@ -4,29 +4,29 @@ _Design and Planning Document_
 
 # Change History
 
-_Rev. 1.0 2018-10-23 - initial version_
+_Rev. 1.0.0 2018-10-23 - initial version_
 
-_Rev. 1.1 2018-11-05_
+_Rev. 1.0.1 2018-11-05_
 
 * _implementation plan revised_
 
-_Rev. 2.0.0 2018-11-22_
+_Rev. 1.1.0 2018-11-22_
 
 * _Django Model, API overall restructure_
 
-_Rev. 2.0.1 2018-11-24_ 
+_Rev. 1.1.1 2018-11-24_ 
 
 * _Django Model, API revised_
 
-_Rev. 2.0.2 2018-11-26_ 
+_Rev. 1.1.2 2018-11-26_ 
 
 * _Django Model revised_
 
-_Rev. 2.0.3 2018-12-01_ 
+_Rev. 1.1.3 2018-12-01_ 
 
 *  _UI revised_
 
-_Rev. 2.0.4 2018-12-03_ 
+_Rev. 1.1.4 2018-12-03_ 
 
 * _Django Model, API revised_
 
