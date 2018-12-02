@@ -26,6 +26,10 @@ _Rev. 2.0.3 2018-12-01_
 
 *  _UI revised_
 
+_Rev. 2.0.4 2018-12-03_ 
+
+* _Django Model, API revised_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
