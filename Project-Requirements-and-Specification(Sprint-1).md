@@ -6,18 +6,21 @@ _Requirements and Specification Document_
 
 _Rev. 1.0 2018-10-08 - initial version_
 
-_Rev. 1.1 2018-10-16 - second version_
+_Rev. 1.0.1 2018-10-16 - second version_
 * _Add User Story Exceptions_
 * _Add User Stories 15~16_
 * _Add User Interface Requirements_
 * _Add Implementation Plan(When we will implement each function applicable to User Story)_
 
-_Rev. 1.2 2018-10-22 - third version_
+_Rev. 1.0.2 2018-10-22 - third version_
 * _Update Implementation Plan_
 * _Add User Stories 0_
 
-_Rev. 2.0 2018-11-26 - Restructure version_ 
+_Rev. 1.1.0 2018-11-26 - Restructure version_ 
 * _Restructure User Interface Requirements_
+
+_Rev. 1.1.1 2018-12-03 - Restructure version_ 
+* _Restructure User Story_
 
 # Project Abstract
 
