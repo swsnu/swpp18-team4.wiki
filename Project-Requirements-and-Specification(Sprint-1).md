@@ -49,103 +49,92 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 
 # User Stories
 
-### Case 0. Access TaDa main page (Sprint 3)
+### Case 1. Access TaDa main page
 - Feature: Access TaDa site
 - Scenario: I want to access TaDa main page for appreciating TaDa's sophisticated UI!
 - Acceptance test:
    - Given: I opened my web browser with my PC connected on Internet.
    - When: I type 'www.snutada.com' and press Enter key.
-   - Then: I move to TaDa main page and see 4 eggs.
-- Exception: Our TaDa server was down due to some error.
+   - Then: I move to TaDa main page and see 2 BIG buttons: bulletin & scheduler.
+- Exception: Our TaDa server was down due to uncontrollable error.
 
-### Case 1. Finding arbeit that you want (Sprint 3)
+### Case 2. Finding arbeit that you want
 - Feature: Search arbeit
 - Scenario: I want to find arbeit near SNU.
 - Acceptance test:
    - Given: I'm on the main page.
-   - When: I click 'arbeit' button on main page.
-   - Then: I move to 'arbeit' bulletin board and see latest posts.
-- Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. This sign-in or come-back policy is applied to all pages below. 
+   - When: I click 'bulletin' button on main page.
+   - Then: I move to bulletin board and see latest posts.
+- Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. This sign-in or come-back policy is applied to all pages below.
 
-### Case 2. Posting on 'arbeit' bulletin board (Sprint 3)
+### Case 3. Posting on 'arbeit' bulletin board
 - Feature: Post on 'arbeit' bulletin board
 - Scenario: I have to find out pinch-hitter for my arbeit because of my family trip.
-- Acceptance test: 
-   - Given: I'm on the 'arbeit' bulletin board
+- Acceptance test:
+   - Given: I'm on the bulletin board
    - When: I click the 'write' button.
    - Then: I write post on the bulletin board.
-- Acceptance test: 
+- Acceptance test:
    - Given: On 'write post' page, I filled out all forms that TaDa requires such as time, place and arbeit type.
    - When: I click the 'create post' button.
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 3. Searching lab arbeit that you want (Sprint 4)
+### Case 4. Searching lab arbeit that you want
 - Feature: Search SNU lab arbeit.
 - Scenario: I want to participate one of SNU research as a subject.
-- Acceptance test: 
-   - Given: I'm on the main page.
-   - When: I click the 'research' button on main page.
-   - Then: I move to 'research' bulletin board and see latest posts.
-- Exception: User does not fill all essential blanks to create post.
+- Acceptance test:
+   - Given: I'm on the bulletin page.
+   - When: I see the filter zone in the page.
+   - Then: I filter posts by 'lab arbeit' and see latest 'lab arbeit' posts.
+- Exception: there is no 'lab arbeit' posts yet.
 
-### Case 4. Participating in survey (Sprint 5)
+### Case 5. Participating in survey and gain rewards.
 - Feature: Search survey.
 - Scenario: I want to participate in survey in order to gain rewards.
-- Acceptance test: 
-   - Given: I'm on the 'main page'
-   - When: I click the 'survey' button on main page.
-   - Then: I move to 'survey' bulletin board and see latest posts.
-- Exception:
-   - User does not fill all essential blanks to create post.
-   - The real hourly pay that user proposes does not reach legal minimum hourly wage.
+- Acceptance test:
+   - Given: I'm on the 'bulletin page'
+   - When: I see the filter zone in the page.
+   - Then: I filter posts by 'survey' and see latest 'survey' posts.
+- Exception: there is no 'survey' posts yet. Or there is no reward for participating in survey.
 
-### Case 5. Posting on survey bulletin board (Sprint 5)
-- Feature: Make survey form and post it on 'survey' bulletin board
+### Case 6. Posting on survey post
+- Feature: post survey link on bulletin board
 - Scenario: I have to convey a survey as a 'Writing basic' class assignment.
 - Acceptance test:
-   - Given: I'm on the 'survey' bulletin board.
-   - When: I click the 'write' button.
-   - Then: I make my survey form and post it on the 'survey' bulletin board.
-- Exception:
-   - User does not fill all essential blanks to create post.
-   - The expected value of survey rewards calculated based on TaDa's algorithm.
+   - Given: I'm on the bulletin board.
+   - When: I click the 'write' button and set the 'Type' to 'survey'.
+   - Then: I link the survey form and post it on the bulletin board.
+- Exception: User does not fill all essential blanks to create post.
 
-### Case 6. Checking result of survey (Sprint 5)
-- Feature: Check result of my survey.
-- Scenario: I want to check my survey result.
-- Acceptance test: 
-   - Given: I'm on the 'survey page'.
-   - When: I click my article and click 'check'.
-   - Then: A window that shows result pops.
 
-### Case 7. Participating lectures (Sprint 4)
+### Case 7. Participating lectures
 - Feature: Search lectures.
 - Scenario: I want to participate lecture and get some gifts.
-- Acceptance test: 
-   - Given: I'm on the 'main page'
-   - When: I click the 'lecture' button.
-   - Then: I move to 'research' bulletin board and see latest lectures.
+- Acceptance test:
+   - Given: I'm on the 'bulletin board.
+   - When: I see the filter zone in the page.
+   - Then: I filter posts by 'lecture' and see latest 'leture' posts.
 
-### Case 8. Registering on TaDa as employer (Sprint 3)
-- Feature: Register membership on TaDa as employer 
+### Case 8. Registering on TaDa as employer
+- Feature: Register membership on TaDa as employer
 - Scenario: I want to post notice on TaDa and TaDa requires me to register membership first for thorough identification.
 - Acceptance Test:
-   - Given: I am on the 'membership page'.
+   - Given: I am on the 'employer sign up page'.
    - When: I fill the form including business license number and click 'done' button.
    - Then: I get the membership of TaDa and have permission to post on bulletin board.
-- Exception: User does not fill all essential blanks and finish button. 
+- Exception: User does not fill all essential blanks and finish button.
 
-### Case 9. Registering on TaDa as employee (Sprint 3)
+### Case 9. Registering on TaDa as employee
 - Feature: Register membership on TaDa as employee
-- Scenario: I want to register membership on TaDa to fully enjoy its service. 
+- Scenario: I want to register membership on TaDa to fully enjoy its service.
 - Acceptance Test:
-   - Given: I am on the 'membership page'.
+   - Given: I am on the 'employee sign up page'.
    - When: I fill the form and click 'done' button, then TaDa sends email authentication through snu-mail that I entered.
    - Then: If I click 'Sign-in' button on snu-mail, I finally get the membership of TaDa and can access my page.
-- Exceptions:
-   - User does not fill all essential blanks and click finish button. 
-   - User enters email address other than snu-mail and nickname which is equal to other users.
+- Exceptions: 
+User does not fill all essential blanks and click finish button. 
+User enters email address other than snu-mail and nickname which is equal to other users.
 
 ### Case 10. Registering your preferred time zone (Sprint 3)
 - Feature: register one's preferred time zone.
