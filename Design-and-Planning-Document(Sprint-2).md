@@ -105,14 +105,14 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Main page of our web-service
 - `Bulletin`, `Custom` buttons to navigate
 
-2. `Nav`
+2. `nav`
 - This component belongs to every component
 - The 'header' component
 - `Main` button
 - `Sign in` & `Sign up` button when user is not logged in yet
 - `Alarm` & `Chatting` & `Sign out` & `My page` button when user is logged in
 
-3. `Footer`
+3. `footer`
 - This component belongs to every component.
 - The 'footer' component
 
@@ -120,17 +120,17 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Sign up Main Page
 - Can go to either SignUpEmployee page or SignUpEmployer page.
 
-5. `signUpEmployee` (/signup/employee)
+5. `signUpEmployee` (/signup)
 - Sign up as a employee
 - Get `nickname`, `email`, `authentication code`, `password`, `password confirm` as user input
 - After create new account, go to `userEdit`
 
-6. `signUpEmployer` (/signup/employer)
+6. `signUpEmployer` (/signup)
 - Sign up as a employer
 - Get `nickname`, `email`, `authentication code`, `license number`, `password`, `password confirm` as user input
 - After create new account, go to `userEdit`
 
-5. `signIn` (/sign_in)
+5. `signIn` (/signin)
 - Get `email`, `password` as user input
 - If `email` and `password` are valid, go to `main`
 
@@ -139,7 +139,7 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Can enter whether by any other users.
 - Show `user info`, `posts which user wrote`, `comments which user wrote`
 
-7. `UserEdit` (/employer_mypage)
+7. `UserEdit` (/user/edit)
 - Enter by clicking `프로필편집` as user
 - Can edit `user info`
 
@@ -164,6 +164,9 @@ https://github.com/swsnu/swpp18-team4/issues/30
 12. `Message` (/messages)
 - The chatting application
 - Can send message to each other
+
+13. `Scheduler` (/scheduler)
+- Make user custom timetable according to user's schedule and preference.
 
 ## Controller
 ![image](https://user-images.githubusercontent.com/42975440/47340453-3fb6ec00-d6d9-11e8-8d48-6d44a8b409d9.png)
