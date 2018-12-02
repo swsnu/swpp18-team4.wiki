@@ -47,34 +47,34 @@ Arrow means foreign key constraints. For example, `author_id` attribute in `Post
 
 There are some specific attributes and functions which need additional explanation.
 
-### Classify Characteristics
+### Attribute Classification and Tags 
+(Applicable for User - `employee_region`, `employee_type`, `employee_how_to_pay`, `employee_pay_limit` & Post - `region`, `arbeit_type`, `pay_per_hour`)    
 
- We try to save the overall characteristics of the arbeit, unlike `title` and `content`. `Region`, `Type`, `How to pay` attributes express overall characteristic such as 'Seoul National University station', 'Mentoring', 'Pay_hourly', etc. We are considering tagging through a total of four criteria. 
+ We try to save the overall characteristics of the arbeit, unlike `title` and `content`. `Region`, `Type`, `How to pay`, 
+and `Pay limit` attributes express overall characteristic such as 'Seoul National University station', 'Mentoring', 'Pay_hourly', 10000, etc. We are considering tagging through a total of four criteria. 
 
   1. Region ('설입', '낙대', '학내', ...)
   2. Type ('근장', '과외', '서비스직', ...)
   3. How to pay ('시급', '상품', '추첨', ...)
-  4. Impending deadline ('마감 임박')
+  4. Pay limit (10000)
 
 These attributes will be used for Suggestion(in custom page) and Filtering(in bulletin page).
 
 ### User
 
-* `type` attribute of `User` schema helps discriminating between employer and employee - which is varchar type choosing between employer and employee.  
+* `user_type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee.  
 
-* `employee_timezone` and `employee_tag` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `company_address`, and `company_address` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
+* `employee_region`, `employee_type`, `employee_how_to_pay`, `employee_pay_limit` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `business_content`, `representative_name`, and `employer_license_number` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
 
 * `employer_license_number`(a.k.a 사업자 등록 번호) will be used to filter out false business operators. 'Employer' account must authenticate either SNUmail or business license number. 
 
-* `employee_timezone` will save array consists of time. For example, [2018-11-22 16:30:00, 2018-11-22 17:00:00, 2018-11-22 18:00:00, 2018-11-22 19:00:00] means this employee wants to work at 11/22 16:30 ~ 17:00 and 18:00 ~ 19:00.
-
-* `authenticate_email` function will be called when validating an email on the sign up page. This function will check for duplicate emails, followed by sending verification email. 
+* `validate` and `activate` function will be called when validating an email & activating `User` on the sign up page. This functions will send verification email, followed by activating User. 
 
 * `profile_image` is nullable attribute, which saves employee's personal image or employer's company image.
 
 ### Post
 
-* `timezone` attribute will save array consists of time, similar as `employee_timezone`.
+* `timezone` will save array consists of time. For example, [2018-11-22 16:30:00, 2018-11-22 17:00:00, 2018-11-22 18:00:00, 2018-11-22 19:00:00] means this employee wants to work at 11/22 16:30 ~ 17:00 and 18:00 ~ 19:00.
 
 * There are `register_date` and `last_modify_date` attribute in `Post` schema. These are Datetime type, expressed like `YYYY-MM-DD HH:MM:SS`.
 
@@ -84,13 +84,13 @@ These attributes will be used for Suggestion(in custom page) and Filtering(in bu
 
 * `home_expect_time` attribute will give a rough estimate of how long this work will take. If this job is not at-home job, this attribute will be null.
 
-* `is_same_person` attribute indicates whether the person who did this already should do it. 
+* `is_same_person` attribute indicates whether the person who did this already should do it. Default value will be 'False', means that there is no need for only one person to do it. 
 
 ### Comment 
 
 * `star` attribute is an evaluation of the post, five-point scale(1-5).
 
-* `refer_comment_id` refers `comment_id`, which is primary key of this comment. This is because of the existence of 'comment of comment'.(a.k.a 대댓글)
+<!--* `refer_comment_id` refers `comment_id`, which is primary key of this comment. This is because of the existence of 'comment of comment'.(a.k.a 대댓글)-->
 
 * There are `register_date` and `last_modify_date` attribute, similar as `Post` schema.
 
