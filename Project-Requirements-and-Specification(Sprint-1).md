@@ -65,7 +65,8 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I'm on the main page.
    - When: I click 'bulletin' button on main page.
    - Then: I move to bulletin board and see latest posts.
-- Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. This sign-in or come-back policy is applied to all pages below.
+- Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. 
+- Exception: This sign-in or come-back policy is applied to all pages below.
 
 ### Case 3. Posting on 'arbeit' bulletin board
 - Feature: Post on 'arbeit' bulletin board
@@ -132,9 +133,8 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the 'employee sign up page'.
    - When: I fill the form and click 'done' button, then TaDa sends email authentication through snu-mail that I entered.
    - Then: If I click 'Sign-in' button on snu-mail, I finally get the membership of TaDa and can access my page.
-- Exceptions: 
-User does not fill all essential blanks and click finish button. 
-User enters email address other than snu-mail and nickname which is equal to other users.
+- Exception: User does not fill all essential blanks and click finish button. 
+- Exception: User enters email address other than snu-mail and nickname which is equal to other users.
 
 ### Case 10. Registering your preferred time zone (Sprint 3)
 - Feature: register one's preferred time zone.
