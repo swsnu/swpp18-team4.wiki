@@ -316,11 +316,11 @@ Note that, in our model, every http interaction must be in service components. H
 - `deleteSurvey()`: Delete Survey. When this function is called, it should delete all following survey questions and responses. 
 
 ## API
+
 Our REST API structure is like this:
 
-![tada_api_new](https://user-images.githubusercontent.com/29042678/48950038-31c8e500-ef7d-11e8-8d2d-4d2f1a6c435f.PNG)
+![tada_api_new](https://user-images.githubusercontent.com/29042678/49342055-35edb480-f699-11e8-85a7-013166ab5959.PNG)
 
-This API structure could be changed during actual implementation.
 
 # Implementation Plan
 
