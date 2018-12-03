@@ -30,7 +30,7 @@ _Rev. 1.1.4 2018-12-03_
 
 * _Django Model, API revised_
 
-_Rev. 1.1.4 2018-12-03_ 
+_Rev. 1.1.5 2018-12-03_ 
 
 * _Testing plan revised_
 
@@ -41,7 +41,7 @@ _Rev. 1.1.4 2018-12-03_
 
 # Design Details
 
-## Models
+## Models(Restructured)
 
 This is our relational schema diagram. We will apply this for django models.
 
@@ -106,7 +106,8 @@ Additionally, we will use MySQL instead of SQLite since there have been numerous
 
 ## Views
 
-### UI
+### UI(Restructured)
+
 https://github.com/swsnu/swpp18-team4/issues/30
 ![image](https://user-images.githubusercontent.com/36505122/49326822-3b64d500-f59b-11e8-9e71-ea0fb991388a.png)
 
@@ -178,6 +179,7 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Make user custom timetable according to user's schedule and preference.
 
 ## Controller
+
 ![image](https://user-images.githubusercontent.com/42975440/47340453-3fb6ec00-d6d9-11e8-8d48-6d44a8b409d9.png)
 
 ### Front-end Components
@@ -328,7 +330,6 @@ Note that, in our model, every http interaction must be in service components. H
 Our REST API structure is like this:
 
 ![tada_api_new](https://user-images.githubusercontent.com/29042678/49342055-35edb480-f699-11e8-85a7-013166ab5959.PNG)
-
 
 # Implementation Plan
 
