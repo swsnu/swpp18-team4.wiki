@@ -30,6 +30,10 @@ _Rev. 1.1.4 2018-12-03_
 
 * _Django Model, API revised_
 
+_Rev. 1.1.4 2018-12-03_ 
+
+* _Testing plan revised_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
@@ -364,7 +368,7 @@ Every APIs should be tested. Same as unit testing, we will test Angular6 using J
 and will test Django using Python unit test. 
 We should test all services and especially be careful about security against invaild access(by unauthorized user).
 
-In sprint 3, we will test APIs about User and Arbeit. In sprint 4, we will test APIs about Research & Lecture, and about Comment, Survey, Survey Question, Survey Response in sprint 5. (based on implementation plan)
+Based on revised implementation plan, we tested User in sprint 5, and will test Post, Comment in sprint 6.
 
 ### Acceptance & integration testing
 
