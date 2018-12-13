@@ -22,6 +22,9 @@ _Rev. 1.1.0 2018-11-26 - First Restructure version_
 _Rev. 1.1.1 2018-12-03 - Second Restructure version_ 
 * _Restructure User Story_
 
+_Rev. 1.1.1 2018-12-13 - Third Restructure version_ 
+* _Modify some User Story_
+
 # Project Abstract
 
  A part-time job is one of essentials for college students, but it is getting difficult to grab a chance of arbeit. College students usually have highly variable schedules due to team projects or club activities, but owners tend to prefer long-term part-timers rather than short. There exists plenty of arbeit-matching websites but they are not suitable for short-term seekers, and those are usually matched by acquaintance or through personal SNS. However in those ways, those posts cannot reach to people who are really willing to apply. To solve this problem, we will build an integrated platform that allows people both to find and advertise jobs, such as short-term part-time job, surveys, pinch-hitter, etc. For example, if a cafe owner at Seoul National University station seeks short-term part-time job posts, a job seeker who prefer to get arbeit near school recognizes it. In addition, using our reputation system, it is able to make sure it's a good place to work. Not only short-term arbeit, we also provide other ways to gain money or gift using spare time. There are bulletin boards with information of survey and lecture that hand out gifts to participants.
@@ -57,6 +60,28 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I type 'www.snutada.com' and press Enter key.
    - Then: I move to TaDa main page and see 2 BIG buttons: bulletin & scheduler.
 - Exception: Our TaDa server was down due to uncontrollable error.
+
+### Case 2. Registering on TaDa as employer
+- Feature: Register membership on TaDa as employer
+- Scenario: I want to post notice on TaDa and TaDa requires me to register membership first for thorough identification.
+- Acceptance Test:
+   - Given: I am on the 'Sign up page'.
+   - When: I click 'Employer', fill the required form including email, password, password confirmation, company name, check email & nickname duplication and click 'done' button.
+   - Then: I get the membership of TaDa and have permission to post on bulletin board.
+- Exception 1: User does not fill all essential blanks and click finish button.
+- Exception 2: User does not execute email duplicate validation.
+
+### Case 3. Registering on TaDa as employee
+- Feature: Register membership on TaDa as employee
+- Scenario: I want to register membership on TaDa to fully enjoy its service.
+- Acceptance Test:
+   - Given: I am on the 'Sign up page'.
+   - When: I click 'Employer', fill the required form including email, password, password confirmation, nickname, check email & nickname duplication and click 'done' button, then TaDa sends email authentication through snu-mail that I entered.
+   - Then: If I click 'Sign-up' button on snu-mail, I finally get the membership of TaDa and can access my page.
+- Exception 1: User does not fill all essential blanks and click finish button. 
+- Exception 2: User does not execute email & nickname duplicate validation.
+- Exception 3: User does not get email authentication mail since SNU mail server is down.
+----------------------------------------------------------------------------------------------------------------
 
 ### Case 2. Finding arbeit that you want
 - Feature: Search arbeit
@@ -107,7 +132,6 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I click the 'write' button and set the 'Type' to 'survey'.
    - Then: I link the survey form and post it on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
-
 
 ### Case 7. Participating lectures
 - Feature: Search lectures.
