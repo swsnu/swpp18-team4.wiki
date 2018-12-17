@@ -77,15 +77,13 @@ These attributes will be used for Suggestion(in custom page) and Filtering(in bu
 
 ### User
 
-* `user_type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee.  
+* `user_type` attribute of `User` schema helps discriminating between employer and employee - which is enum type choosing between employer and employee. If user is employee, he/she must write `nickname` at sign up page. Else if user is employer, he/she must write `company_name` at sign up page.  
 
-* `employee_region`, `employee_type`, `employee_how_to_pay`, `employee_pay_limit` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `business_content`, `representative_name`, and `employer_license_number` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be 'null'. 
+* `employee_region`, `employee_type`, `employee_how_to_pay`, `employee_pay_limit` attributes will be optionally filled in only when this user's type `employee`. Likewise, `company_name`, `company_address`, `business_content`, `representative_name`, and `employer_license_number` attributes will be optionally filled in only when this user's type is `employer`. Otherwise, these attributes will be null. 
 
 * `employer_license_number`(a.k.a 사업자 등록 번호) will be used to filter out false business operators. 'Employer' account must authenticate either SNUmail or business license number. 
 
 * `validate` and `activate` function will be called when validating an email & activating `User` on the sign up page. This functions will send verification email, followed by activating User. 
-
-* `profile_image` is nullable attribute, which saves employee's personal image or employer's company image.
 
 ### Post
 
@@ -103,7 +101,7 @@ These attributes will be used for Suggestion(in custom page) and Filtering(in bu
 
 ### Comment 
 
-* `star` attribute is an evaluation of the post, five-point scale(1-5).
+* `star` attribute is an evaluation of the post, five-point scale(0.5-5.0).
 
 <!--* `refer_comment_id` refers `comment_id`, which is primary key of this comment. This is because of the existence of 'comment of comment'.(a.k.a 대댓글)-->
 
