@@ -34,6 +34,10 @@ _Rev. 1.1.5 2018-12-03_
 
 * _Testing plan revised_
 
+_Rev. 1.1.6 2018-12-17_ 
+
+* _Django API revised_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
@@ -329,7 +333,7 @@ Note that, in our model, every http interaction must be in service components. H
 
 Our REST API structure is like this:
 
-![tada_api_new](https://user-images.githubusercontent.com/29042678/49342055-35edb480-f699-11e8-85a7-013166ab5959.PNG)
+![tada_api_new](https://user-images.githubusercontent.com/29042678/50094271-2a33ed80-0256-11e9-888a-57ceff7cab5b.PNG)
 
 # Implementation Plan
 
