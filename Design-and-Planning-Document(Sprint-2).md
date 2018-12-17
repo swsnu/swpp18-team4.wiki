@@ -329,7 +329,7 @@ Note that, in our model, every http interaction must be in service components. H
 - `createResponse()`: Create survey response.
 - `deleteSurvey()`: Delete Survey. When this function is called, it should delete all following survey questions and responses. 
 
-## API
+## API(Restructured)
 
 Our REST API structure is like this:
 
