@@ -22,8 +22,11 @@ _Rev. 1.1.0 2018-11-26 - First Restructure version_
 _Rev. 1.1.1 2018-12-03 - Second Restructure version_ 
 * _Restructure User Story_
 
-_Rev. 1.1.1 2018-12-13 - Third Restructure version_ 
+_Rev. 1.1.2 2018-12-13 - Third Restructure version_ 
 * _Modify some User Story_
+
+_Rev. 1.1.3 2018-12-13 - Fourth Restructure version_ 
+* _Modify User Story_
 
 # Project Abstract
 
@@ -50,7 +53,7 @@ There are several major arbeit websites such as ‘Alba Heaven’ or ‘Albamon�
 
 TaDa covers not only arbeit but also survey service. **Money survey**, a famous Korean survey website, share motto with TaDa - earn money through responding surveys. Money survey users can gain a point by answering the survey. However, the registering fee is too high(over $100). UI is too messy to post or answer the survey. TaDa users can make and respond surveys for free, and TaDa provides neat UI which can lessen users' repulsion for the website. 
 
-# User Stories
+# User Stories(Restructured)
 
 ### Case 1. Access TaDa main page
 - Feature: Access TaDa site
@@ -58,7 +61,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Acceptance test:
    - Given: I opened my web browser with my PC connected on Internet.
    - When: I type 'www.snutada.com' and press Enter key.
-   - Then: I move to TaDa main page and see 2 BIG buttons: bulletin & scheduler.
+   - Then: I move to TaDa main page and see navigation bar & 2 BIG buttons: bulletin & scheduler.
 - Exception: Our TaDa server was down due to uncontrollable error.
 
 ### Case 2. Registering on TaDa as employer
@@ -81,20 +84,18 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception 1: User does not fill all essential blanks and click finish button. 
 - Exception 2: User does not execute email & nickname duplicate validation.
 - Exception 3: User does not get email authentication mail since SNU mail server is down.
-----------------------------------------------------------------------------------------------------------------
 
-### Case 2. Finding arbeit that you want
+### Case 4. Finding arbeit that you want
 - Feature: Search arbeit
 - Scenario: I want to find arbeit near SNU.
 - Acceptance test:
-   - Given: I'm on the main page.
+   - Given: I'm on the TaDa main page.
    - When: I click 'bulletin' button on main page.
    - Then: I move to bulletin board and see latest posts.
-- Exception: User tries to see bulletin board without sign-in. Then user automatically returns to sign-in page. 
-- Exception: This sign-in or come-back policy is applied to all pages below.
+- Exception: User tries to see bulletin board without sign-in. Then user will be automatically redirected to sign-in page. This sign-in or come-back policy is applied to all pages below.
 
-### Case 3. Posting on 'arbeit' bulletin board
-- Feature: Post on 'arbeit' bulletin board
+### Case 5. Posting on bulletin board
+- Feature: Post on bulletin board
 - Scenario: I have to find out pinch-hitter for my arbeit because of my family trip.
 - Acceptance test:
    - Given: I'm on the bulletin board
@@ -105,6 +106,9 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - When: I click the 'create post' button.
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
+
+---------------------------------------------------------------------------------------------------------------
+
 
 ### Case 4. Searching lab arbeit that you want
 - Feature: Search SNU lab arbeit.
@@ -140,25 +144,6 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I'm on the 'bulletin board.
    - When: I see the filter zone in the page.
    - Then: I filter posts by 'lecture' and see latest 'leture' posts.
-
-### Case 8. Registering on TaDa as employer
-- Feature: Register membership on TaDa as employer
-- Scenario: I want to post notice on TaDa and TaDa requires me to register membership first for thorough identification.
-- Acceptance Test:
-   - Given: I am on the 'employer sign up page'.
-   - When: I fill the form including business license number and click 'done' button.
-   - Then: I get the membership of TaDa and have permission to post on bulletin board.
-- Exception: User does not fill all essential blanks and finish button.
-
-### Case 9. Registering on TaDa as employee
-- Feature: Register membership on TaDa as employee
-- Scenario: I want to register membership on TaDa to fully enjoy its service.
-- Acceptance Test:
-   - Given: I am on the 'employee sign up page'.
-   - When: I fill the form and click 'done' button, then TaDa sends email authentication through snu-mail that I entered.
-   - Then: If I click 'Sign-in' button on snu-mail, I finally get the membership of TaDa and can access my page.
-- Exception: User does not fill all essential blanks and click finish button. 
-- Exception: User enters email address other than snu-mail and nickname which is equal to other users.
 
 ### Case 10. Registering your preferred time zone (Sprint 3)
 - Feature: register one's preferred time zone.
@@ -225,6 +210,10 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception: None of the arbeit, survey, or lecture is registered on TaDa recently.
 
 ### Future Case... Coming soon! 
+
+- Getting alarm based on my information
+- Getting TaDa Magazine 
+- Getting Ceritification
 
 # User Interface Requirements
 ![first_ui](https://user-images.githubusercontent.com/36505122/46468646-f1b27500-c80b-11e8-9a20-24edde66a5a2.jpg)
