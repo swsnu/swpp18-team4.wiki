@@ -1,7 +1,7 @@
 Welcome to the swpp18-team4 wiki!
 
-- Requirements and Specification Document(Sprint 1)
+- Project Requirements and Specification(Sprint 1)
 
-- Design and Details Document(Sprint 2)
+- Design and Planning Document(Sprint 2)
 
 - Practice Session
