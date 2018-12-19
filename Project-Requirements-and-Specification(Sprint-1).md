@@ -74,7 +74,15 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception 1: User does not fill all essential blanks and click finish button.
 - Exception 2: User does not execute email duplicate validation.
 
-### Case 3. Registering on TaDa as employee
+### Case 3. Registering employer information 
+- Feature: register one's preferred arbeit type or research/survey topic 
+- Scenario: I want to get alarm on physics tutoring notice. 
+- Acceptance Test:
+   - Given: I am on the 'my page'.
+   - When: I select preferred arbeit type 'tutoring' and click the 'register' button.
+   - Then: I can hear alarm whenever tutoring arbeit announcement is posted on bulletin.
+
+### Case 4. Registering on TaDa as employee
 - Feature: Register membership on TaDa as employee
 - Scenario: I want to register membership on TaDa to fully enjoy its service.
 - Acceptance Test:
@@ -85,7 +93,18 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception 2: User does not execute email & nickname duplicate validation.
 - Exception 3: User does not get email authentication mail since SNU mail server is down.
 
-### Case 4. Finding arbeit that you want
+### Case 5. Check my page
+
+### Case 5. Registering employee information
+- Feature: register one's preferred time zone.
+- Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. I want alarm whenever there comes job at that time.
+- Acceptance Test:
+   - Given: I am on the 'my page'.
+   - When: I select preferred time zone and click the 'register' button.
+   - Then: I can hear alarm whenever arbeit announcement on that time is posted on bulletin.
+- Exception: User chooses invalid preferred time zone, such as end time precedes start time.
+
+### Case 6. Finding arbeit that you want
 - Feature: Search arbeit
 - Scenario: I want to find arbeit near SNU.
 - Acceptance test:
@@ -94,7 +113,25 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I move to bulletin board and see latest posts.
 - Exception: User tries to see bulletin board without sign-in. Then user will be automatically redirected to sign-in page. This sign-in or come-back policy is applied to all pages below.
 
-### Case 5. Posting on bulletin board
+### Case 7. Sorting posts
+- Feature: sort posts according to some criteria chosen by user.
+- Scenario: I want to respond to the survey in the order that the expected value of compensation is large. 
+- Acceptance Test:
+   - Given: I am on the bulletin board.
+   - When: I choose one sorting criterion. 
+   - Then: I get a list of posts sorted by the chosen criterion.
+- Exception: User does not choose sorting criterion.
+
+### Case 8. Filtering posts
+- Feature: filter posts by some labels chosen by user.
+- Scenario: I want to get job which workplace is located only inside campus, not outside. 
+- Acceptance Test:
+   - Given: I am on the bulletin board.
+   - When: I choose one filtering label. 
+   - Then: I get a list of posts filtered by the chosen label.
+- Exception: User does not choose label.
+
+### Case 9. Posting on bulletin board
 - Feature: Post on bulletin board
 - Scenario: I have to find out pinch-hitter for my arbeit because of my family trip.
 - Acceptance test:
@@ -107,8 +144,49 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
 
----------------------------------------------------------------------------------------------------------------
+### Case 11. See arbeit detail
+- Feature: review and rate stars on enterprise or research institute after arbeit.
+- Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
+- Acceptance Test:
+   - Given: I am on the review section on 'enterprise page'.
+   - When: I rate starts on the enterprise and write review my experience, and click 'register' button.
+   - Then: I see my review on the page and star is updated. 
+- Exception: User rates stars on review page without any single word of comment.
 
+### Case 12. Rating & Write Comment on the Post 
+- Feature: review and rate stars on enterprise or research institute after arbeit.
+- Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
+- Acceptance Test:
+   - Given: I am on the review section on 'enterprise page'.
+   - When: I rate starts on the enterprise and write review my experience, and click 'register' button.
+   - Then: I see my review on the page and star is updated. 
+- Exception: User rates stars on review page without any single word of comment.
+
+### Case 13. Delete Post 
+- Feature: getting alarm of arbeits approaching deadine 
+- Scenario: I want to get alarm for new arbeit, survey, lecture. 
+- Acceptance Test:
+   - Given: I am on TaDa site.
+   - When: I logged in TaDa, and new arbeit, survey, or lecture is registered.
+   - Then: I get alarms for new arbiet, survey, lecture.
+- Exception: User didn't log in TaDa.
+- Exception: None of the arbeit, survey, or lecture is registered on TaDa recently.
+
+### Case 14: Chatting
+
+### Case 15. Using Scheduler
+- Feature: recommend arbeit automatically by employee's preference & time zone. 
+- Scenario: I want to get recommendation based on my preference & time zone, by site's automatic algorithm.
+- Acceptance Test:
+   - Given: I am on TaDa main site, and registered my preference & time zone.
+   - When: I logged in TaDa. 
+   - Then: I get a list of recommended arbeit.
+- Exception: User didn't register preference & time zone for arbeit completely.
+- Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
+
+
+
+---------------------------------------------------------------------------------------------------------------
 
 ### Case 4. Searching lab arbeit that you want
 - Feature: Search SNU lab arbeit.
@@ -161,33 +239,6 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Given: I am on the 'my page'.
    - When: I select preferred arbeit type 'tutoring' and click the 'register' button.
    - Then: I can hear alarm whenever tutoring arbeit announcement is posted on bulletin.
-
-### Case 12. Posting enterprise/laboratory review and rating (Sprint 4)
-- Feature: review and rate stars on enterprise or research institute after arbeit.
-- Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
-- Acceptance Test:
-   - Given: I am on the review section on 'enterprise page'.
-   - When: I rate starts on the enterprise and write review my experience, and click 'register' button.
-   - Then: I see my review on the page and star is updated. 
-- Exception: User rates stars on review page without any single word of comment.
-
-### Case 13. Sorting posts (Sprint 4)
-- Feature: sort posts according to some criteria chosen by user.
-- Scenario: I want to respond to the survey in the order that the expected value of compensation is large. 
-- Acceptance Test:
-   - Given: I am on the bulletin board.
-   - When: I choose one sorting criterion. 
-   - Then: I get a list of posts sorted by the chosen criterion.
-- Exception: User does not choose sorting criterion.
-
-### Case 14. Filtering posts (Sprint 4)
-- Feature: filter posts by some labels chosen by user.
-- Scenario: I want to get job which workplace is located only inside campus, not outside. 
-- Acceptance Test:
-   - Given: I am on the bulletin board.
-   - When: I choose one filtering label. 
-   - Then: I get a list of posts filtered by the chosen label.
-- Exception: User does not choose label.
 
 ### Case 15. Recommending arbeit (Sprint 5)
 - Feature: recommend arbeit automatically by employee's preference & time zone. 
