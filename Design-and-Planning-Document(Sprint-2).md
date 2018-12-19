@@ -107,7 +107,7 @@ These attributes will be used for Suggestion(in custom page) and Filtering(in bu
 
 * There are `register_date` and `last_modify_date` attribute, similar as `Post` schema.
 
-Additionally, we will use MySQL instead of SQLite since there have been numerous error when saving 'Datetime' type in DB.
+Additionally, we will use MySQL instead of SQLite since there have been numerous error when saving 'Datetime' type in DB and deploying on AWS EC2.
 
 ## Views
 
