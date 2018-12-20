@@ -187,7 +187,7 @@ https://github.com/swsnu/swpp18-team4/issues/30
 
 ## Controller
 ![image](https://user-images.githubusercontent.com/42975440/50261026-020edf00-044e-11e9-82af-07084b553b6f.png)
-
+This diagram shows how View and Model communicate through API. One thing to remark is that UserDetail page communicates with User, Post and Comment model since it should load all the posts and comments written by the specific user. Message view, on the other hand, does not use model on backend since it depends only on external chatting server.
 
 ### Front-end Components
 
