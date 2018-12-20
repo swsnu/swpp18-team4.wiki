@@ -241,10 +241,25 @@ Here are relations between service and component.
 #### Services
 
 1. `userService`
-- `isLoggedIn(): boolean`: return true when user already logged in.
-- `isValidUser()`: Return boolean value that if input email and password is valid user account.
+- `isLoggedIn(): boolean`: Return true when user already logged in.
+- `signin(): Promise<Response>`: Call when sign in.
+- `signup(): Promise<Response>`: Call when sign up.
+- `signout(): void`: Call when sign out.
+- `getCurrentUser(): User`: Get current logged in user.
+- `getUser(id: number): Promise<User>`: Get a single user by id.
 
-2. ``
+2. `postService`
+- `getPosts(): Promise<Post[]>`: Get list of posts from database.
+- `getPostByPostId(id: number): Promise<Post>`: Get a single post by id.
+- `getPostsByAurthorId(id: number): Promise<Post[]>`: Get list of posts written by specific user.
+- `createPost(Post): Promise<Post>`: Create post.
+- `updatePost(Post): Promise<Post>`: Update post.
+- `deletePost(Post): Promise<Post>`: Delete post.
+- `getAlarmPosts(): Promise<Post[]>`: Get posts of which deadline is approaching – exactly less than two days left.
+
+3. `commentService`
+
+4. `talkService`
 
 ## API(Restructured)
 
