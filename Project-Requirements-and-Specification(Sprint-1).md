@@ -146,13 +146,13 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception: User does not fill all essential blanks to create post.
 
 ### Case 10. See arbeit detail
-- Feature: review and rate stars on enterprise or research institute after arbeit.
-- Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
+- Feature: see details of arbeit
+- Scenario: I want to see details of cafe arbeit, such as time-zone, location, etc. 
 - Acceptance Test:
-   - Given: I am on the review section on 'enterprise page'.
-   - When: I rate starts on the enterprise and write review my experience, and click 'register' button.
-   - Then: I see my review on the page and star is updated. 
-- Exception: User rates stars on review page without any single word of comment.
+   - Given: I am on the bulletin page.
+   - When: I click arbeit post that I want.
+   - Then: I go to detail page and see details of the arbeit. 
+- Exception: The post is deleted before, and user didn't refresh bulletin.
 
 ### Case 11. Rating & Write Comment on the Post 
 - Feature: review and rate stars on posts after arbeit.
