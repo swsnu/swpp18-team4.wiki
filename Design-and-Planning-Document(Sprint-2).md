@@ -285,6 +285,8 @@ Our REST API structure is like this:
 
 # Implementation Plan
 
+## Final Implementation Plan
+
 Since User Stories are deeply connected with front-end components, we classified tasks for this project by component or function. The corresponding service and back-end deployment were also included.
 In 'Difficulty', one white star means half of black star. The more stars there are, the more difficult they are to implement.
 'Dependency' specifies components that must be created after this component is created.
@@ -308,8 +310,6 @@ We must complete 'Title' and 'SignIn' before other components.
 A specific implementation plan will be made after the sprint has progressed to some extent.
 
 All implementation plans can be changed after actual implementation.
-
-**Final Implementation plan**
 
 
 # Testing Plan
