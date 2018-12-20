@@ -292,7 +292,9 @@ Our REST API structure is like this:
 ## Final Implementation Plan
 
 We classified tasks to Front-end Components / Back-end Models / Others.
+
 In **'Difficulty'**, one white star means half of black star. The more stars there are, the more difficult they are to implement.
+
 **'Dependency'** specifies components that must be created after this component is created.
 
 ![front implementation plan](https://user-images.githubusercontent.com/29042678/50283793-58a20a80-049a-11e9-8f59-95c5b5840cfa.PNG)
