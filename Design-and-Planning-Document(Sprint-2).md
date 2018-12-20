@@ -46,6 +46,8 @@ _Rev. 1.1.7 2018-12-18_
 
 ![image](https://user-images.githubusercontent.com/42975440/50261263-2dde9480-044f-11e9-917a-70dc2f794485.png)
 
+This is the simple overview of our project. There are three models which will be implemented in backend, as well as a number of page views which will be implemented through Angular6, in frontend. These will be communicated as a form of JSON.
+
 # Design Details
 
 ## Models(Restructured)
