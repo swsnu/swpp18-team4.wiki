@@ -44,7 +44,7 @@ _Rev. 1.1.7 2018-12-18_
 
 # System Architecture
 
-![image](https://user-images.githubusercontent.com/42975440/47340413-1eee9680-d6d9-11e8-94be-2543c366649f.png)
+![image](https://user-images.githubusercontent.com/42975440/50261263-2dde9480-044f-11e9-917a-70dc2f794485.png)
 
 # Design Details
 
