@@ -287,6 +287,14 @@ Our REST API structure is like this:
 
 ## Final Implementation Plan
 
+![front implementation plan](https://user-images.githubusercontent.com/29042678/50283793-58a20a80-049a-11e9-8f59-95c5b5840cfa.PNG)
+
+![backend implementation plan](https://user-images.githubusercontent.com/29042678/50283798-5b046480-049a-11e9-8f0e-4701435e8e00.PNG)
+
+![other implementation plan](https://user-images.githubusercontent.com/29042678/50283808-62c40900-049a-11e9-99e8-82a0fd9f3ed0.PNG)
+
+## Initial Implemantation Plan
+
 Since User Stories are deeply connected with front-end components, we classified tasks for this project by component or function. The corresponding service and back-end deployment were also included.
 In 'Difficulty', one white star means half of black star. The more stars there are, the more difficult they are to implement.
 'Dependency' specifies components that must be created after this component is created.
