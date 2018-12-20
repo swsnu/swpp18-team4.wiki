@@ -42,6 +42,10 @@ _Rev. 1.1.7 2018-12-18_
 
 * _Django Model revised_
 
+_Rev. 1.1.8 2018-12-20_ 
+
+* _UML and Controller diagram updated_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/50261263-2dde9480-044f-11e9-917a-70dc2f794485.png)
