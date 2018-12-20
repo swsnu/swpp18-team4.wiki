@@ -28,6 +28,9 @@ _Rev. 1.1.2 2018-12-13 - Third Restructure version_
 _Rev. 1.1.3 2018-12-13 - Fourth Restructure version_ 
 * _Modify User Story_
 
+_Rev. 1.1.4 2018-12-20 - Fifth Restructure version_ 
+* _Modify User Story_
+
 # Project Abstract
 
  A part-time job is one of essentials for college students, but it is getting difficult to grab a chance of arbeit. College students usually have highly variable schedules due to team projects or club activities, but owners tend to prefer long-term part-timers rather than short. There exists plenty of arbeit-matching websites but they are not suitable for short-term seekers, and those are usually matched by acquaintance or through personal SNS. However in those ways, those posts cannot reach to people who are really willing to apply. To solve this problem, we will build an integrated platform that allows people both to find and advertise jobs, such as short-term part-time job, surveys, pinch-hitter, etc. For example, if a cafe owner at Seoul National University station seeks short-term part-time job posts, a job seeker who prefer to get arbeit near school recognizes it. In addition, using our reputation system, it is able to make sure it's a good place to work. Not only short-term arbeit, we also provide other ways to gain money or gift using spare time. There are bulletin boards with information of survey and lecture that hand out gifts to participants.
@@ -93,15 +96,13 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception 2: User does not execute email & nickname duplicate validation.
 - Exception 3: User does not get email authentication mail since SNU mail server is down.
 
-### Case 5. Check my page
-
 ### Case 5. Registering employee information
 - Feature: register one's preferred time zone.
-- Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. I want alarm whenever there comes job at that time.
+- Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. 
 - Acceptance Test:
    - Given: I am on the 'my page'.
    - When: I select preferred time zone and click the 'register' button.
-   - Then: I can hear alarm whenever arbeit announcement on that time is posted on bulletin.
+   - Then: I can get recommendation based on my information.
 - Exception: User chooses invalid preferred time zone, such as end time precedes start time.
 
 ### Case 6. Finding arbeit that you want
@@ -144,7 +145,7 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: New post is created on the bulletin board.
 - Exception: User does not fill all essential blanks to create post.
 
-### Case 11. See arbeit detail
+### Case 10. See arbeit detail
 - Feature: review and rate stars on enterprise or research institute after arbeit.
 - Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
 - Acceptance Test:
@@ -153,112 +154,53 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
    - Then: I see my review on the page and star is updated. 
 - Exception: User rates stars on review page without any single word of comment.
 
-### Case 12. Rating & Write Comment on the Post 
-- Feature: review and rate stars on enterprise or research institute after arbeit.
+### Case 11. Rating & Write Comment on the Post 
+- Feature: review and rate stars on posts after arbeit.
 - Scenario: I did part-time work through TaDa, but the enterprise paid me less than original notice. I want to let people who would like to work here know this. 
 - Acceptance Test:
-   - Given: I am on the review section on 'enterprise page'.
+   - Given: I am on the 'Detail Page'.
    - When: I rate starts on the enterprise and write review my experience, and click 'register' button.
    - Then: I see my review on the page and star is updated. 
 - Exception: User rates stars on review page without any single word of comment.
 
-### Case 13. Delete Post 
+### Case 12. Delete Posts
+- Feature: delete post that I want
+- Scenario: I want to delete post.
+- Acceptance test:
+   - Given: I'm on the 'detail page'.
+   - When: I click the 'delete' button.
+   - Then: The post is deleted and I go to bulletin page.
+- Exception: This post is not written by logged-in user.
+
+### Case 13. Getting alarm 
 - Feature: getting alarm of arbeits approaching deadine 
-- Scenario: I want to get alarm for new arbeit, survey, lecture. 
+- Scenario: I want to get alarm for posts close to deadline. 
 - Acceptance Test:
    - Given: I am on TaDa site.
-   - When: I logged in TaDa, and new arbeit, survey, or lecture is registered.
-   - Then: I get alarms for new arbiet, survey, lecture.
+   - When: I logged in TaDa.
+   - Then: I get alarms for arbeits close to deadline.
 - Exception: User didn't log in TaDa.
 - Exception: None of the arbeit, survey, or lecture is registered on TaDa recently.
 
 ### Case 14: Chatting
+- Feature: Sending message to employer 
+- Scenario: I want to send message to employer for more information. 
+- Acceptance Test:
+   - Given: I logged in TaDa, and on main page.
+   - When: I clicked 'Chatting' on nav bar.
+   - Then: I can send message to employer.
+- Exception: User didn't log in TaDa.
+- Exception: Our message service has error.
 
 ### Case 15. Using Scheduler
-- Feature: recommend arbeit automatically by employee's preference & time zone. 
+- Feature: recommend arbeit automatically by employee's preference, time zone,  
 - Scenario: I want to get recommendation based on my preference & time zone, by site's automatic algorithm.
 - Acceptance Test:
-   - Given: I am on TaDa main site, and registered my preference & time zone.
-   - When: I logged in TaDa. 
-   - Then: I get a list of recommended arbeit.
+   - Given: I am on TaDa main site with logged-in, and registered my preference & time zone.
+   - When: I clicked 'Scheduler' button and input time zone.
+   - Then: I get a list of recommended arbeit and google map with expected path.
 - Exception: User didn't register preference & time zone for arbeit completely.
 - Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
-
-
-
----------------------------------------------------------------------------------------------------------------
-
-### Case 4. Searching lab arbeit that you want
-- Feature: Search SNU lab arbeit.
-- Scenario: I want to participate one of SNU research as a subject.
-- Acceptance test:
-   - Given: I'm on the bulletin page.
-   - When: I see the filter zone in the page.
-   - Then: I filter posts by 'lab arbeit' and see latest 'lab arbeit' posts.
-- Exception: there is no 'lab arbeit' posts yet.
-
-### Case 5. Participating in survey and gain rewards.
-- Feature: Search survey.
-- Scenario: I want to participate in survey in order to gain rewards.
-- Acceptance test:
-   - Given: I'm on the 'bulletin page'
-   - When: I see the filter zone in the page.
-   - Then: I filter posts by 'survey' and see latest 'survey' posts.
-- Exception: there is no 'survey' posts yet. Or there is no reward for participating in survey.
-
-### Case 6. Posting on survey post
-- Feature: post survey link on bulletin board
-- Scenario: I have to convey a survey as a 'Writing basic' class assignment.
-- Acceptance test:
-   - Given: I'm on the bulletin board.
-   - When: I click the 'write' button and set the 'Type' to 'survey'.
-   - Then: I link the survey form and post it on the bulletin board.
-- Exception: User does not fill all essential blanks to create post.
-
-### Case 7. Participating lectures
-- Feature: Search lectures.
-- Scenario: I want to participate lecture and get some gifts.
-- Acceptance test:
-   - Given: I'm on the 'bulletin board.
-   - When: I see the filter zone in the page.
-   - Then: I filter posts by 'lecture' and see latest 'leture' posts.
-
-### Case 10. Registering your preferred time zone (Sprint 3)
-- Feature: register one's preferred time zone.
-- Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. I want alarm whenever there comes job at that time.
-- Acceptance Test:
-   - Given: I am on the 'my page'.
-   - When: I select preferred time zone and click the 'register' button.
-   - Then: I can hear alarm whenever arbeit announcement on that time is posted on bulletin.
-- Exception: User chooses invalid preferred time zone, such as end time precedes start time.
-
-### Case 11. Registering your preference for arbeit, research, and survey (Sprint 3)
-- Feature: register one's preferred arbeit type or research/survey topic 
-- Scenario: I want to get alarm on physics tutoring notice. 
-- Acceptance Test:
-   - Given: I am on the 'my page'.
-   - When: I select preferred arbeit type 'tutoring' and click the 'register' button.
-   - Then: I can hear alarm whenever tutoring arbeit announcement is posted on bulletin.
-
-### Case 15. Recommending arbeit (Sprint 5)
-- Feature: recommend arbeit automatically by employee's preference & time zone. 
-- Scenario: I want to get recommendation based on my preference & time zone, by site's automatic algorithm.
-- Acceptance Test:
-   - Given: I am on TaDa main site, and registered my preference & time zone.
-   - When: I logged in TaDa. 
-   - Then: I get a list of recommended arbeit.
-- Exception: User didn't register preference & time zone for arbeit completely.
-- Exception: TaDa's recommendation algorithm can't find any arbeit based on user's preference & time zone.
-
-### Case 16. Getting alarm (Sprint 5)
-- Feature: getting alarm for new arbeit, survey, lecture.
-- Scenario: I want to get alarm for new arbeit, survey, lecture. 
-- Acceptance Test:
-   - Given: I am on TaDa site.
-   - When: I logged in TaDa, and new arbeit, survey, or lecture is registered.
-   - Then: I get alarms for new arbiet, survey, lecture.
-- Exception: User didn't log in TaDa.
-- Exception: None of the arbeit, survey, or lecture is registered on TaDa recently.
 
 ### Future Case... Coming soon! 
 
