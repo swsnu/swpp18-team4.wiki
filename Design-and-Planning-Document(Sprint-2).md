@@ -46,6 +46,10 @@ _Rev. 1.1.8 2018-12-20_
 
 * _UML and Controller diagram updated_
 
+_Rev. 1.1.9 2018-12-20_ 
+
+* _Implementation plan updated_
+
 # System Architecture
 
 ![image](https://user-images.githubusercontent.com/42975440/50261263-2dde9480-044f-11e9-917a-70dc2f794485.png)
@@ -286,6 +290,10 @@ Our REST API structure is like this:
 # Implementation Plan
 
 ## Final Implementation Plan
+
+We classified tasks to Front-end Components / Back-end Models / Others.
+In **'Difficulty'**, one white star means half of black star. The more stars there are, the more difficult they are to implement.
+**'Dependency'** specifies components that must be created after this component is created.
 
 ![front implementation plan](https://user-images.githubusercontent.com/29042678/50283793-58a20a80-049a-11e9-8f59-95c5b5840cfa.PNG)
 
