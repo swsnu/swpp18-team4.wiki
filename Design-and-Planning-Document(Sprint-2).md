@@ -201,17 +201,21 @@ Here are relations between service and component.
 - `buildErrMsg()`: checks if the input form is valid, and emits the error message if it is invalid.
 - `onClickConfirm()`: calls signup request through django and post the new user
 
+
 2. `SignInComponent`:
 - `onClickSignIn()`: calls signin request through django and log-in
+
 
 3. `UserDetailComponent`:
 - `isMyPage()`: return true if the log-in user owns the user page or not. If so, expose 'edit' button, or expose 'send Message' button other wise. 
 - `getCommentTitle()` & `findPostTitle()`: search the post title where a specific comment belongs to. It first checks my_post array, or it undergoes http calls. 
 - `sendMessage()`: generate popup that can directly send message with the specific user
 
+
 4. `NavComponent`: Navigation bar. There are signin/signup/logout/alarm button on the bar.
 - `alarm()`: inform user some posts of which deadline is approaching - exactly less than two days left. 
 - `searchClick()`: can search post with keyword.
+
 
 5. `PostListComponent`:
 - `getAllPosts()`: get all posts from DB when the component is first called. 
@@ -219,11 +223,13 @@ Here are relations between service and component.
 - filtering(): can filtering posts with various tags including time, region, type and pay method.
 - sort(): can sort posts by register date, pay, and deadline.
 
+
 6. `PostCreateComponent` & `PostEditComponent`:
 - `onClickMapEvent()`: indicate the specific location of workplace
 - `addToTimeZone()`: add working time segments that employer requires
 - `create()`:  calls create post request through django and post the new post
 - `edit()`: calls update post request through django
+
 
 7. `PostViewComponent`:
 - `edit()`: move to `PostEditComponent`
