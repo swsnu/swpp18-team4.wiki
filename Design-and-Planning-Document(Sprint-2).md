@@ -268,8 +268,8 @@ Here are relations between service and component.
 
 4. `talkService`
 - `createCurrentSession(): void`: Since talkService need initialization whenever logged-in user changed, so this function is called whenever logged-in user changed.
-- `createTalkUser(me: User): Promise<Talk.User>`: Convert User to Talk.User.
-- `createPopup(me: User, keepOpen: boolean): Promise<Talk.Popup>`: Create popup chat window.
+- `createTalkUser(User): Promise<Talk.User>`: Convert User to Talk.User.
+- `createPopup(User, boolean): Promise<Talk.Popup>`: Create popup chat window.
 - `createInbox(): Promise<Talk.Inbox>`: Create chatting board.
 - `destroyAllLoadedPopups(): void`: Destroy All Loaded Popups.
 
