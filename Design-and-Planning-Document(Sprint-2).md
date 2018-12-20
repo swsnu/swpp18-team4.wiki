@@ -281,7 +281,7 @@ Here are relations between service and component.
 
 Our REST API structure is like this:
 
-![tada_api_new](https://user-images.githubusercontent.com/29042678/50094271-2a33ed80-0256-11e9-888a-57ceff7cab5b.PNG)
+![tada_api_new](https://user-images.githubusercontent.com/29042678/50272156-33050900-047a-11e9-8b2e-a2e62950cac8.PNG)
 
 # Implementation Plan
 
