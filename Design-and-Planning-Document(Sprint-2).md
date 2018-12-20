@@ -194,7 +194,7 @@ This diagram shows how View and Model communicate through API. One thing to rema
 Here are relations between service and component.
 
 ![pic2-1](https://user-images.githubusercontent.com/19528429/50262913-ba408580-0456-11e9-99ad-9199cd94ec8d.png)
-![pic2-2](https://user-images.githubusercontent.com/19528429/50262915-bca2df80-0456-11e9-9fd1-d79132e60907.png)
+![pic2-2](https://user-images.githubusercontent.com/19528429/50265017-dfd28c80-0460-11e9-93bf-97865a87677b.png)
 
 #### Components
 1. `SignUpComponent`:
@@ -240,46 +240,11 @@ Here are relations between service and component.
 
 #### Services
 
-1. `logInUserService`
-- `LogInUser`: Store user instance of log-in user.
+1. `userService`
+- `isLoggedIn(): boolean`: return true when user already logged in.
 - `isValidUser()`: Return boolean value that if input email and password is valid user account.
 
-2. `userService`
-- `duplicateEmail()`: This function is used when user signs up. Before sending authenticate mail through input email, checks DB to find out if there is duplicate email.
-- `createEmployee()`: Create Employee account.
-- `createEmployer()`: Create Employer account.
-- `updateEmployee()`: Update Employee account.
-- `updateEmployer()`: Update Employer account.
-- `getUserById()`: Get User account by id. User can be either Employer or Employee.
-
-3. `commentService`
-- `getCommentsbyUserId()`: Get list of comments relevant to employer id.
-- `computeAverageStar()`: Compute average star by looking up comments list and return it as double. 
-- `createComment()`: Create comment.
-- `updateComment()`: Update comment.
-- `deleteComment()`: Delete comment.
-
-4. `arbeitService`
-- `getArbeitPosts()`: Get all arbeit posts from DB.
-- `getArbeitPostById()`: Get a single arbeit post by id.
-- `filterArbeitPost()`: After calling getArbeitPosts(), filter the posts by arguments such as region, arbeit type and time zone. 
-- `createArbeitPost()`: Create arbeit post.
-- `updateArbeitPost()`: Update arbeit post.
-- `deleteArbeitPost()`: Delete arbeit post.
-
-`researchService` and `lectureService` have similar structure to `arbeitService`.
-
-5. `surveyService`
-- `ifAlreadyResponded()`: Figure out whether specific user already responded to a selected survey by looking up survey_response table.
-- `getSurveys()`: Get all surveys when user entered to Survey Bulletin.
-- `getSurveyById()`: Get a single survey by survey id.
-- `getQuestionsBySurveyId()`: Get a list of questions that corresponds to survey id.
-- `getResponsesBySurveyId()`: Get a list of responses that corresponds to survey id.
-- `getRespondedSurveysByUserId()`: Get a list of survey that certain user responded. When the user enters to survey bulletin, user can easily notice which survey is already done or not. 
-- `createSurvey()`: Create survey.
-- `createQuestions()`: Create survey questions.
-- `createResponse()`: Create survey response.
-- `deleteSurvey()`: Delete Survey. When this function is called, it should delete all following survey questions and responses. 
+2. ``
 
 ## API(Restructured)
 
