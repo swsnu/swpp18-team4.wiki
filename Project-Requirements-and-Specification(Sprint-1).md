@@ -77,13 +77,14 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception 1: User does not fill all essential blanks and click finish button.
 - Exception 2: User does not execute email duplicate validation.
 
-### Case 3. Registering employer information 
-- Feature: register one's preferred arbeit type or research/survey topic 
-- Scenario: I want to get alarm on physics tutoring notice. 
+### Case 3. Updating employer information 
+- Feature: update employer's information
+- Scenario: I want to update our enterprise's information.
 - Acceptance Test:
-   - Given: I am on the 'my page'.
-   - When: I select preferred arbeit type 'tutoring' and click the 'register' button.
-   - Then: I can hear alarm whenever tutoring arbeit announcement is posted on bulletin.
+   - Given: I am on the 'my page', logged-in with employer account.
+   - When: I input company's name and address, and click 'register'.
+   - Then: I can see updated information on 'my page'.
+- Exception: User doesn't input information by right form.
 
 ### Case 4. Registering on TaDa as employee
 - Feature: Register membership on TaDa as employee
@@ -96,11 +97,11 @@ TaDa covers not only arbeit but also survey service. **Money survey**, a famous 
 - Exception 2: User does not execute email & nickname duplicate validation.
 - Exception 3: User does not get email authentication mail since SNU mail server is down.
 
-### Case 5. Registering employee information
-- Feature: register one's preferred time zone.
+### Case 5. Updating employee information
+- Feature: update one's preferred time zone.
 - Scenario: I have long vacancy on Tuesday & Thursday 11AM - 5PM. 
 - Acceptance Test:
-   - Given: I am on the 'my page'.
+   - Given: I am on the 'my page', logged-in with employee account.
    - When: I select preferred time zone and click the 'register' button.
    - Then: I can get recommendation based on my information.
 - Exception: User chooses invalid preferred time zone, such as end time precedes start time.
