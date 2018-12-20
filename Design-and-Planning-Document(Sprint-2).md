@@ -250,16 +250,28 @@ Here are relations between service and component.
 
 2. `postService`
 - `getPosts(): Promise<Post[]>`: Get list of posts from database.
-- `getPostByPostId(id: number): Promise<Post>`: Get a single post by id.
-- `getPostsByAurthorId(id: number): Promise<Post[]>`: Get list of posts written by specific user.
+- `getPostByPostId(number): Promise<Post>`: Get a single post by id.
+- `getPostsByAurthorId(number): Promise<Post[]>`: Get list of posts written by specific user.
 - `createPost(Post): Promise<Post>`: Create post.
 - `updatePost(Post): Promise<Post>`: Update post.
 - `deletePost(Post): Promise<Post>`: Delete post.
 - `getAlarmPosts(): Promise<Post[]>`: Get posts of which deadline is approaching – exactly less than two days left.
 
 3. `commentService`
+- `getWriteCommentsByUserId(number): Promise<Comment[]>`: Get list of comments written by specific user.
+- `getReceiveCommentsByUserId(number): Promise<Comment[]>`: Get list of comments received by specific user.
+- `getWriteCommentsByPostId(number): Promise<Comment[]>`: Get list of comments dangled by specific post.
+- `getComment(number): Promise<Comment>`: Get comment by comment's id.
+- `createComment(Comment): Promise<Comment>`: Create comment.
+- `updateComment(Comment): Promise<Comment>`: Update comment.
+- `deleteComment(Comment): Promise<Comment>`: Delete comment.
 
 4. `talkService`
+- `createCurrentSession(): void`: Since talkService need initialization whenever logged-in user changed, so this function is called whenever logged-in user changed.
+- `createTalkUser(me: User): Promise<Talk.User>`: Convert User to Talk.User.
+- `createPopup(me: User, keepOpen: boolean): Promise<Talk.Popup>`: Create popup chat window.
+- `createInbox(): Promise<Talk.Inbox>`: Create chatting board.
+- `destroyAllLoadedPopups(): void`: Destroy All Loaded Popups.
 
 ## API(Restructured)
 
