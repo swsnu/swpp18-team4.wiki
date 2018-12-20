@@ -197,90 +197,40 @@ Here are relations between service and component.
 ![pic2-2](https://user-images.githubusercontent.com/19528429/50262915-bca2df80-0456-11e9-9fd1-d79132e60907.png)
 
 #### Components
+1. `SignUpComponent`:
+- `buildErrMsg()`: checks if the input form is valid, and emits the error message if it is invalid.
+- `onClickConfirm()`: calls signup request through django and post the new user
 
-1. `mainComponent` (/)
--  `onClickArbeitBulletin()`: Go to arbeit bulletin.
--  `onClickResearchBulletin()`: Go to research bulletin.
--  `onClickSurveyBulletin()`: Go to survey bulletin.
--  `onClickLectureBulletin()`: Go to lecture bulletin.
+2. `SignInComponent`:
+- `onClickSignIn()`: calls signin request through django and log-in
 
-2. `titleComponent` (/ all below)
-- `ngOnInit()`: Check the log-in state of user and decide what buttons should be exposed. If user is not logged-in, user must see Signin button and Sign-up button. If user is logged-in, user must see SignOut button and MyPage button. 
-- `onClickSignIn()`: Go to sign in page.
-- `onClickSignUp()`: Go to sign up page.
-- `onClickSignOut()`: User logs out.
-- `onClickMyPage()`: Go to my page.
-- `onClickTitleImage()`: Go to main page if user clicks title image.
+3. `UserDetailComponent`:
+- `isMyPage()`: return true if the log-in user owns the user page or not. If so, expose 'edit' button, or expose 'send Message' button other wise. 
+- `getCommentTitle()` & `findPostTitle()`: search the post title where a specific comment belongs to. It first checks my_post array, or it undergoes http calls. 
+- `sendMessage()`: generate popup that can directly send message with the specific user
 
-3. `signInComponent` (/sign_in)
-- `onclickSignIn()`: Decide whether current log-in attempt is valid with input email and password. If it succeeds user returns to main page in log-in state, or pops up alert window with error message when fails. 
+4. `NavComponent`: Navigation bar. There are signin/signup/logout/alarm button on the bar.
+- `alarm()`: inform user some posts of which deadline is approaching - exactly less than two days left. 
+- `searchClick()`: can search post with keyword.
 
-4. `signUpMainComponent` (/sign_up)
-- `onClickEmployerSignUp()`: Go to /sign_up/employer page.
-- `onClickEmployeeSignUp()`: Go to /sign_up/employee page.
+5. `PostListComponent`:
+- `getAllPosts()`: get all posts from DB when the component is first called. 
+- `onClickSearch()`: search posts with keyword by title, content or title+content.
+- filtering(): can filtering posts with various tags including time, region, type and pay method.
+- sort(): can sort posts by register date, pay, and deadline.
 
-5. `signUpEmployeeComponent` (/sign_up/employee)
-- `authenticate()`: When user clicks 'authenticate' button after fills in 'email', checks if input email is duplicated and then sends authenticate code toward the email address. 
-- `confirm()`: Check if all signup form is filled and valid. When the entry is successful, signed user goes to my page. If it fails, pops alert window with error message. 
+6. `PostCreateComponent` & `PostEditComponent`:
+- `onClickMapEvent()`: indicate the specific location of workplace
+- `addToTimeZone()`: add working time segments that employer requires
+- `create()`:  calls create post request through django and post the new post
+- `edit()`: calls update post request through django
 
-6. `signUpEmployerComponent` (/sign_up/employer)
-- `confirm()`: Check if all signup form is filled and valid. When the entry is successful without email duplicate, signed user goes to my page. If it fails, pops alert window with error message. Unlike signUpEmployeeComponent, employer's email may not be SNUmail, so TaDa does not send authentication code.
-
-7. `myPageEmployeeComponent` (/employee_mypage)
-- `ngOnInit()`: Get user information by log-in user id.
-- `confirm()`: Store all updated information on my page.
-
-8. `myPageEmployerComponent` (/employer_mypage)
-- `ngOnInit()`: Get user information by log-in user id.
-- `confirm()`: Store all updated information on my page.
-
-9. `employerPageComponent` (/employer/:id)
-- `ngOnInit()`: Get user information by log-in user id.
-- `getComments()`: Get comments and stars by employer id.
-
-10. `arbeitBulletinComponent` (/arbeit)
-- `createArbeitPost()`: Go to create arbeit post page.
-- `sortArbietPost()`: Sort arbeitPostList by argument criterion.
-- `displayArbeitPostArray()`: Get array of arbeit posts that will be exposed to user filtered by some input arguments and then sorted. 
-
-11. `arbeitPostDetailComponent` (/arbeit/:id)
-- `onClickEmployerMyPage()`: Go to employer page to examine the reputation of the employer.  
-- `onClickArbeitBulletin()`: Go to arbeit bulletin.
-- `editArbeitPost()`: Update arbeit post.
-- `deleteArbeitPost()`: Delete arbeit post.
-
-12. `arbeitPostEditComponent` (/arbeit/:id/edit)
-- `confirm()`: Update edited version of arbeit post.
-- `goBack()`: Go back to arbeit detail page.
-
-13. `arbeitPostCreateComponent` (/arbeit/create)
-- `confirm()`: Create arbeit post.
-- `goBack()`: Go back to arbeit bulletin.
-
-**Research and Lecture components are similar to Arbeit components 10 ~ 13.**
-
-14. `surveyBulletinComponent` (/survey)
-- `createSurveyPost()`: Go to create survey post page.
-- `displaySurveyPostArray()`: Get array of survey posts that will be exposed to user.
-
-15. `surveyDetailComponent` (/survey/:id)
-- `getSurveyById()`: Get a single survey by survey id.
-- `getQuestions()`: Get questions from survey_question table.
-- `confirm()`: Store html components in Response class, and post them it on survey_response table.
-- `onClickSurveyResult()`: Go to result page.
-
-16. `surveyCreateComponent` (/survey/create)
-- `onClickQuestionAdd()`: Append a single entry in question array.
-- `onClickQuestionDelete()`: Delete an entry in question array.
-- `onClickChoiceAdd()`: Append a single entry in choice array. Choice array is only created when user puts objective type question. 
-- `onClickChoiceDelete()`: Delete an entry in choice array.
-- `confirm()`: Processes all lines of questions on html and put it in to Question class. Post it on post_survey table and survey_question table. 
-
-17. `surveyResultComponent` (/survey/:id/result)
-- `getSurveyById()`: Get a single survey by survey id.
-- `getQuestions()`: Get questions from survey_question table.
-- `getResponses()`: Get responses from survey_response table. 
-- `showGraph()`: Analyze survey responses and show them to various graph types.
+7. `PostViewComponent`:
+- `edit()`: move to `PostEditComponent`
+- `delete()`: delete post 
+- `editComment()`: can edit comment
+- `deleteComment()`:  can delete comment
+- `sendMessage()`: generate popup that can directly send message with the specific user
 
 #### Services
 
