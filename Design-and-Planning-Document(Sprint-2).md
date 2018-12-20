@@ -184,8 +184,8 @@ https://github.com/swsnu/swpp18-team4/issues/30
 - Make user custom timetable according to user's schedule and preference.
 
 ## Controller
+![image](https://user-images.githubusercontent.com/42975440/50261026-020edf00-044e-11e9-82af-07084b553b6f.png)
 
-![image](https://user-images.githubusercontent.com/42975440/47340453-3fb6ec00-d6d9-11e8-8d48-6d44a8b409d9.png)
 
 ### Front-end Components
 
